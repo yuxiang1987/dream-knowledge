@@ -1,5 +1,11 @@
 # 操作日志
 
+## [2026-11-28] skill | gzh-svg-intro 打版 v1.0.0、去模板化优化并制作科普动画片头
+
+- 先在 `dream-skills` 仓库为优化前的 `gzh-svg-intro` 打上标签 `gzh-svg-intro-v1.0.0` 并推送。
+- 去模板化重构 `gzh-svg-intro`：从 `SKILL.md`、`references/storyboard-dna.md` 和 `scripts/build_svg_intro.py` 中移除 5 套固定舞台风格与 `--template` 渲染器（卡片、节点路线、调校舱、分栏、3D 视口），只保留纯 SVG+SMIL 引擎、`FontEngine` 与物理动作原语，要求每篇文章从零定制专属道具隐喻；更新 `tests/intro-cases.md` 与 `tests/test_build_svg_intro.py`（3 项单测全部通过），提交（`dc6a98b`）并推送 `dream-skills` 后同步至 `.agents/skills/gzh-svg-intro`。
+- 为今日文章《一个神仙skill，一句话可以出7种风格动画》定制专属开头动画，产出 `output/svg-intro-animate-20261128/intro.svg`（193,698 字节、55 个 `<animate>`、43 个 `<animateTransform>`，微信合规校验通过）与交互预览页 `preview.html`；本地校验通过，待在浏览器及微信公众号草稿箱实机确认。
+
 ## [2026-11-25] benchmark-analysis | 雷达日报 9 号采集 15 篇深拆入库（8 号有新增、苍何 0 新增）
 
 - **第一段采集**：运行 `ingest.py daily --accounts accounts.example.json --limit 5` 一轮（付费接口只跑一次，未重试），共新增 15 篇、已存在跳过 29 篇、正文采集失败 1 篇（摸鱼小李 1 篇）；互动统计返回 14 篇有效数据、1 篇空值（摸鱼小李《实测 MAGI-2，追平 Seedance 2.5 ！》）。各号新增：路人甲TM 4、摸鱼小李 2、小林coding 2、卡尔的AI沃茨 1、苍何 0、沉默王二 2、洛洛AI说 1、郭震AI 2、西羊石AI视频 1。产出保留在 `output/ai-wechat-methodology/雷达-2026-11-25/`。
