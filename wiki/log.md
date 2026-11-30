@@ -2082,3 +2082,7 @@
 ## [2026-11-30] raw | 补充 Hunger G 选题原稿参数说明
 
 - 应用户要求，在 `raw/article/程序员梦哥/神秘模型Hunger G上线.md` 中补充了匿名模型 Hunger G（HungerG）的核心参数（1M 上下文窗口、65K 最大输出、原生多模态、四档推理、不使用用户数据训练及 Qoder / OpenCode Go 限免信息）。
+
+## [2026-11-30] raw | 确定 Hunger G 测评原稿五个案例
+
+- 应用户要求，将 5 个同题对比案例（鹈鹕骑自行车 SVG、3D 应县木塔拆解、GTA 风格微缩街区、一镜到底滚动叙事、落沙物理沙盒）及测试 Prompt 写入 `raw/article/程序员梦哥/神秘模型Hunger G上线.md`。
