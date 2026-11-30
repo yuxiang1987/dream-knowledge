@@ -2124,3 +2124,7 @@
 ## [2026-11-30] raw | 替换 Hunger G 优化版中的 X 实测截图为 @servasyy_ai 中文对比帖
 
 - 保存 `@servasyy_ai`（对比 HungerG 与 Opus 5.5 / GPT-6.2 Sol 视觉细节及省心度）截图至 `raw/article/程序员梦哥/assets/神秘模型Hunger G上线/x-servasyy-visual.png`，替换原 `@DanielZambrini` 截图，并同步微调 `实测神秘匿名模型 Hunger G，5 个案例看它到底几斤几两-逻辑优化版.md` 导语使其与两张截图内容严丝合缝。
+
+## [2026-11-30] raw | 清理 Hunger G 文章历史版本，仅保留最终逻辑优化版
+
+- 应用户要求，删除旧版 `raw/article/程序员梦哥/神秘模型Hunger G上线-优化版.md` 与 `raw/article/程序员梦哥/实测神秘匿名模型 Hunger G，5 个案例看它到底几斤几两.md`，仅保留最终定稿版 `raw/article/程序员梦哥/实测神秘匿名模型 Hunger G，5 个案例看它到底几斤几两-逻辑优化版.md`。
