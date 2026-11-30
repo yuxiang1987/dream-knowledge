@@ -1,0 +1,249 @@
+{
+  "acquired_at": "2026-11-30T10:00:47+08:00",
+  "accounts": [
+    {
+      "account": "路人甲TM",
+      "username": "gh_d516081071ec",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/lurenjiaTM/雷达-2026-11-30",
+      "added_articles": [
+        {
+          "id": "2247524970:1",
+          "title": "别再盲目冲Opus5.5了！我用Runninghub省下50%成本，终于蹭上了Vibe知识大赏的流量",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247524970&idx=1&sn=db4df27bd1ab25da42556ac79bf93c61",
+          "published": "2026-11-26 18:19",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-11-30/别再盲目冲Opus5.5了！我用Runninghub省下50%成本，终于蹭上了Vibe知识大赏的流量-d588a4b4c0.md"
+        },
+        {
+          "id": "2247524924:1",
+          "title": "比Seedance便宜90%，这家中国公司把视频模型卷到了全球第一",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247524924&idx=1&sn=74f6fb2b7ff60b3550e4f2546c685b52",
+          "published": "2026-11-25 20:03",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-11-30/比Seedance便宜90%，这家中国公司把视频模型卷到了全球第一-3c2921ce75.md"
+        }
+      ]
+    },
+    {
+      "account": "摸鱼小李",
+      "username": "gh_3923025946c5",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/摸鱼小李/雷达-2026-11-30",
+      "added_articles": [
+        {
+          "id": "2247492343:1",
+          "title": "豆包工作上线剪映，口播剪辑有帮手了！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492343&idx=1&sn=3f2f6350616b0ec74b103f03dfbdb6b7",
+          "published": "2026-11-27 17:15",
+          "raw_path": "raw/article/摸鱼小李/雷达-2026-11-30/豆包工作上线剪映，口播剪辑有帮手了！-f5225ee63f.md"
+        },
+        {
+          "id": "2247492197:1",
+          "title": "AI 工作台搬进 RTX Spark，Token 从此自由了",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492197&idx=1&sn=21dc9144761687a24a6765f250674f50",
+          "published": "2026-11-23 20:05",
+          "raw_path": "raw/article/摸鱼小李/雷达-2026-11-30/AI 工作台搬进 RTX Spark，Token 从此自由了-3928628811.md"
+        }
+      ]
+    },
+    {
+      "account": "小林coding",
+      "username": "gh_fc46cf2353fc",
+      "fetched": 5,
+      "added": 5,
+      "skipped_existing": 0,
+      "failed": 0,
+      "directory": "raw/article/小林coding/雷达-2026-11-30",
+      "added_articles": [
+        {
+          "id": "2247566806:1",
+          "title": "潜入小红书内部，发现今年大厂校招的风向彻底变了",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566806&idx=1&sn=6342920913f749721092d4a0edf17cbb",
+          "published": "2026-11-29 15:16",
+          "raw_path": "raw/article/小林coding/雷达-2026-11-30/潜入小红书内部，发现今年大厂校招的风向彻底变了-edc87bf449.md"
+        },
+        {
+          "id": "2247566805:1",
+          "title": "刚刚，纯血国产285B模型登场！首批实测来了，结果有点意外...",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566805&idx=1&sn=adb9a149822732a37e334832799612fd",
+          "published": "2026-11-27 18:24",
+          "raw_path": "raw/article/小林coding/雷达-2026-11-30/刚刚，纯血国产285B模型登场！首批实测来了，结果有点意外-b66d491320.md"
+        },
+        {
+          "id": "2247566804:1",
+          "title": "劝大家不要过度担心失业。。。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566804&idx=1&sn=70e99734057093f7c39fc05dff2783ad",
+          "published": "2026-11-27 14:12",
+          "raw_path": "raw/article/小林coding/雷达-2026-11-30/劝大家不要过度担心失业。。。-ce95715718.md"
+        },
+        {
+          "id": "2247566794:1",
+          "title": "又一个国产语音大模型站起来了！实测效果恐怖如斯...",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566794&idx=1&sn=3cb3ec5adf3ab9e00f9c80afbfb84eb1",
+          "published": "2026-11-26 15:26",
+          "raw_path": "raw/article/小林coding/雷达-2026-11-30/又一个国产语音大模型站起来了！实测效果恐怖如斯-ca770d27af.md"
+        },
+        {
+          "id": "2247566722:1",
+          "title": "被 GLM-5.4 惊艳到了！我狂烧5800万Token复刻了「分手厨房」游戏",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566722&idx=1&sn=35aefb65ce529009c6d62362bbdea892",
+          "published": "2026-11-25 10:46",
+          "raw_path": "raw/article/小林coding/雷达-2026-11-30/被 GLM-5.4 惊艳到了！我狂烧5800万Token复刻了「分手厨房」游戏-c97b559c6b.md"
+        }
+      ]
+    },
+    {
+      "account": "卡尔的AI沃茨",
+      "username": "gh_1421d5e48ca9",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/卡尔的AI沃茨/雷达-2026-11-30",
+      "added_articles": [
+        {
+          "id": "2247514179:1",
+          "title": "分享6个快速学习陌生领域的新技巧，黎曼猜想我都能看懂了。",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514179&idx=1&sn=51fd6879188986ca4232d9403697219e",
+          "published": "2026-11-26 18:08",
+          "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-11-30/分享6个快速学习陌生领域的新技巧，黎曼猜想我都能看懂了。-c7a0c477e2.md"
+        },
+        {
+          "id": "2247514143:1",
+          "title": "5大场景实测新AI视频模型MAGI-2，5毛/秒10倍价差的斩杀线我看着都害怕",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514143&idx=1&sn=28f2d293622f3830a5c7ea386a823288",
+          "published": "2026-11-25 17:16",
+          "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-11-30/5大场景实测新AI视频模型MAGI-2，5毛_秒10倍价差的斩杀线我看着都害怕-4b867f8069.md"
+        }
+      ]
+    },
+    {
+      "account": "苍何",
+      "username": "gh_fdb597c42fa4",
+      "fetched": 5,
+      "added": 4,
+      "skipped_existing": 1,
+      "failed": 0,
+      "directory": "raw/article/苍何/雷达-2026-11-30",
+      "added_articles": [
+        {
+          "id": "2247500959:1",
+          "title": "海外惊现匿名模型，限时免费， 圈里已经玩疯了",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247500959&idx=1&sn=163ffd6370aa0dcaf78be48fa8ae96a4",
+          "published": "2026-11-28 18:18",
+          "raw_path": "raw/article/苍何/雷达-2026-11-30/海外惊现匿名模型，限时免费， 圈里已经玩疯了-d8cd4c31c0.md"
+        },
+        {
+          "id": "2247500930:1",
+          "title": "全国产算力模型，近 300B 参数，猛猛干活",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247500930&idx=1&sn=ae960fc3f76663e84993a3a46e59795d",
+          "published": "2026-11-27 19:11",
+          "raw_path": "raw/article/苍何/雷达-2026-11-30/全国产算力模型，近 300B 参数，猛猛干活-703e50e075.md"
+        },
+        {
+          "id": "2247500925:1",
+          "title": "用 WorkBuddy 自动总结微信群聊消息，夯！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247500925&idx=1&sn=4e936e1e4fa4d6a18ba26960305e7fd9",
+          "published": "2026-11-27 17:18",
+          "raw_path": "raw/article/苍何/雷达-2026-11-30/用 WorkBuddy 自动总结微信群聊消息，夯！-95fbd6b441.md"
+        },
+        {
+          "id": "2247500898:1",
+          "title": "AI 视频新斩杀线来了，这下给我用爽了（附实测及提示词）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247500898&idx=1&sn=0ee0dbdfa3f25f01d6c4b772a5113409",
+          "published": "2026-11-25 14:30",
+          "raw_path": "raw/article/苍何/雷达-2026-11-30/AI 视频新斩杀线来了，这下给我用爽了（附实测及提示词）-4c2568619f.md"
+        }
+      ]
+    },
+    {
+      "account": "沉默王二",
+      "username": "gh_f0ee5948865f",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/chenmowanger/雷达-2026-11-30",
+      "added_articles": [
+        {
+          "id": "2247552262:1",
+          "title": "自从吸上了Gemini，根本停不下来。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552262&idx=1&sn=fbb298efc558508ff05e556273091ba4",
+          "published": "2026-11-27 15:39",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-11-30/自从吸上了Gemini，根本停不下来。-0d39f594d4.md"
+        },
+        {
+          "id": "2247552228:1",
+          "title": "谷歌又搞事情，Gemini 可以在 Claude Code/Codex 中带劲蹬了。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552228&idx=1&sn=45f3c3679d0d9fd9d523c56baabc5a12",
+          "published": "2026-11-26 14:13",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-11-30/谷歌又搞事情，Gemini 可以在 Claude Code_Codex 中带劲蹬了。-941822b535.md"
+        },
+        {
+          "id": "2247552209:1",
+          "title": "真人感拉满，讯飞语音大模型表现令人惊喜。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552209&idx=1&sn=395712b71166557d1404b3dac1450fed",
+          "published": "2026-11-25 14:21",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-11-30/真人感拉满，讯飞语音大模型表现令人惊喜。-1cb8870d6b.md"
+        }
+      ]
+    },
+    {
+      "account": "洛洛AI说",
+      "username": "gh_426cd27710df",
+      "fetched": 5,
+      "added": 0,
+      "skipped_existing": 5,
+      "failed": 0,
+      "directory": "raw/article/洛洛AI说/雷达-2026-11-30",
+      "added_articles": []
+    },
+    {
+      "account": "郭震AI",
+      "username": "gh_ce69fa698e90",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/郭震AI/雷达-2026-11-30",
+      "added_articles": [
+        {
+          "id": "2247526636:1",
+          "title": "终于WorkBuddy 支持多电脑任务迁移了，实测很香！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526636&idx=1&sn=a284e2f3fda6630d8c7c7717fa763c58",
+          "published": "2026-11-29 15:55",
+          "raw_path": "raw/article/郭震AI/雷达-2026-11-30/终于WorkBuddy 支持多电脑任务迁移了，实测很香！-ba94006e57.md"
+        },
+        {
+          "id": "2247526575:1",
+          "title": "实测网易这款AI语音输入法，快的离谱，还一分钱不收！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526575&idx=1&sn=6e15ebc512fb4264dd898c80ccc0131b",
+          "published": "2026-11-28 21:31",
+          "raw_path": "raw/article/郭震AI/雷达-2026-11-30/实测网易这款AI语音输入法，快的离谱，还一分钱不收！-71287f263d.md"
+        },
+        {
+          "id": "2247526411:1",
+          "title": "视频生成终于又有新模型，一口气实测了 6 条 AI 短片，性价比真的香！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526411&idx=1&sn=4f320e7296e417d4c25b7c1517629243",
+          "published": "2026-11-25 12:43",
+          "raw_path": "raw/article/郭震AI/雷达-2026-11-30/视频生成终于又有新模型，一口气实测了 6 条 AI 短片，性价比真的香！-8d792fc974.md"
+        }
+      ]
+    },
+    {
+      "account": "西羊石AI视频",
+      "username": "gh_f5c1e588b297",
+      "fetched": 5,
+      "added": 0,
+      "skipped_existing": 5,
+      "failed": 0,
+      "directory": "raw/article/西羊石AI视频/雷达-2026-11-30",
+      "added_articles": []
+    }
+  ]
+}

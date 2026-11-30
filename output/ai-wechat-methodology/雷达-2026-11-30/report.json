@@ -1,0 +1,410 @@
+{
+  "batch": "output/ai-wechat-methodology/雷达-2026-11-30",
+  "stats_dir": "output/ai-wechat-methodology/雷达-2026-11-30/stats-2026-11-30",
+  "baseline": [
+    {
+      "account": "路人甲TM",
+      "n": 2,
+      "median": 13319,
+      "min": 8506,
+      "max": 18133,
+      "median_like": 63,
+      "median_share": 803,
+      "median_comment": 16
+    },
+    {
+      "account": "摸鱼小李",
+      "n": 2,
+      "median": 13357,
+      "min": 11340,
+      "max": 15375,
+      "median_like": 89,
+      "median_share": 759,
+      "median_comment": 35
+    },
+    {
+      "account": "小林coding",
+      "n": 5,
+      "median": 18367,
+      "min": 11938,
+      "max": 26201,
+      "median_like": 19,
+      "median_share": 166,
+      "median_comment": 14
+    },
+    {
+      "account": "卡尔的AI沃茨",
+      "n": 2,
+      "median": 12887,
+      "min": 12731,
+      "max": 13044,
+      "median_like": 257,
+      "median_share": 1252,
+      "median_comment": 47
+    },
+    {
+      "account": "苍何",
+      "n": 4,
+      "median": 18942,
+      "min": 14869,
+      "max": 19178,
+      "median_like": 74,
+      "median_share": 546,
+      "median_comment": 18
+    },
+    {
+      "account": "沉默王二",
+      "n": 3,
+      "median": 16274,
+      "min": 1675,
+      "max": 21141,
+      "median_like": 43,
+      "median_share": 556,
+      "median_comment": 38
+    },
+    {
+      "account": "郭震AI",
+      "n": 3,
+      "median": 5639,
+      "min": 1806,
+      "max": 8303,
+      "median_like": 16,
+      "median_share": 175,
+      "median_comment": 36
+    }
+  ],
+  "anomalies": [],
+  "event_clusters": [],
+  "raw_without_source": [
+    "raw/article/lurenjiaTM/实测OiiOii最新Skill，这套电商组合堪称双十一王炸！.md",
+    "raw/article/lurenjiaTM/真正的双11来了！天猫预售居然免定金！.md",
+    "raw/article/西羊石AI视频/雷达-2026-11-16/卧槽，王者荣耀联名 LibTV 搞大事！这波 AI 视频大赛含金量拉满了-fd633b8192.md",
+    "raw/article/小林coding/雷达-2026-11-01/Anthropic直接掀桌：Code Review不再留给人-0844cd6d54.md",
+    "raw/article/小林coding/雷达-2026-11-01/淘汰Java岗，中国又一新兴岗位崛起！这将是程序员未来10年最好的方向。-0c8f44d39a.md",
+    "raw/article/小林coding/雷达-2026-11-02/震撼，DeepSeek开源超级 Agent 架构！-73e4b9bcff.md",
+    "raw/article/小林coding/雷达-2026-11-11/Anthropic直接劝退：慎用子 Agent！-e97495c88b.md",
+    "raw/article/小林coding/雷达-2026-11-13/100,000,000 Token 免费薅！爽玩 DeepSeek V4.1 Flash、GLM-5.3 ！-a2e6be742b.md",
+    "raw/article/小林coding/雷达-2026-11-14/Anthropic开源神级项目，专治黑心AI中转站！-1449bc4845.md",
+    "raw/article/小林coding/雷达-2026-11-14/工资到账119587.68元，爱你字节！-d75da9f44e.md",
+    "raw/article/小林coding/雷达-2026-11-23/重磅！Anthropic首次公开Claude记忆架构！-7900785d14.md",
+    "raw/article/小林coding/雷达-2026-11-30/潜入小红书内部，发现今年大厂校招的风向彻底变了-edc87bf449.md",
+    "raw/article/卡尔的AI沃茨/雷达-2026-11-13/一口气看懂黄仁勋辞职的所有瓜！比奥特曼两年前被免职还刺激-3291abd62b.md",
+    "raw/article/lurenjiaTM/雷达-2026-11-21/一起抓马！LibTV抓马剧场扶持计划上线，爆款最高30万元等你来拿-d8559ae414.md"
+  ],
+  "case_candidates": [
+    {
+      "article": "真人感拉满，讯飞语音大模型表现令人惊喜。",
+      "models": [
+        "DeepSeek",
+        "Qwen"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 5,
+        "step_hits": 1
+      },
+      "raw_path": "raw/article/chenmowanger/雷达-2026-11-30/真人感拉满，讯飞语音大模型表现令人惊喜。-1cb8870d6b.md",
+      "source_page": "wiki/sources/沉默王二PaiAgent讯飞语音六功能实测文章拆解.md"
+    },
+    {
+      "article": "自从吸上了Gemini，根本停不下来。",
+      "models": [
+        "Seedance",
+        "Gemini",
+        "Claude"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 4,
+        "step_hits": 3
+      },
+      "raw_path": "raw/article/chenmowanger/雷达-2026-11-30/自从吸上了Gemini，根本停不下来。-0d39f594d4.md",
+      "source_page": "wiki/sources/沉默王二Antigravity九份无人机与四新功能文章拆解.md"
+    },
+    {
+      "article": "谷歌又搞事情，Gemini 可以在 Claude Code/Codex 中带劲蹬了。",
+      "models": [
+        "Gemini",
+        "Claude",
+        "Codex"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 5,
+        "step_hits": 2
+      },
+      "raw_path": "raw/article/chenmowanger/雷达-2026-11-30/谷歌又搞事情，Gemini 可以在 Claude Code_Codex 中带劲蹬了。-941822b535.md",
+      "source_page": "wiki/sources/沉默王二gemini-api无状态CLI接入与原理文章拆解.md"
+    },
+    {
+      "article": "比Seedance便宜90%，这家中国公司把视频模型卷到了全球第一",
+      "models": [
+        "Seedance",
+        "LibTV"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 5,
+        "step_hits": 1
+      },
+      "raw_path": "raw/article/lurenjiaTM/雷达-2026-11-30/比Seedance便宜90%，这家中国公司把视频模型卷到了全球第一-3c2921ce75.md",
+      "source_page": "wiki/sources/路人甲TM_MAGI2四案例与Seedance对照实测.md"
+    },
+    {
+      "article": "5大场景实测新AI视频模型MAGI-2，5毛/秒10倍价差的斩杀线我看着都害怕",
+      "models": [
+        "Seedance",
+        "LibTV",
+        "Opus",
+        "Sora"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 5,
+        "step_hits": 1
+      },
+      "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-11-30/5大场景实测新AI视频模型MAGI-2，5毛_秒10倍价差的斩杀线我看着都害怕-4b867f8069.md",
+      "source_page": "wiki/sources/卡尔MAGI2五场景十条30秒视频实测文章拆解.md"
+    },
+    {
+      "article": "分享6个快速学习陌生领域的新技巧，黎曼猜想我都能看懂了。",
+      "models": [
+        "WorkBuddy",
+        "Claude",
+        "Codex",
+        "Opus"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 2,
+        "step_hits": 1
+      },
+      "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-11-30/分享6个快速学习陌生领域的新技巧，黎曼猜想我都能看懂了。-c7a0c477e2.md",
+      "source_page": "wiki/sources/卡尔Hy4Flash六步学习法与记忆宫殿文章拆解.md"
+    },
+    {
+      "article": "又一个国产语音大模型站起来了！实测效果恐怖如斯...",
+      "models": [
+        "Gemini",
+        "Qwen"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 6,
+        "step_hits": 2
+      },
+      "raw_path": "raw/article/小林coding/雷达-2026-11-30/又一个国产语音大模型站起来了！实测效果恐怖如斯-ca770d27af.md",
+      "source_page": "wiki/sources/小林讯飞语音大模型会议转写对照文章拆解.md"
+    },
+    {
+      "article": "被 GLM-5.4 惊艳到了！我狂烧5800万Token复刻了「分手厨房」游戏",
+      "models": [
+        "Claude",
+        "Opus"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 2,
+        "step_hits": 2
+      },
+      "raw_path": "raw/article/小林coding/雷达-2026-11-30/被 GLM-5.4 惊艳到了！我狂烧5800万Token复刻了「分手厨房」游戏-c97b559c6b.md",
+      "source_page": "wiki/sources/小林GLM5.4六阶段分手厨房实测文章拆解.md"
+    },
+    {
+      "article": "AI 工作台搬进 RTX Spark，Token 从此自由了",
+      "models": [
+        "DeepSeek",
+        "MiniMax",
+        "Qwen"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 2,
+        "step_hits": 1
+      },
+      "raw_path": "raw/article/摸鱼小李/雷达-2026-11-30/AI 工作台搬进 RTX Spark，Token 从此自由了-3928628811.md",
+      "source_page": "wiki/sources/摸鱼小李_华硕ProArtGR1X本地生图与工作台实测.md"
+    },
+    {
+      "article": "豆包工作上线剪映，口播剪辑有帮手了！",
+      "models": [
+        "Seedance",
+        "豆包"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 2,
+        "step_hits": 0
+      },
+      "raw_path": "raw/article/摸鱼小李/雷达-2026-11-30/豆包工作上线剪映，口播剪辑有帮手了！-f5225ee63f.md",
+      "source_page": "wiki/sources/摸鱼小李_豆包工作剪映插件口播粗剪实测.md"
+    },
+    {
+      "article": "AI 视频新斩杀线来了，这下给我用爽了（附实测及提示词）",
+      "models": [
+        "Seedance",
+        "LibTV"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 3,
+        "step_hits": 0
+      },
+      "raw_path": "raw/article/苍何/雷达-2026-11-30/AI 视频新斩杀线来了，这下给我用爽了（附实测及提示词）-4c2568619f.md",
+      "source_page": "wiki/sources/苍何MAGI2游戏战斗与广告复刻实测文章拆解.md"
+    },
+    {
+      "article": "全国产算力模型，近 300B 参数，猛猛干活",
+      "models": [
+        "WorkBuddy",
+        "Codex"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 3,
+        "step_hits": 1
+      },
+      "raw_path": "raw/article/苍何/雷达-2026-11-30/全国产算力模型，近 300B 参数，猛猛干活-703e50e075.md",
+      "source_page": "wiki/sources/苍何Xing4.1国产285B四场景实测文章拆解.md"
+    },
+    {
+      "article": "海外惊现匿名模型，限时免费， 圈里已经玩疯了",
+      "models": [
+        "Qwen"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 4,
+        "step_hits": 1
+      },
+      "raw_path": "raw/article/苍何/雷达-2026-11-30/海外惊现匿名模型，限时免费， 圈里已经玩疯了-d8cd4c31c0.md",
+      "source_page": "wiki/sources/苍何HungerG四场景3D物理与对账实测文章拆解.md"
+    },
+    {
+      "article": "用 WorkBuddy 自动总结微信群聊消息，夯！",
+      "models": [
+        "WorkBuddy",
+        "DeepSeek",
+        "Codex"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 2,
+        "step_hits": 2
+      },
+      "raw_path": "raw/article/苍何/雷达-2026-11-30/用 WorkBuddy 自动总结微信群聊消息，夯！-95fbd6b441.md",
+      "source_page": "wiki/sources/苍何WorkBuddy电脑操控微信群聊与办公实测文章拆解.md"
+    },
+    {
+      "article": "实测网易这款AI语音输入法，快的离谱，还一分钱不收！",
+      "models": [
+        "WorkBuddy",
+        "豆包"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 2,
+        "step_hits": 0
+      },
+      "raw_path": "raw/article/郭震AI/雷达-2026-11-30/实测网易这款AI语音输入法，快的离谱，还一分钱不收！-71287f263d.md",
+      "source_page": "wiki/sources/郭震网易叭哥说五场景语音输入实测文章拆解.md"
+    },
+    {
+      "article": "终于WorkBuddy 支持多电脑任务迁移了，实测很香！",
+      "models": [
+        "WorkBuddy"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 3,
+        "step_hits": 0
+      },
+      "raw_path": "raw/article/郭震AI/雷达-2026-11-30/终于WorkBuddy 支持多电脑任务迁移了，实测很香！-ba94006e57.md",
+      "source_page": "wiki/sources/郭震WorkBuddy跨电脑迁移与分组关联实测文章拆解.md"
+    }
+  ],
+  "analysis_scope": {
+    "covered": 21,
+    "deep": 19,
+    "registration_only": 1,
+    "excluded_without_source": 1,
+    "reused": 1,
+    "case_cards": 19,
+    "batch_unreviewed": 0,
+    "coverage": "coverage.json",
+    "note": "本轮新增 21 篇全部完成覆盖：19 篇深拆新建 source 页并各补 1 张原作者案例设计参考卡（含自动规则未命中的路人甲TM RunningHub Motion、苍何 Xing 4.1-Preview、卡尔 MAGI-2 三篇；沉默王二 gemini-api 卡严格限定为 v0.5.0 本地安装、免费层接口探测与 4 组指令 --dry-run 校验）；1 篇（小林coding 小红书校招沙龙见闻）按纯资讯转述仅登记排除不建 source；1 篇（小林coding 劝大家不要过度担心失业）按同作品再发复用小林Agent就业保薪课程推广文章拆解.md 并登记排除理由。全批互动统计 21/21 成功，各号样本 n=2–5 不构成长期日常基线或传播因果。"
+  },
+  "median_by_account": {
+    "路人甲TM": 13319,
+    "摸鱼小李": 13357,
+    "小林coding": 18367,
+    "卡尔的AI沃茨": 12887,
+    "苍何": 18942,
+    "沉默王二": 16274,
+    "郭震AI": 5639
+  }
+}

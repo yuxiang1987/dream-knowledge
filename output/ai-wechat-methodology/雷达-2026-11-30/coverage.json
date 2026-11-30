@@ -1,0 +1,439 @@
+[
+  {
+    "account": "路人甲TM",
+    "id": "2247524970:1",
+    "title": "别再盲目冲Opus5.5了！我用Runninghub省下50%成本，终于蹭上了Vibe知识大赏的流量",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247524970&idx=1&sn=db4df27bd1ab25da42556ac79bf93c61",
+    "published": "2026-11-26 18:19",
+    "raw_path": "raw/article/lurenjiaTM/雷达-2026-11-30/别再盲目冲Opus5.5了！我用Runninghub省下50%成本，终于蹭上了Vibe知识大赏的流量-d588a4b4c0.md",
+    "raw_sha256": "5a141eab65ae2114bb4ca7aee2fb99ac8ba7f8784672345e3072838f465db088",
+    "body_sha256": "d588a4b4c0411bb0a13cebe5555d4b0a560afccb9c282af1880e68cb9e499f16",
+    "disposition": "deep",
+    "reason": "作者使用 RunningHub Motion（小蓝人模型）粘贴虎符资料完成五步科普动画生成，含中途改 16:9 画幅、分镜短段试片与控制台修改，缺 50% 成本同题账单。",
+    "anchors": [
+      "这里我选的是小蓝人模型，因为我在用的时候去了解了一下，就这个小蓝人模型比别家便宜70%，就是比用opus5.5的其他平台便宜50%。",
+      "这一步可以看到有个面板，上面是任务进度，他把任务分成了五步，提交需求——沟通提案——确认分镜——制作视频——检查与交付。",
+      "最重要的是，他下面有两个功能，一个是短段试片，还有一个是改这一镜，再看右侧对话框，还可以随时在这里修改分镜内容。",
+      "如果你也想跟风做这种Vibe知识短视频，或者是其他的类型视频，可以去RunningHub找找Motion，官网首页banner、RHTV画布还有Runow里面都能找到入口，只要给一份资料，就能有一条自己想要的AI视频。"
+    ],
+    "source_path": "wiki/sources/路人甲TM_RunningHubMotion虎符科普拆解.md",
+    "author_path": "wiki/topics/路人甲TM文章经营全景.md",
+    "case_card": "案例：RunningHub Motion“小蓝人模型”古代虎符 MG 科普动画流程（路人甲TM，2026-11-26）"
+  },
+  {
+    "account": "路人甲TM",
+    "id": "2247524924:1",
+    "title": "比Seedance便宜90%，这家中国公司把视频模型卷到了全球第一",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247524924&idx=1&sn=74f6fb2b7ff60b3550e4f2546c685b52",
+    "published": "2026-11-25 20:03",
+    "raw_path": "raw/article/lurenjiaTM/雷达-2026-11-30/比Seedance便宜90%，这家中国公司把视频模型卷到了全球第一-3c2921ce75.md",
+    "raw_sha256": "7e6897acf6723bcd6da7b0b26e3010617065097145b15c707bf9127ced4ae430",
+    "body_sha256": "3c2921ce75089759e7f9707089a5db75f6f86a4b618fa5be7b162806c645b677",
+    "disposition": "deep",
+    "reason": "作者在 LibTV 跑 MAGI-2 四大案例（86 秒 1080P 花 46.56 元），Case 2–4 对照 Seedance 2.5，明确保留各自胜负与皮影数量因果双双未过。",
+    "anchors": [
+      "每个按「测什么 → 成片 → 对比优缺点 → 花费 → MAGI-2适合做什么视频」展开",
+      "MAGI-2（上）：青柑被刀横向劈，却是竖着裂开；开场水珠没有落下，主体偏小、居中，四周留白多，构图偏保守。",
+      "测评结论：两款模型均未通过严格的数量控制测试。 能够理解故事的发展方向，并不意味着能够准确执行事件次数及其对应关系。",
+      "这次四个案例，全部用MAGI-2的1080P生成，总时长86秒，一共花了46.56元。按照同规格的刊例价，换成Seedance 2.5，大概要花上十倍的钱。"
+    ],
+    "source_path": "wiki/sources/路人甲TM_MAGI2四案例与Seedance对照实测.md",
+    "author_path": "wiki/topics/路人甲TM文章经营全景.md",
+    "case_card": "案例：MAGI-2 四类长视频与 Seedance 2.5 同台对照及 86 秒成本核算（路人甲TM，2026-11-25）"
+  },
+  {
+    "account": "摸鱼小李",
+    "id": "2247492343:1",
+    "title": "豆包工作上线剪映，口播剪辑有帮手了！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492343&idx=1&sn=3f2f6350616b0ec74b103f03dfbdb6b7",
+    "published": "2026-11-27 17:15",
+    "raw_path": "raw/article/摸鱼小李/雷达-2026-11-30/豆包工作上线剪映，口播剪辑有帮手了！-f5225ee63f.md",
+    "raw_sha256": "1037230e77c6c1d32d541cc9dd684a63cab951c962bb76e062e920a81de61713",
+    "body_sha256": "f5225ee63f6dbea89c60442a703a20f04a31f88db1b50543d70171cb56b4e9ae",
+    "disposition": "deep",
+    "reason": "作者按朋友「野生剪辑小阿熊」出题实测豆包工作 × 剪映专业版 11.9.1+ 插件（6 条口播粗剪提示词与剪辑说明 + 3 分钟开箱包装与 Seedance 2.5 补画面），自承仍属新手剪辑助理。",
+    "anchors": [
+      "剪映专业版更新至 11.9.1 及以上版本。打开豆包工作在对话框里点击“加号”-插件-输入“剪映”，即可直接在对话中使用这个插件（需本地电脑模式）。",
+      "使用剪映 MCP 完成。帮我把这些口播素材按文案剪成一条粗剪。",
+      "如果有哪些时间点微调，可以直接调整剪辑说明，再次发送给豆包工作即可，这一点很想和人类剪辑师协同的流程",
+      "整体用下来：粗剪已经能放心交出去，包装还是初级、能满足简单需求，补画面是个不错的加分项。能力上，它目前还是个新手剪辑助理。"
+    ],
+    "source_path": "wiki/sources/摸鱼小李_豆包工作剪映插件口播粗剪实测.md",
+    "author_path": "wiki/topics/摸鱼小李文章写法拆解.md",
+    "case_card": "案例：豆包工作 × 剪映专业版口播按文案粗剪与开箱包装/AI 补画面（摸鱼小李，2026-11-27）"
+  },
+  {
+    "account": "摸鱼小李",
+    "id": "2247492197:1",
+    "title": "AI 工作台搬进 RTX Spark，Token 从此自由了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492197&idx=1&sn=21dc9144761687a24a6765f250674f50",
+    "published": "2026-11-23 20:05",
+    "raw_path": "raw/article/摸鱼小李/雷达-2026-11-30/AI 工作台搬进 RTX Spark，Token 从此自由了-3928628811.md",
+    "raw_sha256": "e645ec20db3734e159351e56dd3b2238c378cec80592f8bf4faead7af85d50e3",
+    "body_sha256": "3928628811c2e9b0a2c0d4c95f2303831000808200353a5841393d2a2bd555f4",
+    "disposition": "deep",
+    "reason": "作者测试华硕朋友寄测的 ProArt GR1X（RTX Spark N1X 64G）：ComfyUI 7 版本 210 张生图 7h5m + LM Studio 10 文本模型 + Anydoc/FunASR/ComfyUI 组成“日序”工作台。",
+    "anchors": [
+      "上周华硕的朋友问我想不想测一台新机器的时候，我以为又是一台。他说，你收到货就知道了，2天后，我收到了机器",
+      "我在 ComfyUI 里测了 4 个图像模型、7 个版本：MiniMax H3 四个量化版，Qwen Image 2.1 标准版和 Turbo 版，FLUX 3 Klein。文生图、改图各跑 1K、2K、4K，每档 5 张。",
+      "210 张全部跑完，用了 7 小时 5 分钟。",
+      "想省点内存的话，Qwen3.5 9B 也可以，模型文件约 6.6 GB，2.7秒左右出正文，10 道数学题全对。"
+    ],
+    "source_path": "wiki/sources/摸鱼小李_华硕ProArtGR1X本地生图与工作台实测.md",
+    "author_path": "wiki/topics/摸鱼小李文章写法拆解.md",
+    "case_card": "案例：华硕 ProArt GR1X（RTX Spark N1X 64G）210 张生图压测与本地“日序”工作台（摸鱼小李，2026-11-23）"
+  },
+  {
+    "account": "小林coding",
+    "id": "2247566806:1",
+    "title": "潜入小红书内部，发现今年大厂校招的风向彻底变了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566806&idx=1&sn=6342920913f749721092d4a0edf17cbb",
+    "published": "2026-11-29 15:16",
+    "raw_path": "raw/article/小林coding/雷达-2026-11-30/潜入小红书内部，发现今年大厂校招的风向彻底变了-edc87bf449.md",
+    "raw_sha256": "965f8704bef218737ca90cdfbc81b45a9f024d008799a8b6fea1aabc7f15fd17",
+    "body_sha256": "edc87bf449f010aaa023640a6e488c50fa49317a11e7767b05f38a875be47179",
+    "disposition": "exclude_registration_only",
+    "reason": "受邀参加小红书 REDpath 校招技术沙龙的现场见闻与讲者分享转述，面向 2027 届求职择业，无作者本人 AI 工具部署、实操或产品评测，按纯资讯与校招见闻转述只登记不深拆。",
+    "anchors": [
+      "前段时间，我正好受邀去小红书北京工区，参加了一场他们办的 REDpath校招技术沙龙。",
+      "如果你正在纠结第一份工作怎么选，与其光盯着哪家光环大。"
+    ],
+    "source_path": null,
+    "author_path": "wiki/topics/小林coding文章写法拆解.md",
+    "case_card": null
+  },
+  {
+    "account": "小林coding",
+    "id": "2247566805:1",
+    "title": "刚刚，纯血国产285B模型登场！首批实测来了，结果有点意外...",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566805&idx=1&sn=adb9a149822732a37e334832799612fd",
+    "published": "2026-11-27 18:24",
+    "raw_path": "raw/article/小林coding/雷达-2026-11-30/刚刚，纯血国产285B模型登场！首批实测来了，结果有点意外-b66d491320.md",
+    "raw_sha256": "e7ede875deb68ad1e626a2d2aaa08182e8bdf7936e6106f11e349ee97c141ded",
+    "body_sha256": "b66d4913205c982fc38e24af155d71c24a01db2e84c4d280a37e38c32d8745a3",
+    "disposition": "deep",
+    "reason": "作者用天翼 AI Anthropic 兼容接口接 Claude Code 测 Xing4.1-Preview（285B/17B MoE），完成加班游戏、3D 键盘拆解台与模拟面试官，明示并发 429 限流与手调装配演示。",
+    "anchors": [
+      "这里提醒一下，每分钟的 token 有上限，几个任务同时开容易撞上 429 限流，一个一个跑会稳一些。",
+      "键帽、配列、配色和拆解顺序这些细节是都很不错的，下面装配和演示都是调完的样子。",
+      "报告里需要补强的地方有一条：简历写的是 RocketMQ 延迟消息，面试口头却说成 RabbitMQ，疑似简历包装或技术混淆。",
+      "对国产万卡训模型好奇的同学，可以关注今天 11 月 27 到 29 号的直播，中国电信联合新华网连开三天大模型训练直播，实时公开训练数据看板，顺带安排了 8 场技术公开课，请来吴晓波、华为昇腾和星辰实验室一线专家开聊。"
+    ],
+    "source_path": "wiki/sources/小林Xing4.1国产285B三任务实测文章拆解.md",
+    "author_path": "wiki/topics/小林coding文章写法拆解.md",
+    "case_card": "案例：Xing4.1-Preview（285B 国产算力模型）接入 Claude Code 三任务与简历矛盾拆穿（小林coding，2026-11-27）"
+  },
+  {
+    "account": "小林coding",
+    "id": "2247566804:1",
+    "title": "劝大家不要过度担心失业。。。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566804&idx=1&sn=70e99734057093f7c39fc05dff2783ad",
+    "published": "2026-11-27 14:12",
+    "raw_path": "raw/article/小林coding/雷达-2026-11-30/劝大家不要过度担心失业。。。-ce95715718.md",
+    "raw_sha256": "6b05faf01e1a252e53d1fba3f917c126c434ea253ac68b32034f75f6f93c4648",
+    "body_sha256": "ce957157189eb17c7c7acd4c46ee25fbfa88940005190e1fb976ed2dc815c771",
+    "disposition": "reuse_registration_only",
+    "reason": "同作品改写再发（复用小林Agent就业保薪课程推广文章拆解.md，保留三版原文）且属薪资转型焦虑与《AI大模型工程师培养计划》保薪课程咨询推广，只登记不深拆。",
+    "anchors": [
+      "我们打造了一个《AI大模型工程师培养计划》",
+      "扫码添加顾问，备注 “咨询课程”"
+    ],
+    "source_path": "wiki/sources/小林Agent就业保薪课程推广文章拆解.md",
+    "author_path": "wiki/topics/小林coding文章写法拆解.md",
+    "case_card": null
+  },
+  {
+    "account": "小林coding",
+    "id": "2247566794:1",
+    "title": "又一个国产语音大模型站起来了！实测效果恐怖如斯...",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566794&idx=1&sn=3cb3ec5adf3ab9e00f9c80afbfb84eb1",
+    "published": "2026-11-26 15:26",
+    "raw_path": "raw/article/小林coding/雷达-2026-11-30/又一个国产语音大模型站起来了！实测效果恐怖如斯-ca770d27af.md",
+    "raw_sha256": "156a5854a781f3cea1067707f69f47625e7c814134ecafa40f0e0753a874b475",
+    "body_sha256": "ca770d27afc6e19ce9367bfe38cefc130dfada9de608f6ed581e5042d50ac5dc",
+    "disposition": "deep",
+    "reason": "作者领 5 小时个人免费包跑 4.2 小时 AliMeeting 会议数据集对照 Whisper large-v3 与 FunASR，保留各家漏字及仅测普通话边界，附年终大促算账。",
+    "anchors": [
+      "个人认证就送 5 小时的转写时长，企业认证送 50 小时。我这批会议录音加起来 4.2 小时，个人送的就够全跑一遍，那肯定是先白嫖为敬了😂",
+      "字错率这一项，讯飞录音文件转写（大模型版）比 Whisper 和 FunASR 都低了九到十个百分点。",
+      "录音里带方言的，这次我测的是普通话，方言效果大家最好拿自家录音试一下。",
+      "• 全场 7 折，上不封顶"
+    ],
+    "source_path": "wiki/sources/小林讯飞语音大模型会议转写对照文章拆解.md",
+    "author_path": "wiki/topics/小林coding文章写法拆解.md",
+    "case_card": "案例：讯飞录音文件转写大模型版 4.2 小时 AliMeeting 会议数据集对照评测（小林coding，2026-11-26）"
+  },
+  {
+    "account": "小林coding",
+    "id": "2247566722:1",
+    "title": "被 GLM-5.4 惊艳到了！我狂烧5800万Token复刻了「分手厨房」游戏",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566722&idx=1&sn=35aefb65ce529009c6d62362bbdea892",
+    "published": "2026-11-25 10:46",
+    "raw_path": "raw/article/小林coding/雷达-2026-11-30/被 GLM-5.4 惊艳到了！我狂烧5800万Token复刻了「分手厨房」游戏-c97b559c6b.md",
+    "raw_sha256": "f4ef40128681febefd825c3bd3a3c08fc88b8620d18bc629f144c1925b1403c1",
+    "body_sha256": "c97b559c6bd7a6559a7925c6853aac176bec1512ff8b5b3f0991425886fdaa6a",
+    "disposition": "deep",
+    "reason": "作者测 GLM-5.4（3D Blender 鹈鹕渲染 2h20m、天坛/艺术史对比 GLM-5.3、6 阶段完整提示词复刻单文件《分手厨房》2h37m 耗近 5800 万 Token）。",
+    "anchors": [
+      "我花了不到 3 小时、狂烧 5800 万 Token，直接用 GLM-5.4 从零复刻了一款《分手厨房》。哦不，人家正经名字叫《胡闹厨房》，而且真能双人同屏一起玩！",
+      "注意啊，我的提示词里可半个字都没提 Blender，但它理解了「最精细、最精美」的需求，顺手扫了一眼发现我电脑上装了 Blender，判断这是做出电影级视频最必要的工具，自己就调起来了。",
+      "走完这 6 个阶段，总共花了 2 小时 37 分钟，累计消耗近 5800 万 Token，最终把这套能双人同屏玩的《分手厨房》给肝了出来。",
+      "但这次我连续叠了 6 轮需求，到了最后塞进洗碗和火灾蔓延这么复杂的状态机，GLM-5.4 依然能稳稳接住"
+    ],
+    "source_path": "wiki/sources/小林GLM5.4六阶段分手厨房实测文章拆解.md",
+    "author_path": "wiki/topics/小林coding文章写法拆解.md",
+    "case_card": "案例：GLM-5.4 6 阶段 5800 万 Token 复刻单文件 3D《分手厨房》与 Blender 自主调用（小林coding，2026-11-25）"
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "id": "2247514179:1",
+    "title": "分享6个快速学习陌生领域的新技巧，黎曼猜想我都能看懂了。",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514179&idx=1&sn=51fd6879188986ca4232d9403697219e",
+    "published": "2026-11-26 18:08",
+    "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-11-30/分享6个快速学习陌生领域的新技巧，黎曼猜想我都能看懂了。-c7a0c477e2.md",
+    "raw_sha256": "7fc263a79f602843148d61507e06f8a5209dd34ccdd459dba8050d7e1cddf006",
+    "body_sha256": "c7a0c477e2523f32ed0628750ed4b5560904c3537bdc4b1b69c0528860d12deb",
+    "disposition": "deep",
+    "reason": "作者在 WorkBuddy V5.11.3 用限免 Hy4 flash 演示 6 步降维学习与记忆宫殿（4m51s 读 6 文件）及跨设备迁移，含 5 条带占位符提示词；外部数学证明新闻标作者转述。",
+    "anchors": [
+      "现在学陌生领域，卡住我们的早就不只是找不到资料，是AI输出太硬核，我人脑消化不良。",
+      "Hy4 flash搜完16个来源，直接交出一个深色科普动画网页，分幕字幕、播放条和几何动效。",
+      "跑了 4 分 51 秒，它读完 6 份文件，直接生成了一张可交互的记忆宫殿对照卡网页。",
+      "我拿手边一台空白Windows电脑和 Mac mini 实测了一下，两台都升到V5.11.3，登同一账号，保持 Mac 在线并打开允许移动设备远程连接。"
+    ],
+    "source_path": "wiki/sources/卡尔Hy4Flash六步学习法与记忆宫殿文章拆解.md",
+    "author_path": "wiki/topics/卡尔的AI沃茨文章写法拆解.md",
+    "case_card": "案例：WorkBuddy V5.11.3 × Hy4 flash 六步降维学习工作流与记忆宫殿/跨设备迁移（卡尔的AI沃茨，2026-11-26）"
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "id": "2247514143:1",
+    "title": "5大场景实测新AI视频模型MAGI-2，5毛/秒10倍价差的斩杀线我看着都害怕",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514143&idx=1&sn=28f2d293622f3830a5c7ea386a823288",
+    "published": "2026-11-25 17:16",
+    "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-11-30/5大场景实测新AI视频模型MAGI-2，5毛_秒10倍价差的斩杀线我看着都害怕-4b867f8069.md",
+    "raw_sha256": "a6a84d78ddae5f9f0cc60022b31107d3bd87fea25dddc940e194f561d3bee0dc",
+    "body_sha256": "4b867f806980fcb3f8856d7d674c1bbf83fc1de486a726e8ad470f35007e3035",
+    "disposition": "deep",
+    "reason": "作者（及第 10 例工作室小伙伴）在 LibTV 跑 MAGI-2 五场景 10 条视频，含变身打斗对比 Seedance 2.5 Flash 与完整 XML 动效词，留出废片成本账空白。",
+    "anchors": [
+      "我和Seedance 2.5 Flash做了一个对比，画面逻辑没有问题，打斗设计的也很爽，但大动作中人脸五官和身体很快就会融化漂移，果然原生1080p爽啊。",
+      "更难得的是后半段画面中真的一根手指都没出现，灰色衣领在鼻梁和下巴上撑开的衣服形变也很自然，既没穿模也没破坏脸部光影。",
+      "最后我们工作室小伙伴设计了一个很有趣的case，用三合一分屏测它对多视口空间逻辑与跨屏运动交互的理解",
+      "做内容和做短片的朋友心里都清楚，好镜头从来不是第一遍就能碰出来的，几乎每一段都要出个几版废片。"
+    ],
+    "source_path": "wiki/sources/卡尔MAGI2五场景十条30秒视频实测文章拆解.md",
+    "author_path": "wiki/topics/卡尔的AI沃茨文章写法拆解.md",
+    "case_card": "案例：MAGI-2 五大场景 10 条视频（微表情、武侠打斗、XML 代码动效与三合一分屏）（卡尔的AI沃茨，2026-11-25）"
+  },
+  {
+    "account": "苍何",
+    "id": "2247500959:1",
+    "title": "海外惊现匿名模型，限时免费， 圈里已经玩疯了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247500959&idx=1&sn=163ffd6370aa0dcaf78be48fa8ae96a4",
+    "published": "2026-11-28 18:18",
+    "raw_path": "raw/article/苍何/雷达-2026-11-30/海外惊现匿名模型，限时免费， 圈里已经玩疯了-d8cd4c31c0.md",
+    "raw_sha256": "165bfceab98261c081bed54bbd188ba43b25e25fa0e109675b78cc4cbae48392",
+    "body_sha256": "d8cd4c31c078b0d9fdf587144cf6c25588c516c828c45db65834b763698dfe79",
+    "disposition": "deep",
+    "reason": "作者在 Qoder 用匿名模型 HungerG 实跑 SpaceX 3D（大改视觉后 31 项单测全绿）、1,015 条消费看板、龙舟老站改版保 4 交互、12 笔差旅对账（EXP-11 留空标待确认）。",
+    "anchors": [
+      "好家伙，HungerG 这回只动了渲染层和界面，底层物理代码一行没碰坏，31 项单测和构建全绿。",
+      "然后丢给它一张东方美学夜渡的参考图，让它照着重构，4 个交互一个不能丢。",
+      "同时特意交代了一句：拍照件里被污损、水渍、折痕或者印章挡住看不清的地方，直接留空标「待确认」并写清原因，千万别照抄明细表，也别自己猜。",
+      "单元格干干净净留空，标上「待确认」，顺便写清了原因：金额被水渍和红章盖住认不出来，票号后 6 位被折痕遮挡，只能看到前 14 位。"
+    ],
+    "source_path": "wiki/sources/苍何HungerG四场景3D物理与对账实测文章拆解.md",
+    "author_path": "wiki/topics/苍何文章写法拆解.md",
+    "case_card": "案例：Qoder 匿名模型 HungerG 四场景工程交付（SpaceX 3D 物理回归、千条消费对账、老站保留交互与模糊小票拒猜）（苍何，2026-11-28）"
+  },
+  {
+    "account": "苍何",
+    "id": "2247500930:1",
+    "title": "全国产算力模型，近 300B 参数，猛猛干活",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247500930&idx=1&sn=ae960fc3f76663e84993a3a46e59795d",
+    "published": "2026-11-27 19:11",
+    "raw_path": "raw/article/苍何/雷达-2026-11-30/全国产算力模型，近 300B 参数，猛猛干活-703e50e075.md",
+    "raw_sha256": "0d26da9f04b132db617a3fc4323fcc499b781c358df7866ab1112cf86034b142",
+    "body_sha256": "703e50e07584795488acf9956f04522459b476cc4e9d22fe3f7d1e076348f47f",
+    "disposition": "deep",
+    "reason": "作者在 WorkBuddy 测 Xing 4.1-Preview（285B/17B MoE）四场景（消费看板、3D 扫雷、CodexGuide 审查、白皮书 PPT），并主动列出高并发、榜单与商业定价三大未解追问。",
+    "anchors": [
+      "根据官方公布的数据，这些优化带来了约 15%—30% 的端到端训练吞吐提升，在长序列训练场景下，收益更加明显。",
+      "做一个“2026 个人年度消费复盘与隐形吞金兽”一屏交互监控看板，单 HTML 文件实现，内置一份真实感强的全年仿真消费数据。",
+      "目前，据说 Xing 4.1-Preview 已经在中国电信内部的 TeleAgent 场景开展了大规模试用，围绕复杂任务规划、多轮工具调用和连续任务执行等能力进行实际业务验证。",
+      "不过，实测完这几轮，再结合官方公布的信息，我心里反倒冒出了几个更想搞明白的问题。"
+    ],
+    "source_path": "wiki/sources/苍何Xing4.1国产285B四场景实测文章拆解.md",
+    "author_path": "wiki/topics/苍何文章写法拆解.md",
+    "case_card": "案例：Xing 4.1-Preview（285B）在 WorkBuddy 中四场景实操体验（苍何，2026-11-27）"
+  },
+  {
+    "account": "苍何",
+    "id": "2247500925:1",
+    "title": "用 WorkBuddy 自动总结微信群聊消息，夯！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247500925&idx=1&sn=4e936e1e4fa4d6a18ba26960305e7fd9",
+    "published": "2026-11-27 17:18",
+    "raw_path": "raw/article/苍何/雷达-2026-11-30/用 WorkBuddy 自动总结微信群聊消息，夯！-95fbd6b441.md",
+    "raw_sha256": "2fd0dbd1a581553b18c1ec9f71833a0f77bb1093d9df9a438c8d42f8051a31b0",
+    "body_sha256": "95fbd6b441f0ecd6e0b7c934c4bdd0e837f26eac52566b752ef67214de67c5f1",
+    "disposition": "deep",
+    "reason": "作者测 WorkBuddy Computer Use（众测）接微信流总结 DeepSeek 群聊、定时汇报与发消息，明言速度偏慢且不建议全自动发消息，附体检清缓存/WPS/PDF 合页场景。",
+    "anchors": [
+      "之前我也尝试过用 Codex 的 Computer Use 操作微信，不过会出现微信闪退的情况。用 WorkBuddy 就比较稳定。",
+      "实测下来，通过 Computer Use 操作微信的速度确实有点慢，不过好在整个链路已经跑通了。",
+      "但老实说，有点慢，哈哈哈，不过如果全自动化了，也是个麻烦事，这种玩法也不建议大家使用了。",
+      "⚠️ 这里提醒一下大家：涉及文件删除的操作，一定一定一定要仔细检查，重要文件提前备份！"
+    ],
+    "source_path": "wiki/sources/苍何WorkBuddy电脑操控微信群聊与办公实测文章拆解.md",
+    "author_path": "wiki/topics/苍何文章写法拆解.md",
+    "case_card": "案例：WorkBuddy Computer Use 联动微信流总结群聊与三大桌面文件整理（苍何，2026-11-27）"
+  },
+  {
+    "account": "苍何",
+    "id": "2247500898:1",
+    "title": "AI 视频新斩杀线来了，这下给我用爽了（附实测及提示词）",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247500898&idx=1&sn=0ee0dbdfa3f25f01d6c4b772a5113409",
+    "published": "2026-11-25 14:30",
+    "raw_path": "raw/article/苍何/雷达-2026-11-30/AI 视频新斩杀线来了，这下给我用爽了（附实测及提示词）-4c2568619f.md",
+    "raw_sha256": "28a1e1adcc4df53cfe8b78ddd7a8eff35a872c56c59e50418bd67da56bbc4443",
+    "body_sha256": "4c2568619f3ce5e250feb5ea693dc3a612a31f60b590be02ef657e56152ce87c",
+    "disposition": "deep",
+    "reason": "作者在 LibTV 测 MAGI-2（游戏 HUD、8 场景打斗、第三方 Just_sharon7 词、V2V 与汽车 TVC），报出 1080P 30s 耗 360 积分/5–6 分钟并指出 V2V 音频还原不足。",
+    "anchors": [
+      "第 18 秒轻功越过断崖落地时，左上角蓝色内力条精准掉到一半，红血条保持满格，后半程也没有回弹。",
+      "第三条是纯文生 30 秒电影感叙事，没有给任何参考图，直接用了Just_sharon7的提示词，一次就直接生成了这个非常不错的电影感镜头。",
+      "对比这两段视频能听出来，MAGI-2 目前的音频生成和音频参考体验还不够理想，配乐还原度不如画面那么贴合。",
+      "分辨率选 1080P、时长拉满 30 秒，在 LibTV 里单次消耗 360 积分。"
+    ],
+    "source_path": "wiki/sources/苍何MAGI2游戏战斗与广告复刻实测文章拆解.md",
+    "author_path": "wiki/topics/苍何文章写法拆解.md",
+    "case_card": "案例：MAGI-2 游戏 HUD 一镜到底、8 场景仙侠战斗、V2V 复刻与 360 积分/5–6 分钟账单（苍何，2026-11-25）"
+  },
+  {
+    "account": "沉默王二",
+    "id": "2247552262:1",
+    "title": "自从吸上了Gemini，根本停不下来。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552262&idx=1&sn=fbb298efc558508ff05e556273091ba4",
+    "published": "2026-11-27 15:39",
+    "raw_path": "raw/article/chenmowanger/雷达-2026-11-30/自从吸上了Gemini，根本停不下来。-0d39f594d4.md",
+    "raw_sha256": "e06b12d9becfa38349b824fe798bc00fbe83305b33434369e30ace3525eb2350",
+    "body_sha256": "0d39f594d42d38ae7d1061aeb42eb88044869bb0b9e76e81534cf2cb1032df84",
+    "disposition": "deep",
+    "reason": "作者实操 GTA 6、九份 Three.js v1→v3 迭代接力本地 Blender+Seedance 2.5，并详解 WebMCP/Checklist/MCP Apps/Marketplace 及实跑 agy plugin validate 告警。",
+    "anchors": [
+      "按照计划，Gemini 4 Neon 先做出了第一轮原型。打开 http://localhost:8765/ 后，画面是这样的。",
+      "不过对比一下，Three.js 网页版受限于浏览器实时渲染，画面还是不够真实。于是我在 Antigravity 里又做了一版升级，换成电影级质感，先看最终效果。",
+      "/generative_ui 是模型临时写出来的一次性小组件，运行在 Sandbox 里，所有逻辑都在前端执行，适合画原理演示图；MCP Apps 背后连着真实的 MCP 服务器，可以访问你的代码库、数据库或线上工单",
+      "我用本机的 modern-web-guidance-plugin 运行了一次 agy plugin validate。它先输出了组件统计 skills 2 · agents 0 · rules 0 · hooks 0 · mcpServers 0 · sidecars 0，然后发现了一条告警，skills/chrome-extensions/SKILL.md 的正文有 25528 字节，超过了单个文件 24000 字节的上限，加载时超出的部分会被截断。"
+    ],
+    "source_path": "wiki/sources/沉默王二Antigravity九份无人机与四新功能文章拆解.md",
+    "author_path": "wiki/topics/沉默王二文章写法拆解.md",
+    "case_card": "案例：Antigravity 九份雨夜无人机 Three.js 三轮迭代、Blender+Seedance 2.5 增强与 `agy plugin validate`（沉默王二，2026-11-27）"
+  },
+  {
+    "account": "沉默王二",
+    "id": "2247552228:1",
+    "title": "谷歌又搞事情，Gemini 可以在 Claude Code/Codex 中带劲蹬了。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552228&idx=1&sn=45f3c3679d0d9fd9d523c56baabc5a12",
+    "published": "2026-11-26 14:13",
+    "raw_path": "raw/article/chenmowanger/雷达-2026-11-30/谷歌又搞事情，Gemini 可以在 Claude Code_Codex 中带劲蹬了。-941822b535.md",
+    "raw_sha256": "a59ed9f09c3aa788cbac408683e5cb30af67bf9d08e812e440020f4d5a317c17",
+    "body_sha256": "941822b5356e0a3d7dde4f5e725de7835133d6a122bfce2c1fee5fc30ebc6ba7",
+    "disposition": "deep",
+    "reason": "作者实测 gemini-api v0.5.0 免费层 tts 成功与 Neon/Image 返回 429，并对 4 组 Case 模板跑 --dry-run 参数校验，附源码架构拆解。",
+    "anchors": [
+      "我翻了 gemini-api auth login --help 的说明，当前 gemini-api 只认 API Key 或者 Google Cloud 的 OAuth 访问令牌，暂不支持用个人的 Gemini Pro 或 Ultra 订阅账号直接登录。",
+      "我拿自己的免费层 Key 实测了一遍，gemini-3.8-flash-tts 语音合成能跑通，消耗 39 个 Token 生成了一段 75388 字节的 WAV 音频；但调用 gemini-4-neon 和 gemini-nano-banana-2.1 生图都会返回 429，提示免费层额度为 0。",
+      "下面四个 Case 全都给好了能复制发给 Agent 的提示词，涉及的 gemini-api 请求参数我都用本机 v0.5.0 跑过 --dry-run 校验，字段和语法都没问题。",
+      "等什么时候谷歌再把个人订阅额度和 gemini-api 打通，不用大家单独去折腾 API Key，这套在不同 Agent 里调用 Gemini 的玩法估计会更火。"
+    ],
+    "source_path": "wiki/sources/沉默王二gemini-api无状态CLI接入与原理文章拆解.md",
+    "author_path": "wiki/topics/沉默王二文章写法拆解.md",
+    "case_card": "案例：`gemini-api` v0.5.0 本地安装、免费层接口探测与四组命令 `--dry-run` 校验（沉默王二，2026-11-26）"
+  },
+  {
+    "account": "沉默王二",
+    "id": "2247552209:1",
+    "title": "真人感拉满，讯飞语音大模型表现令人惊喜。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552209&idx=1&sn=395712b71166557d1404b3dac1450fed",
+    "published": "2026-11-25 14:21",
+    "raw_path": "raw/article/chenmowanger/雷达-2026-11-30/真人感拉满，讯飞语音大模型表现令人惊喜。-1cb8870d6b.md",
+    "raw_sha256": "aa2edd71f38aef0dc3a211ba7f703a2301607fbecc9daeb9858df757a878207d",
+    "body_sha256": "1cb8870d6b2347bb5244361ffcc9e8d3ca11ea7d0b3e00c040d4792cd9d7977d",
+    "disposition": "deep",
+    "reason": "作者将讯飞六项语音能力接入开源 PaiAgent 实测（热词改对“徐杨” vs 裸跑 Qwen3-ASR、64s 拼接会议字幕转写纪要、并发配音计时与年终大促算账）。",
+    "anchors": [
+      "本机 Qwen3-ASR-1.7B（4-bit）默认写成了“徐阳”。",
+      "注意，训练时，录音得跟选中的朗读词对上。",
+      "我用前面实测通过的聆玉昭、聆飞逸和聆小璇三个超拟人发音人，分别扮演产品经理、后端负责人和测试负责人，中间插入 0.4 秒停顿，拼接出一段 64.09 秒（513 KB MP3）的多角色版本评审会录音。",
+      "实际用下来，这玩意非常便宜，尤其是 TTS 这块，我充的 500 到现在还没用完。"
+    ],
+    "source_path": "wiki/sources/沉默王二PaiAgent讯飞语音六功能实测文章拆解.md",
+    "author_path": "wiki/topics/沉默王二文章写法拆解.md",
+    "case_card": "案例：`PaiAgent` 接入讯飞语音大模型六功能（热词纠偏、克隆、并发批配与 64s 会议链）（沉默王二，2026-11-25）"
+  },
+  {
+    "account": "郭震AI",
+    "id": "2247526636:1",
+    "title": "终于WorkBuddy 支持多电脑任务迁移了，实测很香！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526636&idx=1&sn=a284e2f3fda6630d8c7c7717fa763c58",
+    "published": "2026-11-29 15:55",
+    "raw_path": "raw/article/郭震AI/雷达-2026-11-30/终于WorkBuddy 支持多电脑任务迁移了，实测很香！-ba94006e57.md",
+    "raw_sha256": "cdfe3ffa3cf20a9cf3b6d430b3a9f4f30e016dda958581c8f5514ec697e35d30",
+    "body_sha256": "ba94006e57e3ce46567a11a945eeb8fee950e8f12d8e65eaa03290f4b005bac7",
+    "disposition": "deep",
+    "reason": "作者实测 WorkBuddy 5.11.3 Windows→Mac 迁移（24s 导 83 项）、分组与 3 文件夹关联写年终总结及转 8 页 PPT（揪出故意埋错），列明产物超 100M 等不随迁边界。",
+    "anchors": [
+      "有个地方挺有意思，自己看的版本写“缺 6 道”，给合作方的它改成了“完成 4 道”。",
+      "单个产物别超过 100M。MCP（模型上下文协议）配置和日志不会带过来。",
+      "说下我的用法，归类得自己动手，批量只支持归档和删除。",
+      "我还提前埋了个错，第 22 周的周报写 6 篇，数据表里其实是 5 篇："
+    ],
+    "source_path": "wiki/sources/郭震WorkBuddy跨电脑迁移与分组关联实测文章拆解.md",
+    "author_path": "wiki/topics/郭震AI文章写法拆解.md",
+    "case_card": "案例：WorkBuddy 5.11.3 Windows→Mac 跨电脑迁移、分组置顶与三文件夹埋错年终总结（郭震AI，2026-11-29）"
+  },
+  {
+    "account": "郭震AI",
+    "id": "2247526575:1",
+    "title": "实测网易这款AI语音输入法，快的离谱，还一分钱不收！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526575&idx=1&sn=6e15ebc512fb4264dd898c80ccc0131b",
+    "published": "2026-11-28 21:31",
+    "raw_path": "raw/article/郭震AI/雷达-2026-11-30/实测网易这款AI语音输入法，快的离谱，还一分钱不收！-71287f263d.md",
+    "raw_sha256": "90ed711b8c674b3d4dd8107f33f917dd81d1836259edc0ad1826e389ec655a20",
+    "body_sha256": "71287f263dbeca371240c1de7cb051da1ac340b606bda00a78f826b51de549bc",
+    "disposition": "deep",
+    "reason": "作者实测网易叭哥说 Windows 1.2.0 五场景加专业词典前后对照，明列 1.7s 出字延迟并坦承 CN→EN 翻译未删前错话与 Rerank 仍误听为 React 两处瑕疵。",
+    "anchors": [
+      "这段我说了约 19 秒，说完 1.7 秒文字落进了编辑器。后面几个场景我也都测了，不管说多久，说完到出字都在 3 秒以内，这个体验必须点赞，比打字快太多了。",
+      "有一处要注意：我说的“今天下午，哦不对，明天上午”，它照着翻成了“this afternoon—wait, no, tomorrow morning”，前后两种说法都留下了。",
+      "按官网的说法，语音加密传输，云端不保留语音和文本，也不用于训练。历史记录默认只存在本机。",
+      "Top K 和 Recall 都对了，Rerank 还是被听成 React，这个词我念的时候还得多看一眼。"
+    ],
+    "source_path": "wiki/sources/郭震网易叭哥说五场景语音输入实测文章拆解.md",
+    "author_path": "wiki/topics/郭震AI文章写法拆解.md",
+    "case_card": "案例：网易叭哥说（Windows 1.2.0）五场景语音输入与专业词典加词前后对照（郭震AI，2026-11-28）"
+  },
+  {
+    "account": "郭震AI",
+    "id": "2247526411:1",
+    "title": "视频生成终于又有新模型，一口气实测了 6 条 AI 短片，性价比真的香！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526411&idx=1&sn=4f320e7296e417d4c25b7c1517629243",
+    "published": "2026-11-25 12:43",
+    "raw_path": "raw/article/郭震AI/雷达-2026-11-30/视频生成终于又有新模型，一口气实测了 6 条 AI 短片，性价比真的香！-8d792fc974.md",
+    "raw_sha256": "e9135c803d004f6777351d2bf3b851d72797909773e1c8b10bb80ea69d609e0a",
+    "body_sha256": "8d792fc974b360b5ffe3ca35c96c99da01bc80ec1364ccbedac56902a2c5ebea",
+    "disposition": "deep",
+    "reason": "作者在 LibTV 跑 MAGI-2 六条主题短片（含 V2V 末帧续写与羊毛毡），自承《它一直记得》两段女生脸不一致；完整提示词与积分估数均在未核截图内。",
+    "anchors": [
+      "第一段 10 秒，人和场景都换了，动作和镜头跟原视频一致，再把第一段最后一帧截下来，加上人物图，接着往下生成，成片如下：",
+      "点评： 这条我最喜欢，全程毛毡质感，字也都对。不足是两段里女生的脸有点不一样。",
+      "每一段都是一次生成就用了，没反复抽卡。实测下来这个模型已经进入第一梯队。",
+      "全文约 1342字，19张图，6 段视频"
+    ],
+    "source_path": "wiki/sources/郭震MAGI2六条短片分镜与中文实测文章拆解.md",
+    "author_path": "wiki/topics/郭震AI文章写法拆解.md",
+    "case_card": "案例：MAGI-2 六条主题短片（按秒写汉字、6 人不串脸、末帧续写与羊毛毡换脸瑕疵）（郭震AI，2026-11-25）"
+  }
+]

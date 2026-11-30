@@ -3,9 +3,9 @@ title: AI写作案例库
 type: topic
 tags: [公众号, 案例, 实测, 写作]
 status: 进行中
-sources: [raw/article/lurenjiaTM/AI办公智能体增速第一，我给百度搭子出了三道题.md, raw/article/lurenjiaTM/GPT-6 Atsra终于开放，连测12小时！AGI到底有多猛？.md, raw/article/lurenjiaTM/Qwen-Image-3.0实测，国产生图模型这次夯爆了.md, raw/article/lurenjiaTM/WorkBuddy最新教程，看完我奶奶也会用了.md, raw/article/lurenjiaTM/阿里Qwen3.8-27B疯了：笔记本就能跑，能力却直逼Opus4.6.md, raw/article/lurenjiaTM/熬夜猛肝3万星的开源黑马Buzz，多Agent协作最全实操，手把手教会你.md, raw/article/lurenjiaTM/把B站干崩的《凡人修仙传》名场面，我用Pixmax尝试做了一遍.md, raw/article/lurenjiaTM/半夜秃袭，GPT Image2.5真的变强了，草图生图功能确实夯.md, raw/article/lurenjiaTM/不睡觉连肝三小时，deepseek原生harness首批实测来了!.md, raw/article/lurenjiaTM/拆解爆火的天才机甲师：AI短剧进入工业化时代，一个人如何完成机甲大片创作？.md, raw/article/lurenjiaTM/豆包爱学这次，做了个有点浪漫的东西.md, raw/article/lurenjiaTM/还在靠抽卡做视频？我用updream预演台告别抽卡.md, raw/article/lurenjiaTM/全新Qoder实测，阿里这一年的Coding确实没白做.md, raw/article/lurenjiaTM/实测豆包Seed-Evolving，写代码比我预期能打太多了.md, raw/article/lurenjiaTM/手机、电脑无缝衔接跑任务，这才是Vibecoding的完全体.md, raw/article/lurenjiaTM/为了让AI拍完长视频大片，我手搓了个Skill.md, raw/article/lurenjiaTM/我给DeepSeek Harness搭了个插件市场，这篇教你装，也教你做.md, raw/article/lurenjiaTM/我给iPhone Duo手搓了一整套配件，苹果看了都得直摇头.md, raw/article/lurenjiaTM/我让腾讯Miora帮我开了家火锅店，做到最后，我有点膨胀了.md, raw/article/lurenjiaTM/这就是AGI？GPT-6 Astra一夜刷屏，真实效果太夸张了.md, raw/article/lurenjiaTM/只用五分钟，Seko让一条国产AI短剧活了三次.md, raw/article/lurenjiaTM/手把手教你用WorkBuddy做微信小程序并上线，看完就会！（附真实案例）.md, raw/article/lurenjiaTM/最新60篇下载/WorkBuddy打通企微，现在它能自己翻群聊、找文件了！-a5611f15-1824ee778a.md, raw/article/lurenjiaTM/最新60篇下载/企业AI知识库到底是不是伪需求，试了一大圈后我有了答案-07786f97-5bab54eb9a.md, raw/article/lurenjiaTM/最新60篇下载/WorkBuddy又双叒升级了，一部手机就能控制多台电脑干活，用完直呼太香了-31d2048c-1ed26f95bc.md, raw/article/lurenjiaTM/最新60篇下载/Seedance2.5很强，但LibTV这套玩法更有意思-84b00f74-451feceee5.md, raw/article/lurenjiaTM/最新60篇下载/Jev凭什么刷爆AI圈？连夜测完我终于看明白了！-fa7297a8-53ffc74549.md, raw/article/lurenjiaTM/最新60篇下载/实测Qoder新功能！复刻实时联机球球大作战，域名服务器都不用-777f8091-ed666a9960.md, "raw/article/大鼻哥嘚巴嘚/WorkBuddy真香警告，5步做出无AI味PPT.md", "raw/article/大鼻哥嘚巴嘚/肝了2天，扒出WorkBuddy的8个办公必备skills，建议收藏起来慢慢看.md", "raw/article/大鼻哥嘚巴嘚/用豆包复刻100万点赞AI短片，手把手教你制作AI视频全流程（附完整制作流程）.md", "raw/article/大鼻哥嘚巴嘚/保姆级教程  无限token使用GPT-5.6 Sol的方法.md", "raw/article/洛洛AI说/GPT-6：快速上手+横评案例+省Token指南（一篇讲清）.md", "raw/article/洛洛AI说/MiniMax亲自下场做视频Agent，一句话手搓商业大片，这5个场景实力很强.md", "raw/article/洛洛AI说/OiiOii 把 MiniMax H3 打到 0.1 元秒，一天能做8集3D动漫（附全流程 ）.md", "raw/article/洛洛AI说/2分钱秒，1分钟做1集短剧，OiiOii × Fal H3 Max 做视频太太太快了！（附全流程）.md", "raw/article/洛洛AI说/Opus 5.5 视频刷屏外网，10个场景知晓能力上限.md", "raw/article/小林coding/WorkBuddy拿下双榜第一！腾讯这次把Harness玩明白了.md", "raw/article/小林coding/腾讯 WorkBuddy 重大更新来了，夯爆了！.md", "raw/article/小林coding/DeepSeek Harness发布，爆肝实测一天，夯爆了还是拉完了？.md", "raw/article/小林coding/Loop Engineering 已死，Graph Engineering 永生.md", "raw/article/小林coding/我反问面试官：“你知道Codex记忆机制是怎么实现的吗？”，他：“不知道”，我：“我教你，我看过源码”.md", "raw/article/小林coding/梁圣杀回来了！DeepSeek新模型发布，爆肝实测一天，性价比杀穿全场.md", "raw/article/小林coding/Gemini 4 Argon 震撼上线！拳打Opus 5.5，脚踢GPT-6 Astra，再也不是哈基米了。.md", "raw/article/小林coding/GLM-5.3发布，爆肝实测一天，夯爆了还是拉完了？.md", "raw/article/小林coding/Qwen3.8-Flash发布，新斩杀线！熬夜爆肝实测一天，夯爆了还是拉完了？.md", "raw/article/小林coding/面试官皱眉：“你看过 Claude Opus 5 系统提示词吗？”，我笑了：“刚看过，需要向我请教什么？”，他：“来，开始你的表演”.md", "raw/article/lurenjiaTM/雷达-2026-11-01/发现一个神仙Skill，轻松用WorkBuddy做科普视频，科普一切万物~-549e77ce87.md", "raw/article/lurenjiaTM/雷达-2026-11-01/改稿提速5倍！用OiiOii，10分钟批量跑出N版电商投放素材-715a68945e.md", "raw/article/lurenjiaTM/雷达-2026-11-01/LibTV疯了！三大模型0积分无限用，Seedance2.5低至0.17元_秒-16547a88d9.md", "raw/article/小林coding/雷达-2026-11-01/10亿Token免费薅！纯血国产模型杀到，跑Claude Code实测真香-351737976e.md", "raw/article/卡尔的AI沃茨/雷达-2026-11-01/LibTV悄悄开源破亿AI短片画布，我决定公开拆解这些1人剧组工作流-bbd60e13f4.md", "raw/article/苍何/雷达-2026-11-01/腾讯 Buddy One 来了，办公生态一键打通 WorkBuddy（附教程）-d76451780b.md", "raw/article/郭震AI/雷达-2026-11-01/终于能白嫖MiniMax H3、Wan3生成视频了，在LibTV爽玩到爆！-74af700f02.md", "raw/article/西羊石AI视频/雷达-2026-11-01/连画布都不用开！我用Codex直连LibTV手搓“闪身步”短片，双11三大旗舰0积分把我刷爽了！-b047113219.md", "raw/article/lurenjiaTM/雷达-2026-11-14/MiniMax H3 image来了，继续开源，“源神”启动-fc3a5295d6.md", "raw/article/lurenjiaTM/雷达-2026-11-14/谁把这么多模型和免费额度放我豆包工作里了？-1cfd12ad22.md", "raw/article/摸鱼小李/雷达-2026-11-14/实测 Seedance 2.5 Flash 才是做 TVC 的神，3 分钟一条！-80cfbdf4d0.md", "raw/article/卡尔的AI沃茨/雷达-2026-11-14/开源_10秒出4K_超长文本_... 我实测出了MiniMax H3-Image擅长的四类新玩法-2fe6aa36d2.md", "raw/article/洛洛AI说/雷达-2026-11-14/WorkBuddy发福利了，双十一薅羊毛的3种正确姿势-430b44894a.md", "raw/article/西羊石AI视频/雷达-2026-11-14/LibTV首发Seedance2.5 Flash，这回终于能实现AI视频抽卡自由了！-5b42c48a03.md", "raw/article/西羊石AI视频/雷达-2026-11-14/看了影之刃零和持械入宋，我用 MiniMax Code 的 H3-Image 批量出 4K 大图（附提示词）-599aa5f6c8.md", "raw/article/lurenjiaTM/雷达-2026-11-19/网易来做慈善了，此等神仙AI工具居然永久免费？-0c170f2d37.md", "raw/article/小林coding/雷达-2026-11-19/GPT-6.2 全量上线！首批实测来了，结果好失望啊。。。-1b7470283c.md", "raw/article/卡尔的AI沃茨/雷达-2026-11-19/我把监控全网免费Token的网站覆盖到了图像和视频类，今天上线-1d7ae91aab.md", "raw/article/苍何/雷达-2026-11-19/豆包终于想通了-57f84318a2.md", "raw/article/chenmowanger/雷达-2026-11-19/腾讯这波上大分，Hy4 flash值得你猛蹬。-329a97c0e7.md", "raw/article/洛洛AI说/雷达-2026-11-19/豆包、微信、网易3家热门语音输入法，哪款才是夯中之夯？-c8a986db60.md", "raw/article/郭震AI/雷达-2026-11-19/实测腾讯混元 Hy4 flash：同一批活换着模型跑，我算了一笔速度和成本的账-2485bd80bd.md", "raw/article/西羊石AI视频/雷达-2026-11-19/直出8K！Kling Image 4.0 实测，可灵图像模型这次真能上桌吃饭了-60ac6f654f.md", "raw/article/西羊石AI视频/雷达-2026-11-19/花几千块死磕Seedance 2.5 flash：2.0的价格打出2.5的效果！（附10种硬核玩法）-91f9a67ddc.md", "raw/article/苍何/雷达-2026-11-23/用 OiiOii Motion + Opus 5.5 做动画视频，效果猛的离谱-14cd6b2adb.md", "raw/article/郭震AI/雷达-2026-11-23/终于断网也能用的知识库来了，开箱即用，几万个文件拔了网线照样问！-0c054742fa.md", "raw/article/lurenjiaTM/雷达-2026-11-25/马斯克说xAI要推倒重建，SpaceX后来在招股书里怎么写？我用lumimax把原文一份份对了回来-3311678318.md", "raw/article/lurenjiaTM/雷达-2026-11-25/又一个神级功能，让WorkBuddy可以像真人一样接管你的电脑-c2ec46fadc.md", "raw/article/lurenjiaTM/雷达-2026-11-25/AI 的“自我进化”，到底进化了什么？深扒开源框架 Agnes Harness-d35d6d2135.md", "raw/article/lurenjiaTM/雷达-2026-11-25/92w赞的科普动画，0基础20分钟用OiiOii复刻出来了，自媒体人泪目！-bf79aa202e.md", "raw/article/摸鱼小李/雷达-2026-11-25/实测 MAGI-2，追平 Seedance 2.5 ！-f7f6dfab52.md", "raw/article/摸鱼小李/雷达-2026-11-25/6 个真实病例，实测百灵开源的健康大模型会不会「看病」-425ead183f.md", "raw/article/小林coding/雷达-2026-11-25/又一个 Harness 开源了，真·FDE 落地神器！-271460b596.md", "raw/article/小林coding/雷达-2026-11-25/阿里版Codex，给我用爽了！-d621b44559.md", "raw/article/卡尔的AI沃茨/雷达-2026-11-25/分享一个OiiOii Motion的新代码动画工作流，Opus和DeepSeek 都能用上了-821424a6a3.md", "raw/article/chenmowanger/雷达-2026-11-25/赶在老黄回归前，GLM-5.4 发布了。-31703f9e30.md", "raw/article/洛洛AI说/雷达-2026-11-25/批量做带货视频，每月副业多挣上万块，开拍xWorkBuddy太牛了-047d609523.md", "raw/article/郭震AI/雷达-2026-11-25/Qoder 上了个神秘模型，直接免费用，实测能力强大！-6218ae54f0.md", "raw/article/郭震AI/雷达-2026-11-25/实测豆包工作新上的工作台：出方案、做海报，全给我包了-5ab08d1bf4.md", "raw/article/西羊石AI视频/雷达-2026-11-25/豆包工作终于想通了！接入 Kimi、DeepSeek 后怎么选？4 大办公场景深度实测（附提示词）-2e10c09026.md"]
+sources: [raw/article/lurenjiaTM/AI办公智能体增速第一，我给百度搭子出了三道题.md, raw/article/lurenjiaTM/GPT-6 Atsra终于开放，连测12小时！AGI到底有多猛？.md, raw/article/lurenjiaTM/Qwen-Image-3.0实测，国产生图模型这次夯爆了.md, raw/article/lurenjiaTM/WorkBuddy最新教程，看完我奶奶也会用了.md, raw/article/lurenjiaTM/阿里Qwen3.8-27B疯了：笔记本就能跑，能力却直逼Opus4.6.md, raw/article/lurenjiaTM/熬夜猛肝3万星的开源黑马Buzz，多Agent协作最全实操，手把手教会你.md, raw/article/lurenjiaTM/把B站干崩的《凡人修仙传》名场面，我用Pixmax尝试做了一遍.md, raw/article/lurenjiaTM/半夜秃袭，GPT Image2.5真的变强了，草图生图功能确实夯.md, raw/article/lurenjiaTM/不睡觉连肝三小时，deepseek原生harness首批实测来了!.md, raw/article/lurenjiaTM/拆解爆火的天才机甲师：AI短剧进入工业化时代，一个人如何完成机甲大片创作？.md, raw/article/lurenjiaTM/豆包爱学这次，做了个有点浪漫的东西.md, raw/article/lurenjiaTM/还在靠抽卡做视频？我用updream预演台告别抽卡.md, raw/article/lurenjiaTM/全新Qoder实测，阿里这一年的Coding确实没白做.md, raw/article/lurenjiaTM/实测豆包Seed-Evolving，写代码比我预期能打太多了.md, raw/article/lurenjiaTM/手机、电脑无缝衔接跑任务，这才是Vibecoding的完全体.md, raw/article/lurenjiaTM/为了让AI拍完长视频大片，我手搓了个Skill.md, raw/article/lurenjiaTM/我给DeepSeek Harness搭了个插件市场，这篇教你装，也教你做.md, raw/article/lurenjiaTM/我给iPhone Duo手搓了一整套配件，苹果看了都得直摇头.md, raw/article/lurenjiaTM/我让腾讯Miora帮我开了家火锅店，做到最后，我有点膨胀了.md, raw/article/lurenjiaTM/这就是AGI？GPT-6 Astra一夜刷屏，真实效果太夸张了.md, raw/article/lurenjiaTM/只用五分钟，Seko让一条国产AI短剧活了三次.md, raw/article/lurenjiaTM/手把手教你用WorkBuddy做微信小程序并上线，看完就会！（附真实案例）.md, raw/article/lurenjiaTM/最新60篇下载/WorkBuddy打通企微，现在它能自己翻群聊、找文件了！-a5611f15-1824ee778a.md, raw/article/lurenjiaTM/最新60篇下载/企业AI知识库到底是不是伪需求，试了一大圈后我有了答案-07786f97-5bab54eb9a.md, raw/article/lurenjiaTM/最新60篇下载/WorkBuddy又双叒升级了，一部手机就能控制多台电脑干活，用完直呼太香了-31d2048c-1ed26f95bc.md, raw/article/lurenjiaTM/最新60篇下载/Seedance2.5很强，但LibTV这套玩法更有意思-84b00f74-451feceee5.md, raw/article/lurenjiaTM/最新60篇下载/Jev凭什么刷爆AI圈？连夜测完我终于看明白了！-fa7297a8-53ffc74549.md, raw/article/lurenjiaTM/最新60篇下载/实测Qoder新功能！复刻实时联机球球大作战，域名服务器都不用-777f8091-ed666a9960.md, "raw/article/大鼻哥嘚巴嘚/WorkBuddy真香警告，5步做出无AI味PPT.md", "raw/article/大鼻哥嘚巴嘚/肝了2天，扒出WorkBuddy的8个办公必备skills，建议收藏起来慢慢看.md", "raw/article/大鼻哥嘚巴嘚/用豆包复刻100万点赞AI短片，手把手教你制作AI视频全流程（附完整制作流程）.md", "raw/article/大鼻哥嘚巴嘚/保姆级教程  无限token使用GPT-5.6 Sol的方法.md", "raw/article/洛洛AI说/GPT-6：快速上手+横评案例+省Token指南（一篇讲清）.md", "raw/article/洛洛AI说/MiniMax亲自下场做视频Agent，一句话手搓商业大片，这5个场景实力很强.md", "raw/article/洛洛AI说/OiiOii 把 MiniMax H3 打到 0.1 元秒，一天能做8集3D动漫（附全流程 ）.md", "raw/article/洛洛AI说/2分钱秒，1分钟做1集短剧，OiiOii × Fal H3 Max 做视频太太太快了！（附全流程）.md", "raw/article/洛洛AI说/Opus 5.5 视频刷屏外网，10个场景知晓能力上限.md", "raw/article/小林coding/WorkBuddy拿下双榜第一！腾讯这次把Harness玩明白了.md", "raw/article/小林coding/腾讯 WorkBuddy 重大更新来了，夯爆了！.md", "raw/article/小林coding/DeepSeek Harness发布，爆肝实测一天，夯爆了还是拉完了？.md", "raw/article/小林coding/Loop Engineering 已死，Graph Engineering 永生.md", "raw/article/小林coding/我反问面试官：“你知道Codex记忆机制是怎么实现的吗？”，他：“不知道”，我：“我教你，我看过源码”.md", "raw/article/小林coding/梁圣杀回来了！DeepSeek新模型发布，爆肝实测一天，性价比杀穿全场.md", "raw/article/小林coding/Gemini 4 Argon 震撼上线！拳打Opus 5.5，脚踢GPT-6 Astra，再也不是哈基米了。.md", "raw/article/小林coding/GLM-5.3发布，爆肝实测一天，夯爆了还是拉完了？.md", "raw/article/小林coding/Qwen3.8-Flash发布，新斩杀线！熬夜爆肝实测一天，夯爆了还是拉完了？.md", "raw/article/小林coding/面试官皱眉：“你看过 Claude Opus 5 系统提示词吗？”，我笑了：“刚看过，需要向我请教什么？”，他：“来，开始你的表演”.md", "raw/article/lurenjiaTM/雷达-2026-11-01/发现一个神仙Skill，轻松用WorkBuddy做科普视频，科普一切万物~-549e77ce87.md", "raw/article/lurenjiaTM/雷达-2026-11-01/改稿提速5倍！用OiiOii，10分钟批量跑出N版电商投放素材-715a68945e.md", "raw/article/lurenjiaTM/雷达-2026-11-01/LibTV疯了！三大模型0积分无限用，Seedance2.5低至0.17元_秒-16547a88d9.md", "raw/article/小林coding/雷达-2026-11-01/10亿Token免费薅！纯血国产模型杀到，跑Claude Code实测真香-351737976e.md", "raw/article/卡尔的AI沃茨/雷达-2026-11-01/LibTV悄悄开源破亿AI短片画布，我决定公开拆解这些1人剧组工作流-bbd60e13f4.md", "raw/article/苍何/雷达-2026-11-01/腾讯 Buddy One 来了，办公生态一键打通 WorkBuddy（附教程）-d76451780b.md", "raw/article/郭震AI/雷达-2026-11-01/终于能白嫖MiniMax H3、Wan3生成视频了，在LibTV爽玩到爆！-74af700f02.md", "raw/article/西羊石AI视频/雷达-2026-11-01/连画布都不用开！我用Codex直连LibTV手搓“闪身步”短片，双11三大旗舰0积分把我刷爽了！-b047113219.md", "raw/article/lurenjiaTM/雷达-2026-11-14/MiniMax H3 image来了，继续开源，“源神”启动-fc3a5295d6.md", "raw/article/lurenjiaTM/雷达-2026-11-14/谁把这么多模型和免费额度放我豆包工作里了？-1cfd12ad22.md", "raw/article/摸鱼小李/雷达-2026-11-14/实测 Seedance 2.5 Flash 才是做 TVC 的神，3 分钟一条！-80cfbdf4d0.md", "raw/article/卡尔的AI沃茨/雷达-2026-11-14/开源_10秒出4K_超长文本_... 我实测出了MiniMax H3-Image擅长的四类新玩法-2fe6aa36d2.md", "raw/article/洛洛AI说/雷达-2026-11-14/WorkBuddy发福利了，双十一薅羊毛的3种正确姿势-430b44894a.md", "raw/article/西羊石AI视频/雷达-2026-11-14/LibTV首发Seedance2.5 Flash，这回终于能实现AI视频抽卡自由了！-5b42c48a03.md", "raw/article/西羊石AI视频/雷达-2026-11-14/看了影之刃零和持械入宋，我用 MiniMax Code 的 H3-Image 批量出 4K 大图（附提示词）-599aa5f6c8.md", "raw/article/lurenjiaTM/雷达-2026-11-19/网易来做慈善了，此等神仙AI工具居然永久免费？-0c170f2d37.md", "raw/article/小林coding/雷达-2026-11-19/GPT-6.2 全量上线！首批实测来了，结果好失望啊。。。-1b7470283c.md", "raw/article/卡尔的AI沃茨/雷达-2026-11-19/我把监控全网免费Token的网站覆盖到了图像和视频类，今天上线-1d7ae91aab.md", "raw/article/苍何/雷达-2026-11-19/豆包终于想通了-57f84318a2.md", "raw/article/chenmowanger/雷达-2026-11-19/腾讯这波上大分，Hy4 flash值得你猛蹬。-329a97c0e7.md", "raw/article/洛洛AI说/雷达-2026-11-19/豆包、微信、网易3家热门语音输入法，哪款才是夯中之夯？-c8a986db60.md", "raw/article/郭震AI/雷达-2026-11-19/实测腾讯混元 Hy4 flash：同一批活换着模型跑，我算了一笔速度和成本的账-2485bd80bd.md", "raw/article/西羊石AI视频/雷达-2026-11-19/直出8K！Kling Image 4.0 实测，可灵图像模型这次真能上桌吃饭了-60ac6f654f.md", "raw/article/西羊石AI视频/雷达-2026-11-19/花几千块死磕Seedance 2.5 flash：2.0的价格打出2.5的效果！（附10种硬核玩法）-91f9a67ddc.md", "raw/article/苍何/雷达-2026-11-23/用 OiiOii Motion + Opus 5.5 做动画视频，效果猛的离谱-14cd6b2adb.md", "raw/article/郭震AI/雷达-2026-11-23/终于断网也能用的知识库来了，开箱即用，几万个文件拔了网线照样问！-0c054742fa.md", "raw/article/lurenjiaTM/雷达-2026-11-25/马斯克说xAI要推倒重建，SpaceX后来在招股书里怎么写？我用lumimax把原文一份份对了回来-3311678318.md", "raw/article/lurenjiaTM/雷达-2026-11-25/又一个神级功能，让WorkBuddy可以像真人一样接管你的电脑-c2ec46fadc.md", "raw/article/lurenjiaTM/雷达-2026-11-25/AI 的“自我进化”，到底进化了什么？深扒开源框架 Agnes Harness-d35d6d2135.md", "raw/article/lurenjiaTM/雷达-2026-11-25/92w赞的科普动画，0基础20分钟用OiiOii复刻出来了，自媒体人泪目！-bf79aa202e.md", "raw/article/摸鱼小李/雷达-2026-11-25/实测 MAGI-2，追平 Seedance 2.5 ！-f7f6dfab52.md", "raw/article/摸鱼小李/雷达-2026-11-25/6 个真实病例，实测百灵开源的健康大模型会不会「看病」-425ead183f.md", "raw/article/小林coding/雷达-2026-11-25/又一个 Harness 开源了，真·FDE 落地神器！-271460b596.md", "raw/article/小林coding/雷达-2026-11-25/阿里版Codex，给我用爽了！-d621b44559.md", "raw/article/卡尔的AI沃茨/雷达-2026-11-25/分享一个OiiOii Motion的新代码动画工作流，Opus和DeepSeek 都能用上了-821424a6a3.md", "raw/article/chenmowanger/雷达-2026-11-25/赶在老黄回归前，GLM-5.4 发布了。-31703f9e30.md", "raw/article/洛洛AI说/雷达-2026-11-25/批量做带货视频，每月副业多挣上万块，开拍xWorkBuddy太牛了-047d609523.md", "raw/article/郭震AI/雷达-2026-11-25/Qoder 上了个神秘模型，直接免费用，实测能力强大！-6218ae54f0.md", "raw/article/郭震AI/雷达-2026-11-25/实测豆包工作新上的工作台：出方案、做海报，全给我包了-5ab08d1bf4.md", "raw/article/西羊石AI视频/雷达-2026-11-25/豆包工作终于想通了！接入 Kimi、DeepSeek 后怎么选？4 大办公场景深度实测（附提示词）-2e10c09026.md", "raw/article/lurenjiaTM/雷达-2026-11-30/别再盲目冲Opus5.5了！我用Runninghub省下50%成本，终于蹭上了Vibe知识大赏的流量-d588a4b4c0.md", "raw/article/lurenjiaTM/雷达-2026-11-30/比Seedance便宜90%，这家中国公司把视频模型卷到了全球第一-3c2921ce75.md", "raw/article/摸鱼小李/雷达-2026-11-30/豆包工作上线剪映，口播剪辑有帮手了！-f5225ee63f.md", "raw/article/摸鱼小李/雷达-2026-11-30/AI 工作台搬进 RTX Spark，Token 从此自由了-3928628811.md", "raw/article/小林coding/雷达-2026-11-30/刚刚，纯血国产285B模型登场！首批实测来了，结果有点意外-b66d491320.md", "raw/article/小林coding/雷达-2026-11-30/又一个国产语音大模型站起来了！实测效果恐怖如斯-ca770d27af.md", "raw/article/小林coding/雷达-2026-11-30/被 GLM-5.4 惊艳到了！我狂烧5800万Token复刻了「分手厨房」游戏-c97b559c6b.md", "raw/article/卡尔的AI沃茨/雷达-2026-11-30/分享6个快速学习陌生领域的新技巧，黎曼猜想我都能看懂了。-c7a0c477e2.md", "raw/article/卡尔的AI沃茨/雷达-2026-11-30/5大场景实测新AI视频模型MAGI-2，5毛_秒10倍价差的斩杀线我看着都害怕-4b867f8069.md", "raw/article/苍何/雷达-2026-11-30/海外惊现匿名模型，限时免费， 圈里已经玩疯了-d8cd4c31c0.md", "raw/article/苍何/雷达-2026-11-30/全国产算力模型，近 300B 参数，猛猛干活-703e50e075.md", "raw/article/苍何/雷达-2026-11-30/用 WorkBuddy 自动总结微信群聊消息，夯！-95fbd6b441.md", "raw/article/苍何/雷达-2026-11-30/AI 视频新斩杀线来了，这下给我用爽了（附实测及提示词）-4c2568619f.md", "raw/article/chenmowanger/雷达-2026-11-30/自从吸上了Gemini，根本停不下来。-0d39f594d4.md", "raw/article/chenmowanger/雷达-2026-11-30/谷歌又搞事情，Gemini 可以在 Claude Code_Codex 中带劲蹬了。-941822b535.md", "raw/article/chenmowanger/雷达-2026-11-30/真人感拉满，讯飞语音大模型表现令人惊喜。-1cb8870d6b.md", "raw/article/郭震AI/雷达-2026-11-30/终于WorkBuddy 支持多电脑任务迁移了，实测很香！-ba94006e57.md", "raw/article/郭震AI/雷达-2026-11-30/实测网易这款AI语音输入法，快的离谱，还一分钱不收！-71287f263d.md", "raw/article/郭震AI/雷达-2026-11-30/视频生成终于又有新模型，一口气实测了 6 条 AI 短片，性价比真的香！-8d792fc974.md"]
 created: 2026-09-29
-updated: 2026-11-25
+updated: 2026-11-30
 ---
 
 # AI写作案例库
@@ -2023,3 +2023,198 @@ updated: 2026-11-25
 - 验收点：PPT 按指定方式优化消除初版 AI 味、Word 热点链接经点击抽检基本真实、卡片看懂操作截图写对图注、HTML 迭代 1–2 次去除蓝紫渐变并跑通 JSON 导入导出。
 - 结果与边界：四任务各选不同模型跑通（耗时约 5 分/10 分不等），非同任务四模型交叉对照；热点仅“随手点开几条”核对，PPT 4 种优化方式在未核看截图里，除 DeepSeek 0.01x 外其余均未报额度消耗。
 - 出处及待实操：[[sources/西羊石豆包工作接入多模型四场景实测文章拆解]]；`raw/article/西羊石AI视频/雷达-2026-11-25/豆包工作终于想通了！接入 Kimi、DeepSeek 后怎么选？4 大办公场景深度实测（附提示词）-2e10c09026.md`；用 800 字带 2 张截图观察稿与 3 条已知外链交叉实跑低倍率与高阶多模态模型并逐条点核链接。
+
+
+## 雷达2026-11-30：原作者案例设计参考（非本库实测，测试角度与步骤留人填写）
+
+以下 19 张卡片根据 2026-11-30 对标雷达日报深拆的 19 篇（路人甲TM 2、摸鱼小李 2、小林coding 3、卡尔的AI沃茨 2、苍何 4、沉默王二 3、郭震AI 3）提取，仅记录原作者在原文自述的测试设计，测试角度与步骤留空供人填写，不代表本库已实测或认可原结果。小林coding 当日另两篇（小红书校招沙龙见闻与《劝大家不要过度担心失业。。。》保薪课程再发）按题材登记排除，不立案例卡。
+
+### 案例：RunningHub Motion“小蓝人模型”古代虎符 MG 科普动画流程（路人甲TM，2026-11-26）
+
+- 测什么模型／产品：RunningHub Motion（小蓝人模型；对照提及 Opus 5.5 成本）。
+- 测试角度：
+- 步骤：
+- 输入：网上搜集整理的“古代虎符作用”文字资料，以及中途补充的 `16:9` 画幅调整指令。
+- 验收点：按“提交需求—沟通提案—确认分镜—制作视频—检查与交付”推进、不重跑即可调整提案画幅、分镜表列清画面/旁白/文字并支持 79 种视觉风格与短段试片、控制台支持像素与图层微调。
+- 结果与边界：作者报告完成虎符 MG 短片并称小蓝人模型比用 Opus 5.5 的其他平台便宜 50%；但未公布实付积分、耗时、短段试片次数或与 Opus 5.5 的同题对比账单，14 图与 1 视频未核看。
+- 出处及待实操：[[sources/路人甲TM_RunningHubMotion虎符科普拆解]]；`raw/article/lurenjiaTM/雷达-2026-11-30/别再盲目冲Opus5.5了！我用Runninghub省下50%成本，终于蹭上了Vibe知识大赏的流量-d588a4b4c0.md`；用 200 字人工核实的 16:9 科普稿实测提案调整、短段试片与单条总扣费。
+
+### 案例：MAGI-2 四类长视频与 Seedance 2.5 同台对照及 86 秒成本核算（路人甲TM，2026-11-25）
+
+- 测什么模型／产品：Sand.ai `MAGI-2`（于 LibTV 调用；Case 2–4 对照 `Seedance 2.5`）。
+- 测试角度：
+- 步骤：
+- 输入：复联 360° 集结视频+场景+6 角色三视图、众人试举雷公锤多人对话、30 秒气泡茶 TVC（15 分镜）、皮影版后羿射日（十日射九数量控制）。
+- 验收点：角色多角度外观与环绕顺序一致、多人切镜座次不跳轴、物理重量震感与流体商业质感、15 个分镜时间点对齐、十日射九数量因果严格执行。
+- 结果与边界：作者报告 4 例合计 86 秒 1080P 花费 46.56 元；MAGI-2 在多人座次与皮影悬挂细线胜出，但 Seedance 2.5 在物理震感、光影液体质感与自主版式胜出，且两款模型均未通过皮影十日射九数量控制、商品细字均有变形；10 段视频未核看。
+- 出处及待实操：[[sources/路人甲TM_MAGI2四案例与Seedance对照实测]]；`raw/article/lurenjiaTM/雷达-2026-11-30/比Seedance便宜90%，这家中国公司把视频模型卷到了全球第一-3c2921ce75.md`；用 15 秒含 3 个物体逐一消失的数量变化与碰撞剧本对比单次直出及含抽卡总费。
+
+### 案例：豆包工作 × 剪映专业版口播按文案粗剪与开箱包装/AI 补画面（摸鱼小李，2026-11-27）
+
+- 测什么模型／产品：豆包工作（本地电脑模式）× 剪映专业版插件（`11.9.1+`；含 `Seedance 2.5` 补画面）。
+- 测试角度：
+- 步骤：
+- 输入：博主朋友「野生剪辑小阿熊」提供的 6 条含卡壳/闲聊口播原素材 + 定稿文案 + 详细粗剪提示词（规定要删/必留的拟声词玩笑停顿与不要包装），以及 3 分钟 4 物品快语速开箱 vlog 与商品图。
+- 验收点：按文案顺序而非素材顺序拼接、保留刻意停顿与拟声词、产出多轨剪映草稿与剪辑说明支持二次时间点微调；开箱准确对上快语速字幕、高亮重点词、触发情绪特效并用 Seedance 2.5 参照商品图补缺镜头。
+- 结果与边界：作者自述粗剪已可交出、包装属初级可用，整体定位为“新手剪辑助理”；未公布实际执行耗时、误删率、补画面积分费用，且承诺的朋友点评与 5 段视频未在文字/核看范围显现。
+- 出处及待实操：[[sources/摸鱼小李_豆包工作剪映插件口播粗剪实测]]；`raw/article/摸鱼小李/雷达-2026-11-30/豆包工作上线剪映，口播剪辑有帮手了！-f5225ee63f.md`；用 5 分钟带口误和刻意气口的自录口播对比人工粗剪耗时与错删率。
+
+### 案例：华硕 ProArt GR1X（RTX Spark N1X 64G）210 张生图压测与本地“日序”工作台（摸鱼小李，2026-11-23）
+
+- 测什么模型／产品：华硕 ProArt GR1X（NVIDIA RTX Spark N1X 64GB 统一内存；ComfyUI + LM Studio + DeepSeek Harness + Anydoc + FunASR）。
+- 测试角度：
+- 步骤：
+- 输入：ComfyUI 中 4 个图像模型 7 个版本（MiniMax H3 四量化版、Qwen Image 2.1 标准/Turbo、FLUX 3 Klein）各跑 1K/2K/4K 文生与改图每档 5 张共 210 张；LM Studio 9B–40B 共 10 个文本模型（含 Qwen3.5 9B 10 道数学题）；自建“日序”浏览器工作台。
+- 验收点：高负载 7 小时连续跑图稳定性与噪声控制、2K/4K 单张耗时、9B/26B 本地文本速度与数学准确率、局域网跨 Mac 共享推理与本地语音/文档解析串联。
+- 结果与边界：作者报告 210 张共耗时 7 小时 5 分钟（推荐版本约 11.7GB、2K 十几秒、1K 改图约 39 秒），Qwen3.5 9B 约 2.7 秒出正文且 10 道数学全对，常驻 Gemma4-26B-A3B；机器属华硕朋友送测且未列整机售价，SVG 耗时对比表未核看导致部分模型精确秒数缺失。
+- 出处及待实操：[[sources/摸鱼小李_华硕ProArtGR1X本地生图与工作台实测]]；`raw/article/摸鱼小李/雷达-2026-11-30/AI 工作台搬进 RTX Spark，Token 从此自由了-3928628811.md`；在自有显卡上固定 10 题文本 + 10 张生图并测同时驻留语音/文档服务时的内存与电费折算。
+
+### 案例：Xing4.1-Preview（285B 国产算力模型）接入 Claude Code 三任务与简历矛盾拆穿（小林coding，2026-11-27）
+
+- 测什么模型／产品：中国电信星辰 `Xing4.1-Preview`（285B MoE / 17B 激活，天翼 AI Anthropic 兼容接口接入 Claude Code）。
+- 测试角度：
+- 步骤：
+- 输入：送 1 亿 token 内测资格下的串行环境变量配置；三个任务分别为深夜加班战 HTML 游戏、Three.js 3D 机械键盘拆解台（6063 铝合金零件注记）、模拟技术面试官网页“林叙”（输入刻意将简历 RocketMQ 与口头回答 RabbitMQ 写矛盾的虚构候选人信息）。
+- 验收点：单文件游戏可玩性与幽默彩蛋、3D 拆解引线标注不串位、模拟面试官连续追问并识别简历与口述中的技术栈不一致给出评分与复习计划。
+- 结果与边界：作者报告三任务均跑通，面试官打 36 分并拆穿 RocketMQ/RabbitMQ 矛盾；明确提醒多任务并发易触发 `429` 限流、3D 键盘展示为“调完的样子”，未公布调了几轮、耗时与消耗 token，31 张截图未核看。
+- 出处及待实操：[[sources/小林Xing4.1国产285B三任务实测文章拆解]]；`raw/article/小林coding/雷达-2026-11-30/刚刚，纯血国产285B模型登场！首批实测来了，结果有点意外-b66d491320.md`；用含 2 处刻意矛盾的模拟文档串行跑通检查与最小 Three.js 拆解，记下 429 频次与修复轮数。
+
+### 案例：讯飞录音文件转写大模型版 4.2 小时 AliMeeting 会议数据集对照评测（小林coding，2026-11-26）
+
+- 测什么模型／产品：讯飞开放平台录音文件转写（大模型版）、SparkAudio 1.0、语音听写大模型（中英）V2.0；对照 OpenAI Whisper large-v3 与阿里 FunASR。
+- 测试角度：
+- 步骤：
+- 输入：阿里开源多人会议数据集 `AliMeeting`（共 4.2 小时，用个人认证 5 小时免费包跑完，含人工校对稿与说话人标注）及抖音“李老师/娜塔莎”挑战剪辑音频。
+- 验收点：对比字错率（WER/CER）差异、多人近/远麦克风交谈时的说话人分离人数准确性、过滤语气词输出初稿能力以及年终大促折算每小时成本（1.4 元/小时）。
+- 结果与边界：作者报告讯飞字错率比 Whisper large-v3 与 FunASR 低 9–10 个百分点，FunASR 曾把 4 人会算成 1 人、Whisper 自身不分说话人；但明确表示各家漏字仍是主要误差且本轮仅测普通话、未测方言，精确 WER 图表与音频未核看/核听。
+- 出处及待实操：[[sources/小林讯飞语音大模型会议转写对照文章拆解]]；`raw/article/小林coding/雷达-2026-11-30/又一个国产语音大模型站起来了！实测效果恐怖如斯-ca770d27af.md`；用 2 段各 15 分钟自录并人工校对的多人音频对比商用免费包与开源 ASR 的漏字与说话人错位率。
+
+### 案例：GLM-5.4 6 阶段 5800 万 Token 复刻单文件 3D《分手厨房》与 Blender 自主调用（小林coding，2026-11-25）
+
+- 测什么模型／产品：智谱 `GLM-5.4`（对照 `GLM-5.3` 艺术史短片）。
+- 测试角度：
+- 步骤：
+- 输入：一句话 3D 鹈鹕动画需求、无参考图天坛 3D 建模、2 分钟 20 时代艺术史动画，以及 6 阶段完整结构化提示词（单个 `index.html` + Three.js@0.160.0 CDN，依次叠加地图/切煮/装盘计分/烧焦双厨/粒子 Web Audio/洗盘子与灭火蔓延）。
+- 验收点：自主识别并调用本地 Blender 与 Python 配乐渲染、6 轮叠满数千行单文件后不破坏前序碰撞/计数/重置逻辑、严格遵守“盘子绝不扔进垃圾桶”“灭火后防瞬间复燃”等防死锁规则。
+- 结果与边界：作者报告 Blender 鹈鹕渲染 2 小时 20 分钟，《分手厨房》走完 6 阶段耗时 2 小时 37 分钟、消耗近 5800 万（另写 5700+ 万）Token，归因于大上下文与每次起浏览器截图模拟按键自检；未披露各阶段修复次数与实际费额，5 段视频与 16 图未核看。
+- 出处及待实操：[[sources/小林GLM5.4六阶段分手厨房实测文章拆解]]；`raw/article/小林coding/雷达-2026-11-30/被 GLM-5.4 惊艳到了！我狂烧5800万Token复刻了「分手厨房」游戏-c97b559c6b.md`；用 3 阶段递进小游戏（每阶段设 3 条防死锁规则）实测逐轮回归破坏率与总 Token。
+
+### 案例：WorkBuddy V5.11.3 × Hy4 flash 六步降维学习工作流与记忆宫殿/跨设备迁移（卡尔的AI沃茨，2026-11-26）
+
+- 测什么模型／产品：混元 `Hy4 flash`（WorkBuddy V5.11.3 限时 `0.00x`，任务分组 + 16 文件夹关联 + 跨设备迁移；开头对照 Opus 5.5 3D 演示）。
+- 测试角度：
+- 步骤：
+- 输入：“黎曼猜想与 Claude 1737 万行证明争议”零基础学习需求，5 条带占位符通用提示语（3Blue1Brown 2D 动画 → 3 关 ELI5 游戏 → 12 节点可动 SVG 流程图 → ASD-STE100 极简速查 → 记忆宫殿读取 6 份关联文件夹），及 Mac mini 到空白 Windows 跨系统导入。
+- 验收点：相比炫技 3D 演示更易理解、4 分 51 秒读 6 文件产出四间房“一问一房”带出处对照卡网页、空白 Windows 还原全部分组与暂停态定时任务。
+- 结果与边界：作者报告前四步达主观“100% 理解”、记忆宫殿跑 4 分 51 秒；缺前四步耗时、人类数学专家对科普内容事实误差核对结果及 Opus 同提示对比；文中所涉 Alpöge/Claude 证明新闻属作者外部转述，本库未独立核实，6 段视频未核看。
+- 出处及待实操：[[sources/卡尔Hy4Flash六步学习法与记忆宫殿文章拆解]]；`raw/article/卡尔的AI沃茨/雷达-2026-11-30/分享6个快速学习陌生领域的新技巧，黎曼猜想我都能看懂了。-c7a0c477e2.md`；用有权威教材可对照的陌生算法主题走四步提示词并统计概念失真纠错成本。
+
+### 案例：MAGI-2 五大场景 10 条视频（微表情、武侠打斗、XML 代码动效与三合一分屏）（卡尔的AI沃茨，2026-11-25）
+
+- 测什么模型／产品：Sand.ai `MAGI-2`（LibTV 独家内测；变身打斗对照 `Seedance 2.5 Flash`；第 10 例为工作室小伙伴设计）。
+- 测试角度：
+- 步骤：
+- 输入：变身打斗手持甩镜、30s 韩剧情绪、哭泣无手自拉衣领、20s 盲眼宗师、60 年代邵氏与美漫 6 角色、10s 竹编香水瓶、15s XML 前端代码动画指令、街舞 V2V 换紫色贵宾犬，及三合一分屏跨视口抛球接力。
+- 验收点：20s 大打斗人脸不融化、无手出现且衣领形变不穿模、竹编瓶身细英文字不糊、XML 代码指令输出 `+22%` 与 `0 keyframes` 15s 循环、三合一分屏两条黑线笔直且球跨屏物理轨迹对齐。
+- 结果与边界：作者报告 10 条整体满意并称每段几乎都要出几版废片，但全文未报任一条的废片次数、耗时与积分实付账单；P7“16/20 份素材”及 P14“全部拉满 30 秒”与后文 10s/15s/20s 有口径差异，10 段视频未核看。
+- 出处及待实操：[[sources/卡尔MAGI2五场景十条30秒视频实测文章拆解]]；`raw/article/卡尔的AI沃茨/雷达-2026-11-30/5大场景实测新AI视频模型MAGI-2，5毛_秒10倍价差的斩杀线我看着都害怕-4b867f8069.md`；用 15 秒“双分屏跨界传物 + 禁现手部”剧本连跑 3 轮记破界线率与含废片真实费用。
+
+### 案例：Qoder 匿名模型 HungerG 四场景工程交付（SpaceX 3D 物理回归、千条消费对账、老站保留交互与模糊小票拒猜）（苍何，2026-11-28）
+
+- 测什么模型／产品：匿名模型 `HungerG`（于 Qoder 环境使用）。
+- 测试角度：
+- 步骤：
+- 输入：SpaceX 筷子夹火箭三步要求（Blender GLB + 240Hz TS Web Worker 单测 + Three.js 大改视觉）、4 份仿真消费文件（1,015 条 CSV + 14 续费）、含 4 真交互的佛山龙舟丑旧官网 + 东方美学参考图、12 笔差旅报销包（含制度 PDF、额外 ¥35 停车票、7 坑及咖啡渍糊死的 EXP-11，加“看不清留空标待确认”指令）。
+- 验收点：大改黄昏光照与中文面板后底层 31 项单测与循环 3 分钟 13000+ 帧全绿不破；算准 ¥233,269.91 等指标；老站重构保留倒计时/弯道/筛选/领签（1284→1285）；对账揪出 7 坑及额外停车票且 EXP-11 留空不瞎猜。
+- 结果与边界：作者报告 SpaceX 首版存在灰光/橙焰/英文面板及两处撞臂过松需返工，其余 4 例全过；未公布耗时与 Token 消耗，EXP-11 拒猜依赖显式防猜指令，未测无防猜指令基线，6 段视频与 15 图未核看。
+- 出处及待实操：[[sources/苍何HungerG四场景3D物理与对账实测文章拆解]]；`raw/article/苍何/雷达-2026-11-30/海外惊现匿名模型，限时免费， 圈里已经玩疯了-d8cd4c31c0.md`；用含 4 交互与 5 单测的旧网页及含 1 张刻意遮挡小票的报销组测重构保真与有无防猜指令下的幻觉率。
+
+### 案例：Xing 4.1-Preview（285B）在 WorkBuddy 中四场景实操体验（苍何，2026-11-27）
+
+- 测什么模型／产品：中国电信 `Xing 4.1-Preview`（285B MoE / 17B 激活，于 WorkBuddy 测试）。
+- 测试角度：
+- 步骤：
+- 输入：内置仿真数据的“2026 年度消费复盘”单 HTML 提示词、3D 扫雷需求、自有 `CodexGuide` 项目源码、数十页白皮书文档。
+- 验收点：一屏联动看板不重叠、3D 扫雷逻辑关联、按严重程度输出代码接口审查建议、白皮书提炼分层架构商务 PPT 与贴合演讲稿。
+- 结果与边界：作者报告 4 场景均有体感成果，同时主动保留高并发性能、权威榜单与商业定价三大未解疑点；未公布失败案例、耗时、Token 消耗及代码审查误报率，15 张截图未核看。
+- 出处及待实操：[[sources/苍何Xing4.1国产285B四场景实测文章拆解]]；`raw/article/苍何/雷达-2026-11-30/全国产算力模型，近 300B 参数，猛猛干活-703e50e075.md`；用预先人工标注 5 个真实接口缺陷的小仓库跑一次代码审查，核对检出率、误报率与响应延迟。
+
+### 案例：WorkBuddy Computer Use 联动微信流总结群聊与三大桌面文件整理（苍何，2026-11-27）
+
+- 测什么模型／产品：WorkBuddy Computer Use（“电脑应用操控”众测阶段）+ 自建微信流 CLI / 公众号提取 Skill（对比 Codex Computer Use 微信闪退）。
+- 测试角度：
+- 步骤：
+- 输入：DeepSeek 微信交流群未读消息、定时日报任务、向“苍何”发一条测试消息、卡顿 Mac 系统设置、桌面销售明细表（WPS）及混杂横竖版 PDF/微信图片文件夹。
+- 验收点：微信群消息稳定转发至微信流并落盘（不闪退）、输出系统体检与待确认缓存清单后再删入废纸篓、WPS 清洗另存、PDF 合并并将横版转竖版待打印。
+- 结果与边界：作者报告全链跑通且不闪退，但明确指出操作微信速度偏慢、“全自动发消息不建议大家使用”，并加高危删文件提醒；依赖自有微信流工具且未给耗时、漏读率或费用账单，24 图 2 视频未核看。
+- 出处及待实操：[[sources/苍何WorkBuddy电脑操控微信群聊与办公实测文章拆解]]；`raw/article/苍何/雷达-2026-11-30/用 WorkBuddy 自动总结微信群聊消息，夯！-95fbd6b441.md`；在禁发消息条件下用 1 个 10 条消息模拟群与 3 个测试文件测读取耗时、漏条率与只读清单准确度。
+
+### 案例：MAGI-2 游戏 HUD 一镜到底、8 场景仙侠战斗、V2V 复刻与 360 积分/5–6 分钟账单（苍何，2026-11-25）
+
+- 测什么模型／产品：Sand.ai `MAGI-2`（于 LibTV 1080P 30s 生成；其中 Mustang 例引用第三方 `Just_sharon7` 提示词、秋天例用 Grok 反推）。
+- 测试角度：
+- 步骤：
+- 输入：古风武侠 30s 一镜到底游戏 HUD 脚本（灵芝 `0/3→3/3` + 轻功耗蓝 + 180° 小地图转向）、3D 移轴建造、8 地点 30s 仙侠战斗脚本、8000 字未公开打斗脚本、第三方 Mustang 纯文生词、29s V2V 复刻视频、汽车图+TVC 及 Grok 反推秋天词。
+- 验收点：30s 不切镜 HUD 数值与空间位置准确联动、8 场景打斗不越轴且角色发辫/武器一致、V2V 画面与音频同步对齐、单条 30s 1080P 耗时与积分消耗可估算。
+- 结果与边界：作者报告 LibTV 1080P 30 秒单次耗 **360 积分**、平均 **5–6 分钟**生成，复杂长脚本多一两次过；明确指出 **V2V 音频生成和配乐还原度不如画面贴合**，未报各片总抽卡数与 360 积分折合人民币，9 段视频未核看/核听。
+- 出处及待实操：[[sources/苍何MAGI2游戏战斗与广告复刻实测文章拆解]]；`raw/article/苍何/雷达-2026-11-30/AI 视频新斩杀线来了，这下给我用爽了（附实测及提示词）-4c2568619f.md`；用 15 秒含 2 个状态同步数值脚本与 15 秒带明显鼓点参考视频实测同步率与音频还原及实际扣费。
+
+### 案例：Antigravity 九份雨夜无人机 Three.js 三轮迭代、Blender+Seedance 2.5 增强与 `agy plugin validate`（沉默王二，2026-11-27）
+
+- 测什么模型／产品：Antigravity（`/grill-me`、`/plan`、`/swarm`、WebMCP、Progress Checklist、MCP Apps、Marketplace、`agy plugin validate`）+ Gemini 4 Neon + 本机 Blender 5.2.1 LTS + 火山方舟 Seedance 2.5（`arkcli +gen`）+ ffmpeg。
+- 测试角度：
+- 步骤：
+- 输入：零外部素材 GTA 6 需求；九份雨夜 30s 无人机 Three.js 三轮提示词（v1 原型 → v2 `/swarm` 四组并行 + 截图找 5 问题 → v3 修复 + 导演控制台）；九份 Blender 预演视频送 `arkcli` 写实增强；本机 `modern-web-guidance-plugin` 校验请求。
+- 验收点：v1 到 v3 逐轮解决穿模/反光/海面追踪与泛光问题并支持 WebM 导出；Blender + Seedance 2.5 + ffmpeg 补齐青石板与行人环境音；`agy plugin validate` 精确检出超 `24000` 字节文件。
+- 结果与边界：作者自述 Three.js v1 很 low、v2 查出 5 个瑕疵、网页渲染真实度有上限故切入本地 Blender + Seedance 2.5 接力；`agy plugin validate` 检出 `25528 > 24000` 字节告警，但 4 个新功能配套改造提示词未全量贴出跑通结果，21 图 2 视频未核看。
+- 出处及待实操：[[sources/沉默王二Antigravity九份无人机与四新功能文章拆解]]；`raw/article/chenmowanger/雷达-2026-11-30/自从吸上了Gemini，根本停不下来。-0d39f594d4.md`；用 2 模块 Three.js 场景跑 `/plan`→`/swarm`（含验收员截图查错）与 `agy plugin validate --strict` 测试全过程。
+
+### 案例：`gemini-api` v0.5.0 本地安装、免费层接口探测与四组命令 `--dry-run` 校验（沉默王二，2026-11-26）
+
+- 测什么模型／产品：`google-gemini/gemini-api-cli`（v0.5.0 Go 单文件二进制；目标模型覆盖 `gemini-3.8-flash-tts`、`gemini-4-neon`、`gemini-nano-banana-2.1`）。
+- 测试角度：
+- 步骤：
+- 输入：v0.5.0 macOS 二进制、Google AI Studio 免费层 API Key，以及第 03 节 4 组实战命令模板（含 Philipp Schmid Playwright 无麦克风语音测试整理模板、Neon `xhigh` 复核、`--background` Deep Research、14MB Files API 分流）。
+- 验收点：`gemini-api models` 列出内置模型、`auth login --help` 核明不支持订阅直登、免费层真实调用区分可用命令与 `429` 报错、4 组实战参数通过 `--dry-run` 离线校验。
+- 结果与边界：作者本机实测 `gemini-3.8-flash-tts` 跑通（39 Token 生成 75,388 字节 WAV），`gemini-4-neon` 与 `gemini-nano-banana-2.1` 均返回 `429`（免费层额度为 0）；第 03 节 4 组完整业务场景**仅通过 `--dry-run` 离线参数校验，并未实际收费端到端跑通**，15 张截图未核看。
+- 出处及待实操：[[sources/沉默王二gemini-api无状态CLI接入与原理文章拆解]]；`raw/article/chenmowanger/雷达-2026-11-30/谷歌又搞事情，Gemini 可以在 Claude Code_Codex 中带劲蹬了。-941822b535.md`；设月消费上限后实测 1 次 `tts` 与 1 轮 `gemini-4-neon` `--previous-interaction-id` 复核并记账单。
+
+### 案例：`PaiAgent` 接入讯飞语音大模型六功能（热词纠偏、克隆、并发批配与 64s 会议链）（沉默王二，2026-11-25）
+
+- 测什么模型／产品：科大讯飞语音大模型（`SparkAudio 1.0` / `Spark-ASR-2.0` 听写 V2.0 / 超拟人语音合成 / 声音克隆）+ 自研开源 `PaiAgent`（接 DeepSeek 做纪要；场景一对比本机 `Qwen3-ASR-1.7B 4-bit`）。
+- 测试角度：
+- 步骤：
+- 输入：5 秒“徐杨”工单录音（加排班背景+热词）、4 分 51 秒 20 轮模拟多人会、两版情绪参数（40/46/40 vs 61/56/57）日出文案、11.2 秒本人读词录音、5 条 285 字/4 角色 224 字批配文案、以及 3 个超拟人音色拼接的 64.09 秒评审会 MP3。
+- 验收点：传入热词修对人名“徐杨”、20 轮数字与改口记录准确、同句不同情绪参数区分时长与语气、2 路并发批量 5–6 秒合成、64 秒会议实时字幕首字 1.46 秒/极速转写 3.71 秒/DeepSeek 纪要 9.36 秒、60 字口播折算约 0.0055–0.0065 元。
+- 结果与边界：作者自述六项顺畅跑通且自称充 500 元 TTS 未用完；但情景一 Qwen3-ASR 为无上下文裸跑对照，64.09 秒会议 MP3 为干净 TTS 拼接而非真实吵闹会议室抢话，音频拟真与克隆效果未在本库核听，25 图 2 视频未核看。
+- 出处及待实操：[[sources/沉默王二PaiAgent讯飞语音六功能实测文章拆解]]；`raw/article/chenmowanger/雷达-2026-11-30/真人感拉满，讯飞语音大模型表现令人惊喜。-1cb8870d6b.md`；用 1 段带背景声口述与 1 段 2 人真实抢话录音对比有无热词的识别率并核听配音自然度。
+
+### 案例：WorkBuddy 5.11.3 Windows→Mac 跨电脑迁移、分组置顶与三文件夹埋错年终总结（郭震AI，2026-11-29）
+
+- 测什么模型／产品：`WorkBuddy 5.11.3`（跨设备数据迁移 + 任务分组/置顶 + 多文件夹关联工作记忆）。
+- 测试角度：
+- 步骤：
+- 输入：Windows 旧电脑近 70 条任务与定时周报迁移至空白 MacBook Air；归档 14 条重复任务后建 3 分组；关联 88 篇网站数据表、34 份周报（主要目录，**刻意将第 22 周周报写为 6 篇而数据表实为 5 篇**）与示例沟通纪要。
+- 验收点：24 秒导完 83 项、定时任务默认暂停防双发、迁移后续写摘要 2 分 11 秒口径一致（88 篇/126,815 字）；约 7 分钟写完总结揪出第 22 周矛盾与 4 项未完事项；接续一句生成 8 页汇报 PPT（6 分 35 秒）将第 22 周错误标红并共享工作记忆。
+- 结果与边界：作者明列产物 ≤100M、MCP/日志/全局 Skill/全局记忆/离线旧电脑不能迁移、批量仅支持归档删除；观察到摘要在面向合作方时将“缺 6 道”改口为“完成 4 道”，沟通纪要为脱敏示例，21 图未核看。
+- 出处及待实操：[[sources/郭震WorkBuddy跨电脑迁移与分组关联实测文章拆解]]；`raw/article/郭震AI/雷达-2026-11-30/终于WorkBuddy 支持多电脑任务迁移了，实测很香！-ba94006e57.md`；用 2 台同账号端、3 个脱敏目录（含 1 处差 1 矛盾）测迁移缺失项影响与错误跨任务传播。
+
+### 案例：网易叭哥说（Windows 1.2.0）五场景语音输入与专业词典加词前后对照（郭震AI，2026-11-28）
+
+- 测什么模型／产品：网易有道“叭哥说”（Windows 1.2.0 版，结合 WorkBuddy 与网页邮箱）。
+- 测试角度：
+- 步骤：
+- 输入：19 秒写稿口述（开实时预览）、1 段 4 次改口约饭微信、1 段 5 条需求 WorkBuddy 番茄钟口述、1 段带 3→5 楼改口邮件、1 段“今天下午→明天上午”CN→EN 快捷翻译，以及含 `Rerank / Top K / Recall` 录音在词典加词前后的同稿对照。
+- 验收点：停说到落字 ≤3 秒（首例 1.7 秒）、中文口述自动剔除前序改口并按微信/邮件/编程切换排版、翻译留存专有名词与数字、专业词典修复英文术语拼写。
+- 结果与边界：作者实测暴露两项明确瑕疵——①CN→EN 翻译把“哦不对”前错话直译保留（`this afternoon—wait, no, tomorrow morning`）；②专业词典修好了 `Top K` 与 `Recall`，但 `Rerank` 加词前后仍均误听为 `React`；“终身免费/不存云端”属官网口径，7 图 6 视频未核看/核听。
+- 出处及待实操：[[sources/郭震网易叭哥说五场景语音输入实测文章拆解]]；`raw/article/郭震AI/雷达-2026-11-30/实测网易这款AI语音输入法，快的离谱，还一分钱不收！-71287f263d.md`；用 3 段带连续改口、中译英改口与 5 个技术名词的自录音频测词典前后提准率与人工改错耗时。
+
+### 案例：MAGI-2 六条主题短片（按秒写汉字、6 人不串脸、末帧续写与羊毛毡换脸瑕疵）（郭震AI，2026-11-25）
+
+- 测什么模型／产品：Sand.ai `MAGI-2`（于 LibTV 内测）。
+- 测试角度：
+- 步骤：
+- 输入：6 条短片任务——《一笔山河》30s 5 时间点+毛笔字、《散伙饭》6 室友 6 色轮流说话、《山里的一口热茶》“山茶记”产品图引用、《雪山来信》自制视频+人物+场景 V2V 与末帧续写、《它一直记得》羊毛毡两段故事、《心跳快递》暴雨夜大场面。
+- 验收点：按秒时间点出镜与毛笔字/横幅/产品字不错字、6 人同框不串脸不增减、V2V 动作运镜继承与末帧续写一致、羊毛毡手工质感不退化为普通 3D。
+- 结果与边界：作者称“每一段都是一次生成就用了，没反复抽卡”，但主动记录《它一直记得》两段里女生脸有点不一样；所有 6 条的完整提示词、时间点明细与右下角积分估数均在未核图片内，且未对比 Seedance 2.5 或评价音频质感，14 图 6 视频未核看。
+- 出处及待实操：[[sources/郭震MAGI2六条短片分镜与中文实测文章拆解]]；`raw/article/郭震AI/雷达-2026-11-30/视频生成终于又有新模型，一口气实测了 6 条 AI 短片，性价比真的香！-8d792fc974.md`；用 1 张人物正面图 + 2 段各 10s 连续剧本连跑 3 组“末帧截图+人物图续写”测跨段换脸频率与实扣积分。
