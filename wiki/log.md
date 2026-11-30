@@ -2120,3 +2120,7 @@
 ## [2026-11-30] raw | 补充 X 社区代表性推文截图至 Hunger G 优化版
 
 - 从 X.com 截取 `@MinLiBuilds`（5 小时 1.1 万行纯代码 3D 世界）与 `@DanielZambrini`（火柴人测试吐槽）两张代表性推文截图，保存至 `raw/article/程序员梦哥/assets/神秘模型Hunger G上线/`，并嵌入 `实测神秘匿名模型 Hunger G，5 个案例看它到底几斤几两-逻辑优化版.md` 导语下方。
+
+## [2026-11-30] raw | 替换 Hunger G 优化版中的 X 实测截图为 @servasyy_ai 中文对比帖
+
+- 保存 `@servasyy_ai`（对比 HungerG 与 Opus 5.5 / GPT-6.2 Sol 视觉细节及省心度）截图至 `raw/article/程序员梦哥/assets/神秘模型Hunger G上线/x-servasyy-visual.png`，替换原 `@DanielZambrini` 截图，并同步微调 `实测神秘匿名模型 Hunger G，5 个案例看它到底几斤几两-逻辑优化版.md` 导语使其与两张截图内容严丝合缝。
