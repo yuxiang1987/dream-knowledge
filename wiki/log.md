@@ -1,5 +1,10 @@
 # 操作日志
 
+## [2026-12-01] layout-publish | 《实测神秘模型 Hunger G》公众号排版与鹈鹕 SVG 转 GIF 嵌入
+
+- 将 `raw/article/程序员梦哥/assets/神秘模型Hunger G上线/file-20261130151133168.svg` 通过 Chrome 1200×820 渲染采样与 `ffmpeg` 缩放为 `pelican-demo.gif`（800×547、36 帧、1,461,682 字节），解决公众号不支持直接内嵌本地 `.svg` 附件的问题；原始 `raw/` 正文保持只读未改，在 `.layout.md` 副本中替换为 `pelican-demo.gif` 嵌入引用。
+- 使用 `md-wechat-layout`（`晴蓝手记` 主题）配合 `output/wechat-intro-hungerg-20261201/intro-a/intro.svg` 重新生成公众号排版产物（`output/wechat-layout-hungerg-20261201/`），并在本地预览页确认鹈鹕骑车动图无裁切、无滚动条；4 个 `.mp4` 实测视频仍保留提示符，待在公众号后台手动上传。
+
 ## [2026-11-30] benchmark-analysis | 雷达日报 9 号采集 21 篇增量拆解与筛选登记（7 号有新增、2 号 0 新增）
 
 - **第一段采集**：在知识库根目录运行一轮 `ingest.py --root . daily --accounts .agents/skills/gzh-benchmark-radar/references/accounts.example.json --limit 5`（付费接口仅跑一次，未补采或重试），共新增 21 篇、已存在跳过 24 篇、采集失败 0 篇；互动统计请求 21 篇全部成功（21/21）。各号新增：路人甲TM 2、摸鱼小李 2、小林coding 5、卡尔的AI沃茨 2、苍何 4、沉默王二 3、洛洛AI说 0、郭震AI 3、西羊石AI视频 0。批次产物保留在 `output/ai-wechat-methodology/雷达-2026-11-30/`。
