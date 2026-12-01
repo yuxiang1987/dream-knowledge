@@ -2128,3 +2128,7 @@
 ## [2026-11-30] raw | 清理 Hunger G 文章历史版本，仅保留最终逻辑优化版
 
 - 应用户要求，删除旧版 `raw/article/程序员梦哥/神秘模型Hunger G上线-优化版.md` 与 `raw/article/程序员梦哥/实测神秘匿名模型 Hunger G，5 个案例看它到底几斤几两.md`，仅保留最终定稿版 `raw/article/程序员梦哥/实测神秘匿名模型 Hunger G，5 个案例看它到底几斤几两-逻辑优化版.md`。
+
+## [2026-12-01] raw | 从飞书文档还原 Hunger G 文章版本
+
+- 应用户要求，从飞书知识库文档 `OGQYdtvN5oCQsfxSr2McXa6qnTg`（`revision_id: 70`）拉取此前提交的完整正文并还原为本地 Obsidian Markdown：`raw/article/程序员梦哥/实测神秘匿名模型 Hunger G，5 个案例看它到底几斤几两.md`。
