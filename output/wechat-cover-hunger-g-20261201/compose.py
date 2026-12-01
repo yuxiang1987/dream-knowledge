@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 TEXT = [
-    ("Hunger G", (47, 83), 55, "C:/Windows/Fonts/msyhbd.ttc", "#FFF8EE"),
+    ("神秘模型", (47, 83), 55, "C:/Windows/Fonts/msyhbd.ttc", "#FFF8EE"),
     ("五题实测", (47, 155), 48, "C:/Windows/Fonts/msyhbd.ttc", "#F0C575"),
     ("几斤几两？", (50, 232), 24, "C:/Windows/Fonts/msyh.ttc", "#E8DED0"),
 ]
