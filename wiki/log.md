@@ -2166,3 +2166,7 @@
 ## [2026-12-01] raw | 更新 Hunger G 原稿五个二级标题并同步飞书
 
 - 仅修改 `raw/article/程序员梦哥/实测神秘模型 Hunger G，5 个案例看它到底几斤几两.md` 与飞书知识库文档 `OGQYdtvN5oCQsfxSr2McXa6qnTg`（`revision_id: 82`）的五个案例二级标题，统一为「第一关～第五关」能力递进结构，其余正文、Prompt 与媒体均保持不变。
+
+## [2026-12-01] raw | 去掉 Hunger G 二级标题中的「第一关～第五关」并同步飞书
+
+- 应用户要求，从 `raw/article/程序员梦哥/实测神秘模型 Hunger G，5 个案例看它到底几斤几两.md` 与飞书知识库文档 `OGQYdtvN5oCQsfxSr2McXa6qnTg` 的 5 个二级标题中移除「第一关～第五关」，保留能力递进表述。
