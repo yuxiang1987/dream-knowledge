@@ -2132,3 +2132,7 @@
 ## [2026-12-01] raw | 从飞书文档还原 Hunger G 文章版本
 
 - 应用户要求，从飞书知识库文档 `OGQYdtvN5oCQsfxSr2McXa6qnTg`（`revision_id: 70`）拉取此前提交的完整正文并还原为本地 Obsidian Markdown：`raw/article/程序员梦哥/实测神秘匿名模型 Hunger G，5 个案例看它到底几斤几两.md`。
+
+## [2026-12-01] raw | 删除 Hunger G 逻辑优化版，仅保留飞书还原版
+
+- 应用户要求，删除 `raw/article/程序员梦哥/实测神秘匿名模型 Hunger G，5 个案例看它到底几斤几两-逻辑优化版.md`，仅保留从飞书还原的 `raw/article/程序员梦哥/实测神秘匿名模型 Hunger G，5 个案例看它到底几斤几两.md`。
