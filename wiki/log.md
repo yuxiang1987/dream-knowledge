@@ -2179,3 +2179,8 @@
 
 - 应用户要求，将 `md-wechat-layout` 中 `--intro-svg` 外层容器的 `border-radius:12px` 改为 `border-radius:0`（直角边框），并同步更新 `SKILL.md` 与 `tests/brand-intro.test.mjs`。
 - 已同步回源码仓库 `dream-skills` 并运行全部 36 项测试通过，分别提交并推送至 `dream-skills` 与 `dream-knowledge`。
+
+## [2026-12-01] asset | 完成 Hunger G 文章公众号排版（晴蓝手记 + 定制 SVG 片头）
+
+- 使用 `md-wechat-layout` 默认主题「晴蓝手记」排版 `raw/article/程序员梦哥/实测神秘模型 Hunger G，5 个案例看它到底几斤几两.layout.md`（原稿只读未改），在开头嵌入定制 SVG+SMIL 片头 `output/wechat-intro-hungerg-20261201/intro-a/intro.svg`（直角蓝色边框），并为 5 段提示词补齐语义标题。
+- 输出位于 `output/wechat-layout-hungerg-20261201/`，含 `.preview.html` 与 `.wechat.html`；`file-20261130092910446.png` 已内嵌，1 个 `.svg` 与 4 个 `.mp4` 需在微信公众号后台单独插入，微信粘贴及手机端播放待实测。
