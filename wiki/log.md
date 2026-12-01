@@ -2174,3 +2174,8 @@
 ## [2026-12-01] raw | 完成 Hunger G 原稿定稿校对修改
 
 - 保留修改前备份于会话临时目录，按 `gzh-final-check` 检查结果修正 `raw/article/程序员梦哥/实测神秘模型 Hunger G，5 个案例看它到底几斤几两.md` 中第 18、94、116、159 行多字、空格与提示词引用符号问题（按用户要求保留第 163 行原表述），复查正文有效字数达标并通过定稿检查。
+
+## [2026-12-01] skill | 将 SVG 片头外框由圆角改为直角并同步 dream-skills
+
+- 应用户要求，将 `md-wechat-layout` 中 `--intro-svg` 外层容器的 `border-radius:12px` 改为 `border-radius:0`（直角边框），并同步更新 `SKILL.md` 与 `tests/brand-intro.test.mjs`。
+- 已同步回源码仓库 `dream-skills` 并运行全部 36 项测试通过，分别提交并推送至 `dream-skills` 与 `dream-knowledge`。
