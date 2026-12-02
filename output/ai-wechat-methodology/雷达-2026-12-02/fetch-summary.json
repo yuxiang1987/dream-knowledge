@@ -1,0 +1,187 @@
+{
+  "acquired_at": "2026-12-02T10:00:38+08:00",
+  "accounts": [
+    {
+      "account": "路人甲TM",
+      "username": "gh_d516081071ec",
+      "fetched": 5,
+      "added": 0,
+      "skipped_existing": 4,
+      "failed": 1,
+      "directory": "raw/article/lurenjiaTM/雷达-2026-12-02",
+      "added_articles": []
+    },
+    {
+      "account": "摸鱼小李",
+      "username": "gh_3923025946c5",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/摸鱼小李/雷达-2026-12-02",
+      "added_articles": [
+        {
+          "id": "2247492403:1",
+          "title": "音频创作的 Seedance 时刻来了｜Seed Audio 1.5 多模态实测",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492403&idx=1&sn=8e5546de64160229a8dc20dcecfa11e1",
+          "published": "2026-12-01 15:13",
+          "raw_path": "raw/article/摸鱼小李/雷达-2026-12-02/音频创作的 Seedance 时刻来了｜Seed Audio 1.5 多模态实测-89685a1b0d.md"
+        }
+      ]
+    },
+    {
+      "account": "小林coding",
+      "username": "gh_fc46cf2353fc",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 3,
+      "failed": 1,
+      "directory": "raw/article/小林coding/雷达-2026-12-02",
+      "added_articles": [
+        {
+          "id": "2247566818:1",
+          "title": "我去！用了50年的互联网加密，要被AI终结了？",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566818&idx=1&sn=bbb2daf58f47d03751565e30728f2a10",
+          "published": "2026-11-30 16:16",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-02/我去！用了50年的互联网加密，要被AI终结了？-d27c859c32.md"
+        }
+      ]
+    },
+    {
+      "account": "卡尔的AI沃茨",
+      "username": "gh_1421d5e48ca9",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/卡尔的AI沃茨/雷达-2026-12-02",
+      "added_articles": [
+        {
+          "id": "2247514278:1",
+          "title": "实测字节新出的语音双模型，AI视频创作又有1条新工作流了",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514278&idx=1&sn=fddfec6cd443389fd03d0128c66c661e",
+          "published": "2026-12-01 23:19",
+          "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-02/实测字节新出的语音双模型，AI视频创作又有1条新工作流了-7d1e13d43b.md"
+        },
+        {
+          "id": "2247514207:1",
+          "title": "公开1个能给你任何常用Agent装上AI视频工作流的新技巧",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514207&idx=1&sn=b25451aa4ec82f1d842480156d1c7b96",
+          "published": "2026-11-30 17:06",
+          "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-02/公开1个能给你任何常用Agent装上AI视频工作流的新技巧-435234926c.md"
+        }
+      ]
+    },
+    {
+      "account": "苍何",
+      "username": "gh_fdb597c42fa4",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/苍何/雷达-2026-12-02",
+      "added_articles": [
+        {
+          "id": "2247501006:1",
+          "title": "开源小模型做到了 GPT-6.2 级识图：任意图片一键转成可编辑的 SVG",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501006&idx=1&sn=0e0a223481bcacd140122eb1a303844e",
+          "published": "2026-12-01 15:38",
+          "raw_path": "raw/article/苍何/雷达-2026-12-02/开源小模型做到了 GPT-6.2 级识图：任意图片一键转成可编辑的 SVG-288c470b94.md"
+        },
+        {
+          "id": "2247500978:1",
+          "title": "专为开发者打造的 Personal Agent来了",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247500978&idx=1&sn=959d44d67b0b41e0d21ecfa9e374be4f",
+          "published": "2026-11-30 12:10",
+          "raw_path": "raw/article/苍何/雷达-2026-12-02/专为开发者打造的 Personal Agent来了-e2e30afa21.md"
+        }
+      ]
+    },
+    {
+      "account": "沉默王二",
+      "username": "gh_f0ee5948865f",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 3,
+      "failed": 1,
+      "directory": "raw/article/chenmowanger/雷达-2026-12-02",
+      "added_articles": [
+        {
+          "id": "2247552285:1",
+          "title": "Gemini 最新焚诀发布，快！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552285&idx=1&sn=294df09040b49e91b81ac72d2be02db8",
+          "published": "2026-11-30 14:13",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-12-02/Gemini 最新焚诀发布，快！-71734dc9fb.md"
+        }
+      ]
+    },
+    {
+      "account": "洛洛AI说",
+      "username": "gh_426cd27710df",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/洛洛AI说/雷达-2026-12-02",
+      "added_articles": [
+        {
+          "id": "2247489579:1",
+          "title": "我，一个文科生，用这个工具成了科普博主",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzY0MDM2MTExNQ%3D%3D&mid=2247489579&idx=1&sn=1c606e5bac62c47d34f7484e0b9e3afd",
+          "published": "2026-12-01 16:50",
+          "raw_path": "raw/article/洛洛AI说/雷达-2026-12-02/我，一个文科生，用这个工具成了科普博主-14af81de08.md"
+        }
+      ]
+    },
+    {
+      "account": "郭震AI",
+      "username": "gh_ce69fa698e90",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/郭震AI/雷达-2026-12-02",
+      "added_articles": [
+        {
+          "id": "2247526794:1",
+          "title": "LibTV APP 来了！我用手机一口气做了6条视频（附教程）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526794&idx=1&sn=5770a9e1c337b094c8bfbe2368f65b49",
+          "published": "2026-12-02 09:42",
+          "raw_path": "raw/article/郭震AI/雷达-2026-12-02/LibTV APP 来了！我用手机一口气做了6条视频（附教程）-6ae882fb7d.md"
+        },
+        {
+          "id": "2247526759:1",
+          "title": "3分钟搭一套AI办公台，项目开源！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526759&idx=1&sn=c841fee5fc6593738ae6f8ce5918556e",
+          "published": "2026-12-01 21:09",
+          "raw_path": "raw/article/郭震AI/雷达-2026-12-02/3分钟搭一套AI办公台，项目开源！-596c8d98cc.md"
+        },
+        {
+          "id": "2247526643:1",
+          "title": "终于有AI能自动学习你电脑里的上万文件，联网、断网都能用！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526643&idx=1&sn=1186cbce60ba4d5917790f0a019c6c9e",
+          "published": "2026-11-30 13:21",
+          "raw_path": "raw/article/郭震AI/雷达-2026-12-02/终于有AI能自动学习你电脑里的上万文件，联网、断网都能用！-00121c7f21.md"
+        }
+      ]
+    },
+    {
+      "account": "西羊石AI视频",
+      "username": "gh_f5c1e588b297",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 3,
+      "failed": 1,
+      "directory": "raw/article/西羊石AI视频/雷达-2026-12-02",
+      "added_articles": [
+        {
+          "id": "2247546490:1",
+          "title": "看完破亿AI短剧聊斋《丑狐》，我花15块一条用MAGI-2连测4大场景，彻底真香了（附提示词）",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5MTk3OA%3D%3D&mid=2247546490&idx=1&sn=578c35ca3ca341fd453431538e263107",
+          "published": "2026-11-30 19:24",
+          "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-02/看完破亿AI短剧聊斋《丑狐》，我花15块一条用MAGI-2连测4大场景，彻底真香了（附提示词）-df9c682cf6.md"
+        }
+      ]
+    }
+  ]
+}

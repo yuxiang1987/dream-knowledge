@@ -1,5 +1,14 @@
 # 操作日志
 
+## [2026-12-02] benchmark-analysis | 雷达日报 9 号采集 12 篇增量拆解与筛选登记（8 号有新增、路人甲TM 0 新增）
+
+- **第一段采集**：在知识库根目录运行一轮 `ingest.py --root . daily --accounts .agents/skills/gzh-benchmark-radar/references/accounts.example.json --limit 5`（付费接口仅跑一次，未补采或重试），共新增 12 篇、已存在跳过 29 篇、正文采集失败 4 篇（路人甲TM 1、小林coding 1、沉默王二 1、西羊石AI视频 1）；互动统计请求 12 篇全部成功（12/12）。各号新增：路人甲TM 0、摸鱼小李 1、小林coding 1、卡尔的AI沃茨 2、苍何 2、沉默王二 1、洛洛AI说 1、郭震AI 3、西羊石AI视频 1。批次产物保留在 `output/ai-wechat-methodology/雷达-2026-12-02/`。
+- **第二段拆解与入库**：按 `gzh-benchmark-deconstruct` 默认增量路径过题材并核重：
+  - 深拆新建 11 个 `wiki/sources/` 页（摸鱼小李 1、卡尔的AI沃茨 2、苍何 2、沉默王二 1、洛洛AI说 1、郭震AI 3、西羊石AI视频 1），通读全部可提取正文文字及图 `alt` 描述；全部图片原图、GIF、内嵌视频与微信音频均未核看/核听，未运行产品或克隆文中代码仓库。
+  - 仅登记排除 1 篇：小林coding《我去！用了50年的互联网加密，要被AI终结了？》（X 平台 `cirg.org` 与马斯克传闻风波转述兼传统 HTTPS/RSA/ECDHE 密码学基础科普，无作者本人 AI 工具部署或实操评测），在 [[topics/小林coding文章写法拆解]] 登记排除理由并保留原文，不建 source 或案例卡；同作品复用 0 篇。
+- **案例与索引**：[[topics/AI写作案例库]]新增 10 张原作者案例设计参考卡（补入脚本自动规则漏列的郭震AI 百智办公与 DeepLocals V4.2 2 篇；沉默王二《Gemini 最新焚诀发布，快！》为规则瘦身与配置总结、缺同任务前后实测对照故不立卡），测试角度与步骤严格留空待人填写；增量更新 8 个作者页、[[wiki/index|索引]]（609 页知识页、636 篇 raw Markdown 含既有未提交材料）、`coverage.json`、`report.json`、`test_coverage.py` 与雷达简报。
+- **口径说明**：本轮各号仅 1–3 篇单次互动快照（郭震AI《终于有AI能自动学习你电脑里的上万文件，联网、断网都能用！》阅读 6129 标为本批 `5.87×` 异常样本，含刚发 20 分钟样拉低中位数影响；官方脚本 `event_clusters` 为 0，人工整理摸鱼小李与卡尔的AI沃茨共测 `Seed Audio 1.5` 同题线索仅作选题参考），不构成长期日常基线，不把高阅读写成爆款因果，不声称已实测本账号读者效果，不写正文、不发布；未修改任何既有 `raw/` 原文，凭据未写入任何文件。
+
 ## [2026-12-02] skill | 基于老师审稿意见优化 wechat-article-writing 与 gzh-final-check
 
 - 根据 2026-12-01 老师对《Hunger G》实测稿的审稿意见，在 `dream-skills` 仓库更新 `wechat-article-writing` 与 `gzh-final-check`：

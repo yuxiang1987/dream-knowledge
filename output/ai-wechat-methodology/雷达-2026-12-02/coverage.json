@@ -1,0 +1,253 @@
+[
+  {
+    "account": "摸鱼小李",
+    "id": "2247492403:1",
+    "title": "音频创作的 Seedance 时刻来了｜Seed Audio 1.5 多模态实测",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492403&idx=1&sn=8e5546de64160229a8dc20dcecfa11e1",
+    "published": "2026-12-01 15:13",
+    "raw_path": "raw/article/摸鱼小李/雷达-2026-12-02/音频创作的 Seedance 时刻来了｜Seed Audio 1.5 多模态实测-89685a1b0d.md",
+    "raw_sha256": "caa0a2a5a1344fe8c638edc0a3b77de952492e2baba14c0c171ac8ea991f1cfc",
+    "body_sha256": "89685a1b0d7657d6a646ce0efe28dabaa1477c5324aa4c2f5c4cec663601036b",
+    "disposition": "deep",
+    "reason": "作者于即梦测 Seed Audio 1.5（2 支宣传片＋百年默片、黑魂 3 改东方说书、6 分钟有声书及四轨拆分、9 语种翻配与视障口述影像），保留宣传片授权待补与有声限度边界。",
+    "anchors": [
+      "宣传片 02 · 画面由代码生成，声音全由 Seed Audio 1.5 配",
+      "《黑暗之魂 3》的开场动画，英文原版讲的是洛斯里克、薪王和王座。我截了前 50 秒，把原声整条去掉，写了一段东方神话味的说书人旁白",
+      "对看得见的人，声音决定了一个故事怎么讲；",
+      "两支宣传片：【待补：画面来源和授权】"
+    ],
+    "source_path": "wiki/sources/摸鱼小李_SeedAudio1.5五场景多模态配音实测.md",
+    "author_path": "wiki/topics/摸鱼小李文章写法拆解.md",
+    "case_card": "案例：Seed Audio 1.5 百年默片/黑魂 3 改旁白/6 分钟有声书四轨拆分/9 语种翻配与无障碍口述影像（摸鱼小李，2026-12-01）"
+  },
+  {
+    "account": "小林coding",
+    "id": "2247566818:1",
+    "title": "我去！用了50年的互联网加密，要被AI终结了？",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566818&idx=1&sn=bbb2daf58f47d03751565e30728f2a10",
+    "published": "2026-11-30 16:16",
+    "raw_path": "raw/article/小林coding/雷达-2026-12-02/我去！用了50年的互联网加密，要被AI终结了？-d27c859c32.md",
+    "raw_sha256": "bee392bc969eb5fd414715cb46079a2b025e7771d64f2efb90b965c033aeafef",
+    "body_sha256": "d27c859c327928df8f3d7c6f889151f78fbf7ceae13f068c02339f5cc79fbcdc",
+    "disposition": "exclude_registration_only",
+    "reason": "以 X 平台 Anthropic 工程师转发 cirg.org 与马斯克传闻澄清为引子，主体转述事件风波、Coinbase/Cloudflare 资料及传统 RSA/HTTPS/ECDHE 密码学基础科普，无作者本人 AI 工具实操或产品评测，按纯资讯与科普转述只登记不深拆。",
+    "anchors": [
+      "导火索是昨天 X 上一条只有两行字的推文。",
+      "发帖的工程师赶紧出来澄清，说这个组织跟 Anthropic 没关系，自己只是顺手分享，并不是官方预告。多位密码学大佬也跟着辟谣，截至目前，没有任何实锤证明 RSA-2048 被攻破。",
+      "正好借这个机会，咱们顺着 RSA，把 HTTPS 的加密原理一次讲明白。"
+    ],
+    "source_path": null,
+    "author_path": "wiki/topics/小林coding文章写法拆解.md",
+    "case_card": null
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "id": "2247514278:1",
+    "title": "实测字节新出的语音双模型，AI视频创作又有1条新工作流了",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514278&idx=1&sn=fddfec6cd443389fd03d0128c66c661e",
+    "published": "2026-12-01 23:19",
+    "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-02/实测字节新出的语音双模型，AI视频创作又有1条新工作流了-7d1e13d43b.md",
+    "raw_sha256": "98231a7a122c6d735afa2daa6b52cd40e54d129c1c741b2f656d8db7df45ad90",
+    "body_sha256": "7d1e13d43b520fe88d45961ad30a21e2fc16ef53f1a6842ff112d3a26d5f7217",
+    "disposition": "deep",
+    "reason": "作者实测 Seed Audio 1.5 与 Seed TTS 3.0 七场景（音频驱动表演对照纯提示失败、三音轨分离、6 音色五方言剧场、30+ 语种翻配、情绪标签、大风复刻、机长五语种），划清一体化视频流与可控语音分工。",
+    "anchors": [
+      "然后我用同一个首帧画面，又用了同一个视频模型，分别参考音频和不参考音频+提示语直出跑了两个版本的视频效果。",
+      "以前生成AI视频很痛的一个点就是BGM和人声都混在一起了没办法单独调，现在直接拆成单独的轨道，对干后期的人太友好了。",
+      "Seed TTS 3.0 的付费单价是1.5 元 / 万计费字符，相比上一代 Seed TTS 2.0 降了一大截。",
+      "选Seed Audio 1.5效率最高。"
+    ],
+    "source_path": "wiki/sources/卡尔SeedAudio1.5与SeedTTS3.0双模型实测文章拆解.md",
+    "author_path": "wiki/topics/卡尔的AI沃茨文章写法拆解.md",
+    "case_card": "案例：Seed Audio 1.5 与 Seed TTS 3.0 声驱视频表演对照、三音轨拆分、五人方言与大风复刻（卡尔的AI沃茨，2026-12-01）"
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "id": "2247514207:1",
+    "title": "公开1个能给你任何常用Agent装上AI视频工作流的新技巧",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514207&idx=1&sn=b25451aa4ec82f1d842480156d1c7b96",
+    "published": "2026-11-30 17:06",
+    "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-02/公开1个能给你任何常用Agent装上AI视频工作流的新技巧-435234926c.md",
+    "raw_sha256": "472a9c1cdb5de0372be27952470f5e52f5801a3705559f927d8b558ed626e879",
+    "body_sha256": "435234926cd2a18dbd26a2f88bf291d173ea1e851329c51b9ede6a1dac8510b3",
+    "disposition": "deep",
+    "reason": "作者实测 Seedance Managed Agents 接入 OpenAI Dots / DeepSeek Harness（10s 渔港对照 Muse/Grok、黑皮衣显卡海报＋8 详情页、20s TVC 后 4 秒重跑、30.05s 木偶短剧及方舟欠费排查），分清 ImageGen 与人工后配边界。",
+    "anchors": [
+      "在这俩 Agent里生视频，感觉就像临时接了一个接口。你说一句话，它给你一段片子，然后就没了。",
+      "但是，6 到 10 秒那段不对。我写的是皮革自己流过来包住显卡，模型给我生成了一双手在系皮绳，显卡轮廓也看不清。",
+      "我这时候就可以用MA单独重跑了后 4 秒。",
+      "这次有一轮，工具能看见，状态也能查，提交生成却直接报错。我查到方舟控制台有明确的欠费报错。充值后回原任务续了一轮，海报才出来。"
+    ],
+    "source_path": "wiki/sources/卡尔SeedanceMA接入Agent视频工作流实测文章拆解.md",
+    "author_path": "wiki/topics/卡尔的AI沃茨文章写法拆解.md",
+    "case_card": "案例：Seedance Managed Agents 接入 OpenAI Dots / DeepSeek Harness 视频工作流与局部重跑（卡尔的AI沃茨，2026-11-30）"
+  },
+  {
+    "account": "苍何",
+    "id": "2247501006:1",
+    "title": "开源小模型做到了 GPT-6.2 级识图：任意图片一键转成可编辑的 SVG",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501006&idx=1&sn=0e0a223481bcacd140122eb1a303844e",
+    "published": "2026-12-01 15:38",
+    "raw_path": "raw/article/苍何/雷达-2026-12-02/开源小模型做到了 GPT-6.2 级识图：任意图片一键转成可编辑的 SVG-288c470b94.md",
+    "raw_sha256": "36701122a79738994e8b306c54125ddc2db164e85861535e8caec780caadc39d",
+    "body_sha256": "288c470b94935de23f16e1e22cf909a2bda140782374900a2e59a309996cb011",
+    "disposition": "deep",
+    "reason": "作者本地部署文心 Unlimited SVG 测 WeSight 钥匙扣、CAD、户型图、卫宫士郎徽章、建筑与表情包，保留徽章细节未全还原及照片级不适用边界。",
+    "anchors": [
+      "我手上正好有一堆想转矢量的 PNG，就把模型部署到本地，拿之前给 WeSight 做的钥匙扣图案试了一下。",
+      "生成出来的效果还不错，大部分人物轮廓和服装细节都勾勒出来了。不过也有一些小细节没有完全还原我的设计图，局部还需要自己调整。",
+      "所以现阶段它更适合 Logo、插画、图纸、图表这类结构清晰的图，照片转矢量先别期待太高。",
+      "SVG 把图片写成可以渲染的代码，每个图形都有坐标、图层和真实色值。渲染出来和原图一对比，哪里画错了一目了然。"
+    ],
+    "source_path": "wiki/sources/苍何文心UnlimitedSVG图片转矢量实测文章拆解.md",
+    "author_path": "wiki/topics/苍何文章写法拆解.md",
+    "case_card": "案例：文心 Unlimited SVG 本地部署转 `WeSight` 钥匙扣分层矢量与六类图像测试（苍何，2026-12-01）"
+  },
+  {
+    "account": "苍何",
+    "id": "2247500978:1",
+    "title": "专为开发者打造的 Personal Agent来了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247500978&idx=1&sn=959d44d67b0b41e0d21ecfa9e374be4f",
+    "published": "2026-11-30 12:10",
+    "raw_path": "raw/article/苍何/雷达-2026-12-02/专为开发者打造的 Personal Agent来了-e2e30afa21.md",
+    "raw_sha256": "f42be31136d2f4201c4e11d4a2c05defec972a4fe8b1bbcdecbb700b470e94be",
+    "body_sha256": "e2e30afa21b4d498df9d6a50f9c4cb8cf6ce5897cdb03775a879c6df6616ac0a",
+    "disposition": "deep",
+    "reason": "作者披露通过线下活动获得 TRAE 小助理 2.0 内测，手机＋云端电脑并行开发两款小游戏、授权本地素材目录改版并设 GitHub 早报定时任务。",
+    "anchors": [
+      "刚好前几天，我们武汉 AI圈和Trae一起组织了最新一期的Trae Friends活动，听说Trae宝马上要升级到2.0了，或许能解决这个问题。",
+      "核心玩法已经能够跑通了，就是这个美术风格有点一言难尽哈哈哈。",
+      "在完成本地设备连接和授权之后，小助理可以操作我的本地电脑，访问对应的素材文件夹，结合当前游戏的需求来使用这些素材。",
+      "TRAE 宝则选择了一个更垂直的方向，做一个专注于软件开发的 Personal Agent。"
+    ],
+    "source_path": "wiki/sources/苍何TRAE2.0云端开发小游戏与定时早报文章拆解.md",
+    "author_path": "wiki/topics/苍何文章写法拆解.md",
+    "case_card": "案例：TRAE 小助理 2.0 手机＋云端电脑并行开发两款小游戏、连本地素材与 GitHub 定时早报（苍何，2026-11-30）"
+  },
+  {
+    "account": "沉默王二",
+    "id": "2247552285:1",
+    "title": "Gemini 最新焚诀发布，快！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552285&idx=1&sn=294df09040b49e91b81ac72d2be02db8",
+    "published": "2026-11-30 14:13",
+    "raw_path": "raw/article/chenmowanger/雷达-2026-12-02/Gemini 最新焚诀发布，快！-71734dc9fb.md",
+    "raw_sha256": "1fbcdb5bb99eadbfdbe154cc26cdb28082a62ea529c8916a32a7056530de3a9e",
+    "body_sha256": "71734dc9fbb8ec19fb21dfc6e4ba1f93dac5c7c07f770b451b7b2b0341da2225",
+    "disposition": "deep",
+    "reason": "作者两周全量迁移 Gemini 4 Neon + Antigravity 的规则瘦身、212→41 Skill 清单整理、加载兼容与 Hooks/CLI 实操复盘；因缺精简前后同任务基准对照数据，只建 source 不立实测案例卡。",
+    "anchors": [
+      "实测中发现，一旦指令出现冲突，Gemini 4 Neon 会多花不少思考 Token 去权衡该听谁的，最后还经常优先服从旧规则。",
+      "有效 Skill 总数从 212 个精简到 41 个（用户与项目独立 Skill 从 108 个减至 28 个，启用插件自带 Skill 从 104 个减至 13 个），新开会话不会再因为 Skill 列表超预算而被裁掉常用 Skill。",
+      "另外，在任务中途做摘要压缩，还会让前缀缓存失效，一些细节也会丢掉，下一轮模型还得重新读一遍之前的 Skill 或者规范。",
+      "如果漏写 frontmatter，或者把下划线写错成驼峰的 alwaysOn、modelDecision，这条规则会被直接丢弃，界面上也不会报错。"
+    ],
+    "source_path": "wiki/sources/沉默王二Gemini4Neon规则瘦身与Antigravity实操文章拆解.md",
+    "author_path": "wiki/topics/沉默王二文章写法拆解.md",
+    "case_card": null
+  },
+  {
+    "account": "洛洛AI说",
+    "id": "2247489579:1",
+    "title": "我，一个文科生，用这个工具成了科普博主",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzY0MDM2MTExNQ%3D%3D&mid=2247489579&idx=1&sn=1c606e5bac62c47d34f7484e0b9e3afd",
+    "published": "2026-12-01 16:50",
+    "raw_path": "raw/article/洛洛AI说/雷达-2026-12-02/我，一个文科生，用这个工具成了科普博主-14af81de08.md",
+    "raw_sha256": "28cd4cbbdb740365168599cd1abbecd5a798d261263ce88ea11b2f28d3e87687",
+    "body_sha256": "14af81de08f8946a82fee4529819dfb48080ba3221c6c7068b4025ddb070a999",
+    "disposition": "deep",
+    "reason": "作者用 MiniMax Code 小红书插件＋H3 模型＋画布局部改日历＋MiniApp 沉淀做出孕 1–3 周科普视频，保留精细还原度待提升与缺真实发号涨粉数据边界。",
+    "anchors": [
+      "对比之下我选择了MiniMax Code完整跑通母婴科普号冷启动的全流程。",
+      "P0优先级的3个选题方向中，第一个“孕早期信息差问答”易触碰“未确诊下结论”风险，需加医生口径与免责，这个不太适合我做。",
+      "不过也有一些不够完美的地方，比如这里提醒妈妈记录末次月经的画面，这里的日历不真实。",
+      "这次我选择的是49元的包月Go套餐，外加150元的积分，不到200块钱就跑通了整个流程，跑通之后每条的制作成本预估不超过10块钱"
+    ],
+    "source_path": "wiki/sources/洛洛MiniMaxCode母婴科普冷启动MiniApp文章拆解.md",
+    "author_path": "wiki/topics/洛洛AI说文章写法拆解.md",
+    "case_card": "案例：MiniMax Code 小红书插件冷启动选题、H3 出片、画布局部改日历与 MiniApp 沉淀（洛洛AI说，2026-12-01）"
+  },
+  {
+    "account": "郭震AI",
+    "id": "2247526794:1",
+    "title": "LibTV APP 来了！我用手机一口气做了6条视频（附教程）",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526794&idx=1&sn=5770a9e1c337b094c8bfbe2368f65b49",
+    "published": "2026-12-02 09:42",
+    "raw_path": "raw/article/郭震AI/雷达-2026-12-02/LibTV APP 来了！我用手机一口气做了6条视频（附教程）-6ae882fb7d.md",
+    "raw_sha256": "1f0c99655d372a8f1f43fd6d910a1316863116b5f5e5a644c58e1b3399de5b56",
+    "body_sha256": "6ae882fb7d6eb6e3ded8c8c4663a8838375b45917bbf3a8810fd9ece309a11e9",
+    "disposition": "deep",
+    "reason": "作者手机端测试 LibTV APP 无限画布与对话流六场景（MAGI-2、Seedance 2.5 Flash 哼唱配乐、Kling 4.0 转绘及电脑端月光蓝调色），记录双月亮、长翅膀青龙等多轮修正。",
+    "anchors": [
+      "专业一点的，用无限画布，随时随地大小创作。",
+      "重新生成时 APP 会问覆盖还是生成新节点，我选新节点，傍晚版留着做对比。",
+      "第二版出现了两个月亮，长裙也太透，我指出这两处，再改一轮，月亮落进了她掌心。",
+      "第一次重做的龙长出了翅膀，我补了一句“东方青龙，没有翅膀，画面里不要文字”，再生成就对了。"
+    ],
+    "source_path": "wiki/sources/郭震LibTV手机App六场景创作教程文章拆解.md",
+    "author_path": "wiki/topics/郭震AI文章写法拆解.md",
+    "case_card": "案例：LibTV 手机 APP 无限画布与对话流六场景碎片创作及电脑端接力调色（郭震AI，2026-12-02）"
+  },
+  {
+    "account": "郭震AI",
+    "id": "2247526759:1",
+    "title": "3分钟搭一套AI办公台，项目开源！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526759&idx=1&sn=c841fee5fc6593738ae6f8ce5918556e",
+    "published": "2026-12-01 21:09",
+    "raw_path": "raw/article/郭震AI/雷达-2026-12-02/3分钟搭一套AI办公台，项目开源！-596c8d98cc.md",
+    "raw_sha256": "4fcc1cd1b3f01867742c83954e27bc35ae5d793f3a45fae970f84bc5a09d0355",
+    "body_sha256": "596c8d98cc76a64117dffdd9ad508fd358af97865edcd42d13001f77a02c65fe",
+    "disposition": "deep",
+    "reason": "作者部署长亭科技开源“百智办公”接本地 Qwen3.8 27B 实测周报规则、工资表隔离、PPT 368 积分与 20 积分日限额截停及调岗权限延迟，脚本自动规则漏列故人工补卡。",
+    "anchors": [
+      "企业用 AI，缺的是一个管理端。",
+      "我一开始没选，通用助理就按国家差旅标准回答了，和公司制度对不上。",
+      "本地 27B 模型跑下来用了 32 分钟，数字都来自知识库。",
+      "市场部项目资料马上就不见了。周报助手要重启一下客户端，才从列表里消失。"
+    ],
+    "source_path": "wiki/sources/郭震长亭百智办公开源部署与权限计费实测文章拆解.md",
+    "author_path": "wiki/topics/郭震AI文章写法拆解.md",
+    "case_card": "案例：长亭开源“百智办公”3 分钟部署接本地 `Qwen3.8` 27B 测部门隔离、20 积分截停与调岗审计（郭震AI，2026-12-01）"
+  },
+  {
+    "account": "郭震AI",
+    "id": "2247526643:1",
+    "title": "终于有AI能自动学习你电脑里的上万文件，联网、断网都能用！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526643&idx=1&sn=1186cbce60ba4d5917790f0a019c6c9e",
+    "published": "2026-11-30 13:21",
+    "raw_path": "raw/article/郭震AI/雷达-2026-12-02/终于有AI能自动学习你电脑里的上万文件，联网、断网都能用！-00121c7f21.md",
+    "raw_sha256": "3f17759ed2e64c664fee67d4b1e2b8afcaeb5c385cb8f28041acc6f9f34ac0a7",
+    "body_sha256": "00121c7f217c4cc1bdb316b6ce1bb14eb4326ece1bda14879a0997bd7d818085",
+    "disposition": "deep",
+    "reason": "作者演示 DeepLocals V4.2「学习我的电脑」与本地图片翻译（5 份虚构文件联网与 32GB 显存 9.6s 断网问答），保留团队自研关联与每日 1000 个上限口径，脚本自动规则漏列故人工补卡。",
+    "anchors": [
+      "扫描只读文件名、不读内容，结果只存在本机。",
+      "我这台显存 32GB，三项都已就绪",
+      "9.6 秒答完，三个数和联网一致，还多列了预算明细",
+      "文件多时，每天后台最多学 1000 个，次日自动继续，并建一个\"我的电脑\"总入口，一次查全部资料。"
+    ],
+    "source_path": "wiki/sources/郭震DeepLocals4.2自动学习与本地翻译实测文章拆解.md",
+    "author_path": "wiki/topics/郭震AI文章写法拆解.md",
+    "case_card": "案例：DeepLocals V4.2「学习我的电脑」5 份虚构文件联网/断网问答对照与全书本地图片翻译（郭震AI，2026-11-30）"
+  },
+  {
+    "account": "西羊石AI视频",
+    "id": "2247546490:1",
+    "title": "看完破亿AI短剧聊斋《丑狐》，我花15块一条用MAGI-2连测4大场景，彻底真香了（附提示词）",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5MTk3OA%3D%3D&mid=2247546490&idx=1&sn=578c35ca3ca341fd453431538e263107",
+    "published": "2026-11-30 19:24",
+    "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-02/看完破亿AI短剧聊斋《丑狐》，我花15块一条用MAGI-2连测4大场景，彻底真香了（附提示词）-df9c682cf6.md",
+    "raw_sha256": "e2e98bd08c1b33be0983b38f7b2bcc78fc2391efb508f617fe8b0a092e05b8f0",
+    "body_sha256": "df9c682cf6841dfcabffa83e0cd8798c66a2500086667f18a06f51800eae0fec",
+    "disposition": "deep",
+    "reason": "作者在 LibTV 实测 MAGI-2 四大场景（聊斋 30s 7 分镜、24 镜皮克斯跑酷、15s 狗粮快切广告、风格化短片三模型对照），保留声音/台词 AI 感强短板与缺废片次数边界。",
+    "anchors": [
+      "一般AI创作者做视频无外乎三类：真人短片、动画短片和广告宣传片。",
+      "禅房这场，我最想看的是，五个人待在一个场景里，镜头来回切，会不会串脸？",
+      "对于喜欢细扣提示词，增加可控性的创作者，就觉得这时间花的非常值得。",
+      "唯一美中不足的是对于声音和台词，还有点AI感强。"
+    ],
+    "source_path": "wiki/sources/西羊石MAGI2聊斋短剧与四场景实测文章拆解.md",
+    "author_path": "wiki/topics/西羊石AI视频文章写法拆解.md",
+    "case_card": "案例：MAGI-2《聊斋·续黄粱》30s 7 分镜、24 镜皮克斯跑酷、狗粮快切与风格化短片三方对照（西羊石AI视频，2026-11-30）"
+  }
+]
