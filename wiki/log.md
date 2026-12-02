@@ -1,5 +1,14 @@
 # 操作日志
 
+## [2026-12-02] skill | 基于老师审稿意见优化 wechat-article-writing 与 gzh-final-check
+
+- 根据 2026-12-01 老师对《Hunger G》实测稿的审稿意见，在 `dream-skills` 仓库更新 `wechat-article-writing` 与 `gzh-final-check`：
+  - **开头精简**：要求开头直切热点或读者痛点，几句话带过背景并亮出看点，避免五六段闲聊或参数堆砌。
+  - **二级标题目录逻辑**：要求多案例文章把所有二级标题单独抽出成目录核对，确保能一眼看出清晰递进主线（如从小到大、从易到难、从简单到复杂、从窄到宽），避免技术名词来回跳跃。
+  - **结尾回扣升华**：要求结尾回扣开头的主题痛点或热点，并结合本次实测结果做有依据的收束判断，同时不脱离证据强升空话。
+- 同步更新 `wechat-article-writing/tests/editorial-cases.md` 与 `gzh-final-check/tests/review-cases.md` 回归样例；在 `dream-skills` 运行两套 `test_article_length.py` 单元测试（各 9 项，全部通过）。
+- 已将更新同步至 `.agents/skills/wechat-article-writing` 与 `.agents/skills/gzh-final-check`，并分别提交推送 `dream-skills` 与 `dream-knowledge`。
+
 ## [2026-12-01] layout-publish | 《实测神秘模型 Hunger G》公众号排版与鹈鹕 SVG 转 GIF 嵌入
 
 - 将 `raw/article/程序员梦哥/assets/神秘模型Hunger G上线/file-20261130151133168.svg` 通过 Chrome 1200×820 渲染采样与 `ffmpeg` 缩放为 `pelican-demo.gif`（800×547、36 帧、1,461,682 字节），解决公众号不支持直接内嵌本地 `.svg` 附件的问题；原始 `raw/` 正文保持只读未改，在 `.layout.md` 副本中替换为 `pelican-demo.gif` 嵌入引用。
