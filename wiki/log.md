@@ -2223,3 +2223,12 @@
   5. 引擎 `build_svg_intro.py` 新增 `text_width`/`centered_text`、`smil_window`、`smil_transform_multi`、`smil_attr_multi`、`ground_shadow`、`iso_box`、`scan_bar`、`flip_3d`、`cursor_click`，升级严格 SMIL 关键帧语法校验，新增 `--contact-sheet` 14 帧接触表自动导出。
 - 自动化测试：`dream-skills` 与本库安装副本各 4 项单元测试全部通过（含无头 Chrome 接触表渲染与 SMIL 语法报错拦截）。
 - 实战验收：用新版 skill 为 `raw/article/程序员梦哥/实测神秘模型 Hunger G，5 个案例看它到底几斤几两.md` 生成 6s 纯视觉微立体片头 v2，输出 `output/svg-intro/hungerg-v2-20261202/`（`intro.svg` 119KB、`preview.html`、`contact-sheet.png`、`build_intro.py`），14 帧接触表目检连贯无遮挡；微信后台粘贴与手机端播放待实测。
+
+## [2026-12-02] asset | 使用升级版 gzh-svg-intro 为 Hunger G 生成三套不同手法片头（v3-a/b/c）
+
+- 围绕 `raw/article/程序员梦哥/实测神秘模型 Hunger G，5 个案例看它到底几斤几两.md`，按升级版 80/15/5 微立体工业风与纯视觉哑剧规范，一次生成 3 套手法完全不同的片头及对比页，落盘于 `output/svg-intro/hungerg-v3-20261202/`：
+  - `v3-a-rocket`（5.5s，106KB）：手法 #3 草图折成神舟火箭发射；
+  - `v3-b-workstation`（5.0s，110KB）：手法 #7 神秘「?」光球钻进复古工作站 + 机械键盘按键随动跑完 5 题；
+  - `v3-c-viewport-scroll`（6.0s，105KB）：手法 #8+#5 3D 视口魔方翻转 → 扫描展开《千里江山图》泛舟长卷；
+  - `compare.html`：三方案同屏动态对比页。
+- 3 套均通过严格 SMIL 校验与 14 帧接触表视觉核对；微信后台粘贴与手机端播放待实测。
