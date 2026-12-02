@@ -2212,3 +2212,14 @@
 
 - 使用 `gzh-svg-intro` 为 `raw/article/程序员梦哥/实测神秘模型 Hunger G，5 个案例看它到底几斤几两.md` 从零定制新分镜：神秘盒子「Hunger G ?」压下天平左盘，5 道实测题砝码依次落入右盘并显示正文真实用时（10 分 08 秒 / 55 分 47 秒 / 31 分 51 秒 / 28 分 07 秒 / 19 分 24 秒），天平回正后弹出「5 题一次交卷 · 闷头干活的实力派」。
 - 输出 `output/wechat-intro-hungerg-scale-20261202/`（`build_intro.py`、`intro.svg`、`preview.html`）；合规校验通过（零 text/image/script/defs，73 个 animate、83 个 animateTransform），本地 Chrome 无头截取 11 个关键帧检查无遮挡；微信后台粘贴与手机端播放待实测。
+
+## [2026-12-02] skill | 参照摸鱼小李 12 篇样本升级 gzh-svg-intro 并完成 Hunger G v2 实测
+
+- 渲染并拆解知识库中摸鱼小李 12 篇 1246×220 片头（14 帧接触表与源码统计），按 6 项结论重构 `gzh-svg-intro`（源码同步至 `dream-skills` 提交 `d1e42a7`，并同步至本库 `.agents/skills/gzh-svg-intro/`）：
+  1. 确立「纯视觉哑剧优先」与「1 篇抓 1 个核心意象」，取消右侧大字幕区与强制结尾大绿勾；
+  2. 建立「梦哥微立体工业插画设计系统」（80/15/5 冷灰白+科技蓝+单点缀色板、零 defs 落地投影/等轴测三面/厚度）；
+  3. 默认周期从固定 8s 改为按题材 4s–6s 短平快，预览页自动适配真实周期；
+  4. 明确次级微动作硬指标与 8 种非重复视觉导演手法映射；
+  5. 引擎 `build_svg_intro.py` 新增 `text_width`/`centered_text`、`smil_window`、`smil_transform_multi`、`smil_attr_multi`、`ground_shadow`、`iso_box`、`scan_bar`、`flip_3d`、`cursor_click`，升级严格 SMIL 关键帧语法校验，新增 `--contact-sheet` 14 帧接触表自动导出。
+- 自动化测试：`dream-skills` 与本库安装副本各 4 项单元测试全部通过（含无头 Chrome 接触表渲染与 SMIL 语法报错拦截）。
+- 实战验收：用新版 skill 为 `raw/article/程序员梦哥/实测神秘模型 Hunger G，5 个案例看它到底几斤几两.md` 生成 6s 纯视觉微立体片头 v2，输出 `output/svg-intro/hungerg-v2-20261202/`（`intro.svg` 119KB、`preview.html`、`contact-sheet.png`、`build_intro.py`），14 帧接触表目检连贯无遮挡；微信后台粘贴与手机端播放待实测。
