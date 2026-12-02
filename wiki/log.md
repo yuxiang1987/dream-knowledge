@@ -2198,3 +2198,8 @@
 
 - 使用 `md-wechat-layout` 默认主题「晴蓝手记」排版 `raw/article/程序员梦哥/实测神秘模型 Hunger G，5 个案例看它到底几斤几两.layout.md`（原稿只读未改），在开头嵌入定制 SVG+SMIL 片头 `output/wechat-intro-hungerg-20261201/intro-a/intro.svg`（直角蓝色边框），并为 5 段提示词补齐语义标题。
 - 输出位于 `output/wechat-layout-hungerg-20261201/`，含 `.preview.html` 与 `.wechat.html`；`file-20261130092910446.png` 已内嵌，1 个 `.svg` 与 4 个 `.mp4` 需在微信公众号后台单独插入，微信粘贴及手机端播放待实测。
+
+## [2026-12-02] asset | 为 Hunger G 文章生成「天平称重」SVG 片头
+
+- 使用 `gzh-svg-intro` 为 `raw/article/程序员梦哥/实测神秘模型 Hunger G，5 个案例看它到底几斤几两.md` 从零定制新分镜：神秘盒子「Hunger G ?」压下天平左盘，5 道实测题砝码依次落入右盘并显示正文真实用时（10 分 08 秒 / 55 分 47 秒 / 31 分 51 秒 / 28 分 07 秒 / 19 分 24 秒），天平回正后弹出「5 题一次交卷 · 闷头干活的实力派」。
+- 输出 `output/wechat-intro-hungerg-scale-20261202/`（`build_intro.py`、`intro.svg`、`preview.html`）；合规校验通过（零 text/image/script/defs，73 个 animate、83 个 animateTransform），本地 Chrome 无头截取 11 个关键帧检查无遮挡；微信后台粘贴与手机端播放待实测。
