@@ -1,5 +1,15 @@
 # 操作日志
 
+## [2026-12-05] skill | 基于洛洛AI说调研优化 wechat-article-writing 与 gzh-final-check
+
+- 结合知识库已收录 40 篇 [[topics/洛洛AI说文章写法拆解|洛洛AI说]] 样本与 30 篇基线统计调研结果，在 `dream-skills` 仓库更新 `wechat-article-writing`（`SKILL.md`、`references/case-and-hook-selection.md`、`references/title-design.md`、`tests/editorial-cases.md`）与 `gzh-final-check`（`SKILL.md`、`tests/review-cases.md`）：
+  - **开头三问 / 旧基准反问**：新品或模型发布时，将官方动态翻译为 2 到 3 个读者实操问题或旧基准反问，正文逐个兑现。
+  - **观察轴先于案例**：多案例测评或模型横评展开前，先交代统一测试条件、观察轴及选任务/档位理由。
+  - **耗时成本拆口径与口径隔离**：区分实际执行时间、额度/排队等待时间、返工时间、常规价与限时活动价；官方宣传倍率与作者实测分句隔离，标题与正文均不把单镜头速度、单次成片或自有资源放大为稳定日更产能或副业收入。
+  - **结尾分人群建议与低门槛互动**：收束时按读者角色或使用频率给分流建议，并可留一个紧扣正文争点的低门槛提问引发评论，不写空洞点赞三连。
+  - **测试与回归**：两套技能均补充对应回归样例，并在 `dream-skills` 与 `.agents/skills/` 运行 `test_article_length.py` 单测（各 9 项，全部通过）。
+- `dream-skills` 源码已提交并推送（`1ffd4c5`），已同步至 `.agents/skills/wechat-article-writing` 与 `.agents/skills/gzh-final-check`。
+
 ## [2026-12-04] skill | wechat-article-writing 与 gzh-final-check 新增正文禁用破折号与中文分号规则
 
 - 根据用户明确要求，在 `dream-skills` 仓库更新 `wechat-article-writing`（`SKILL.md`、`references/draft-and-final-review.md`、`tests/editorial-cases.md`）与 `gzh-final-check`（`SKILL.md`、`tests/review-cases.md`）：
