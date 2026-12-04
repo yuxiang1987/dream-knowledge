@@ -1,0 +1,222 @@
+{
+  "acquired_at": "2026-12-04T10:00:25+08:00",
+  "accounts": [
+    {
+      "account": "路人甲TM",
+      "username": "gh_d516081071ec",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/lurenjiaTM/雷达-2026-12-04",
+      "added_articles": [
+        {
+          "id": "2247525238:1",
+          "title": "AI创作人集合！LibTV这次玩大了！居然0积分就能生成视频",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525238&idx=1&sn=62868f95b57bf88690cd7ebba2a04223",
+          "published": "2026-12-03 17:29",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-04/AI创作人集合！LibTV这次玩大了！居然0积分就能生成视频-fa6af75b74.md"
+        },
+        {
+          "id": "2247525200:1",
+          "title": "刷屏海外的神秘代码模型HungerG，居然是Step 5？我拉上GLM和DeepSeek和它正面刚了三轮。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525200&idx=1&sn=6bc24b52d7b219e10d23fe29adc90339",
+          "published": "2026-12-02 18:51",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-04/刷屏海外的神秘代码模型HungerG，居然是Step 5？我拉上GLM和DeepSeek和它正面刚了三轮。-8f5256f5b6.md"
+        },
+        {
+          "id": "2247525153:1",
+          "title": "一部手机做AI视频，小孩老人都会用LibTV APP",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525153&idx=1&sn=e732a2a60350997c6b540cd8df52b23d",
+          "published": "2026-12-01 19:26",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-04/一部手机做AI视频，小孩老人都会用LibTV APP-d4af20fc35.md"
+        }
+      ]
+    },
+    {
+      "account": "摸鱼小李",
+      "username": "gh_3923025946c5",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/摸鱼小李/雷达-2026-12-04",
+      "added_articles": [
+        {
+          "id": "2247492421:1",
+          "title": "即梦这个小改动，很懂创作者",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492421&idx=1&sn=8bb7c997761f1f4c6afcb61833d8cfa1",
+          "published": "2026-12-04 09:41",
+          "raw_path": "raw/article/摸鱼小李/雷达-2026-12-04/即梦这个小改动，很懂创作者-c42e57e7f5.md"
+        }
+      ]
+    },
+    {
+      "account": "小林coding",
+      "username": "gh_fc46cf2353fc",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/小林coding/雷达-2026-12-04",
+      "added_articles": [
+        {
+          "id": "2247566891:1",
+          "title": "MiniMax M4牛逼，真给我用爽了！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566891&idx=1&sn=5fac9370f64ff726f634f754f9c23d7a",
+          "published": "2026-12-03 23:59",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-04/MiniMax M4牛逼，真给我用爽了！-45b7d78094.md"
+        },
+        {
+          "id": "2247566839:1",
+          "title": "重磅！Anthropic公开 7x24 小时 Personal Agent 架构！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566839&idx=1&sn=958e9fa667953b33cb96a6ed98601b0a",
+          "published": "2026-12-02 16:26",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-04/重磅！Anthropic公开 7x24 小时 Personal Agent 架构！-7118f03c97.md"
+        },
+        {
+          "id": "2247566829:1",
+          "title": "神秘模型HungerG破案了！阶跃Step 5发布，爆肝实测完我服了...",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566829&idx=1&sn=56b43d8e27b7a02e3e54ab732b1e6967",
+          "published": "2026-12-01 12:42",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-04/神秘模型HungerG破案了！阶跃Step 5发布，爆肝实测完我服了-9354d3da26.md"
+        }
+      ]
+    },
+    {
+      "account": "卡尔的AI沃茨",
+      "username": "gh_1421d5e48ca9",
+      "fetched": 5,
+      "added": 0,
+      "skipped_existing": 5,
+      "failed": 0,
+      "directory": "raw/article/卡尔的AI沃茨/雷达-2026-12-04",
+      "added_articles": []
+    },
+    {
+      "account": "苍何",
+      "username": "gh_fdb597c42fa4",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 2,
+      "failed": 1,
+      "directory": "raw/article/苍何/雷达-2026-12-04",
+      "added_articles": [
+        {
+          "id": "2247501048:1",
+          "title": "现在，安卓手机微信聊天记录可以给你的任意 Agent 了",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501048&idx=1&sn=4fbf7af5b324f7fc19cee057f79b6217",
+          "published": "2026-12-02 19:28",
+          "raw_path": "raw/article/苍何/雷达-2026-12-04/现在，安卓手机微信聊天记录可以给你的任意 Agent 了-686f6c0970.md"
+        },
+        {
+          "id": "2247501039:1",
+          "title": "阿里杀疯了，千问办公嵌入 TapNow，从此口喷做视频（附一手实测）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501039&idx=1&sn=0b0bebcc93c3682eb59e5b15c8d1500a",
+          "published": "2026-12-02 17:18",
+          "raw_path": "raw/article/苍何/雷达-2026-12-04/阿里杀疯了，千问办公嵌入 TapNow，从此口喷做视频（附一手实测）-9778dacbd7.md"
+        }
+      ]
+    },
+    {
+      "account": "沉默王二",
+      "username": "gh_f0ee5948865f",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/chenmowanger/雷达-2026-12-04",
+      "added_articles": [
+        {
+          "id": "2247552485:1",
+          "title": "绝，WorkBuddy 打通微信给我用爽了。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552485&idx=1&sn=03a24333cf98dc690bd646e40035210d",
+          "published": "2026-12-03 14:21",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-12-04/绝，WorkBuddy 打通微信给我用爽了。-7cdea80771.md"
+        },
+        {
+          "id": "2247552457:1",
+          "title": "手机遥控 Gemini CLI 和桌面端，丝滑。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552457&idx=1&sn=6040aeeff0f41a785ea34fb3586c3fba",
+          "published": "2026-12-02 14:45",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-12-04/手机遥控 Gemini CLI 和桌面端，丝滑。-db31ffc6f6.md"
+        },
+        {
+          "id": "2247552341:1",
+          "title": "刚刚，阶跃 Step 5 发布。首批实测来了，结果有点意外...",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552341&idx=1&sn=cc115332e1cf851128866031e547d2b2",
+          "published": "2026-12-01 12:01",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-12-04/刚刚，阶跃 Step 5 发布。首批实测来了，结果有点意外-50eb4741ed.md"
+        }
+      ]
+    },
+    {
+      "account": "洛洛AI说",
+      "username": "gh_426cd27710df",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/洛洛AI说/雷达-2026-12-04",
+      "added_articles": [
+        {
+          "id": "2247489778:1",
+          "title": "AI陪伴数字人选型，30分钟跑通情感交互，算力省60%",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzY0MDM2MTExNQ%3D%3D&mid=2247489778&idx=1&sn=9b5e645560e2bc8fe97180271c3865a4",
+          "published": "2026-12-02 13:48",
+          "raw_path": "raw/article/洛洛AI说/雷达-2026-12-04/AI陪伴数字人选型，30分钟跑通情感交互，算力省60%-a30c8ab7fb.md"
+        }
+      ]
+    },
+    {
+      "account": "郭震AI",
+      "username": "gh_ce69fa698e90",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/郭震AI/雷达-2026-12-04",
+      "added_articles": [
+        {
+          "id": "2247526795:1",
+          "title": "我让豆包工作读完100篇顶会论文，蒸馏出一个会审稿、会画图的论文写作军师Skill（技能）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526795&idx=1&sn=4c97da6659be51edef07fe4f6f5e9c21",
+          "published": "2026-12-03 14:37",
+          "raw_path": "raw/article/郭震AI/雷达-2026-12-04/我让豆包工作读完100篇顶会论文，蒸馏出一个会审稿、会画图的论文写作军师Skill（技能）-3fd5dc81b7.md"
+        }
+      ]
+    },
+    {
+      "account": "西羊石AI视频",
+      "username": "gh_f5c1e588b297",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/西羊石AI视频/雷达-2026-12-04",
+      "added_articles": [
+        {
+          "id": "2247546732:1",
+          "title": "AI 视频终于卷到桌面端了！用 LibTV 做完女性版《过来人》说唱 MV，我彻底回不去了（附全流程）",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5MTk3OA%3D%3D&mid=2247546732&idx=1&sn=ac57c721f3d1ab6e892362cf9688f9b7",
+          "published": "2026-12-03 10:19",
+          "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-04/AI 视频终于卷到桌面端了！用 LibTV 做完女性版《过来人》说唱 MV，我彻底回不去了（附全流程）-e510e8f3cf.md"
+        },
+        {
+          "id": "2247546649:1",
+          "title": "办公创作一个入口！ 千问办公独家嵌入TapNow，一句话生成大片",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5MTk3OA%3D%3D&mid=2247546649&idx=1&sn=74174a0a01f21233dd940d2062d57d44",
+          "published": "2026-12-02 19:23",
+          "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-04/办公创作一个入口！ 千问办公独家嵌入TapNow，一句话生成大片-960df1e932.md"
+        },
+        {
+          "id": "2247546545:1",
+          "title": "GTA6 还没玩上，眼红的我，挤地铁拿手机用 LibTV ，动动嘴做了条橘猫版互动影游",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5MTk3OA%3D%3D&mid=2247546545&idx=1&sn=0a08814a881786c7f01ee9ba78987589",
+          "published": "2026-12-01 10:19",
+          "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-04/GTA6 还没玩上，眼红的我，挤地铁拿手机用 LibTV ，动动嘴做了条橘猫版互动影游-c49028454d.md"
+        }
+      ]
+    }
+  ]
+}

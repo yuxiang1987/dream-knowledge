@@ -1,5 +1,14 @@
 # 操作日志
 
+## [2026-12-04] benchmark-analysis | 雷达日报 9 号采集 17 篇增量拆解与筛选登记（8 号有新增、卡尔的AI沃茨 0 新增）
+
+- **第一段采集**：在知识库根目录运行一轮 `ingest.py --root . daily --accounts .agents/skills/gzh-benchmark-radar/references/accounts.example.json --limit 5`（付费接口仅跑一次，未补采或重试），共新增 17 篇、已存在跳过 27 篇、正文采集失败 1 篇（苍何 1）；互动统计请求 17 篇成功 15 篇、失败 2 篇（`HTTP 400`：路人甲TM Step 5 篇、苍何千问办公嵌 TapNow 篇，均未重试）。各号新增：路人甲TM 3、摸鱼小李 1、小林coding 3、卡尔的AI沃茨 0、苍何 2、沉默王二 3、洛洛AI说 1、郭震AI 1、西羊石AI视频 3。批次产物保留在 `output/ai-wechat-methodology/雷达-2026-12-04/`。
+- **第二段拆解与入库**：按 `gzh-benchmark-deconstruct` 默认增量路径过题材并核重：
+  - 深拆新建 16 个 `wiki/sources/` 页（路人甲TM 3、摸鱼小李 1、小林coding 2、苍何 2、沉默王二 3、洛洛AI说 1、郭震AI 1、西羊石AI视频 3），通读全部可提取正文文字、图 `alt` 描述与 SVG `aria-label`（摸鱼小李篇 3 处内嵌 SVG 高亮词留白不擅自补字）；全部图片原图、SVG 动画效果、视频与音频均未核看/核听，未运行产品或文中提示词/代码。
+  - 仅登记排除 1 篇：小林coding《重磅！Anthropic公开 7x24 小时 Personal Agent 架构！》（全文转述 Anthropic 工程博客《Building always-on agents》五大模块并作后端基础组件类比科普，无作者本人部署或实测，不建 source 或案例卡）；同作品复用 0 篇。
+- **案例与索引**：[[topics/AI写作案例库]]新增 15 张原作者案例设计参考卡（补入脚本自动规则漏列的路人甲TM Step 5/LibTV APP、苍何千问办公嵌 TapNow 及西羊石AI视频 3 篇共 6 篇；摸鱼小李即梦积分延期卡篇为产品观点与规则梳理、无实操案例故不立卡），测试角度与步骤严格留空待人填写；增量更新 8 个作者页、[[wiki/index|索引]]（625 页知识页、654 篇 raw Markdown 含既有未提交材料）、`coverage.json`、`report.json`、`test_coverage.py` 与雷达简报。
+- **口径说明**：本轮各号仅 1–3 篇单次互动快照（西羊石AI视频《GTA6 还没玩上，眼红的我，挤地铁拿手机用 LibTV ，动动嘴做了条橘猫版互动影游》阅读 14306 标为本批 `2.70×` 异常样本，含早发 2 天时间差与平台推荐影响；摸鱼小李发稿约 20 分钟阅读 262；官方脚本 `event_clusters` 为 0，人工整理 `Step 5 / HungerG`、千问办公嵌 `TapNow` 与 `LibTV Desktop / APP` 三组跨账号同题线索仅作选题参考），不构成长期日常基线，不把高阅读写成爆款因果，不声称已实测本账号读者效果，不写正文、不发布；未修改任何既有 `raw/` 原文，凭据未写入任何文件。
+
 ## [2026-12-02] benchmark-analysis | 雷达日报 9 号采集 12 篇增量拆解与筛选登记（8 号有新增、路人甲TM 0 新增）
 
 - **第一段采集**：在知识库根目录运行一轮 `ingest.py --root . daily --accounts .agents/skills/gzh-benchmark-radar/references/accounts.example.json --limit 5`（付费接口仅跑一次，未补采或重试），共新增 12 篇、已存在跳过 29 篇、正文采集失败 4 篇（路人甲TM 1、小林coding 1、沉默王二 1、西羊石AI视频 1）；互动统计请求 12 篇全部成功（12/12）。各号新增：路人甲TM 0、摸鱼小李 1、小林coding 1、卡尔的AI沃茨 2、苍何 2、沉默王二 1、洛洛AI说 1、郭震AI 3、西羊石AI视频 1。批次产物保留在 `output/ai-wechat-methodology/雷达-2026-12-02/`。
