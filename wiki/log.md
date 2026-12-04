@@ -1,5 +1,12 @@
 # 操作日志
 
+## [2026-12-04] skill | wechat-article-writing 与 gzh-final-check 新增正文禁用破折号与中文分号规则
+
+- 根据用户明确要求，在 `dream-skills` 仓库更新 `wechat-article-writing`（`SKILL.md`、`references/draft-and-final-review.md`、`tests/editorial-cases.md`）与 `gzh-final-check`（`SKILL.md`、`tests/review-cases.md`）：
+  - **L2 标点硬约束**：明确正文禁用破折号（`——`）和中文分号（`；`），需要停顿、解释或并列时改用逗号、句号或拆成短句；同时保留代码块、URL、提示词原文中的分号与 Markdown 分隔线 `---` 不误报。
+  - **测试与回归**：两套技能均补充对应回归样例，在 `dream-skills` 运行 `wechat-article-writing` 与 `gzh-final-check` 两套 `test_article_length.py` 单测（各 9 项，全部通过）。
+- `dream-skills` 源码已提交并推送（`2c97ccb`），同步至 `.agents/skills/wechat-article-writing` 与 `.agents/skills/gzh-final-check`，并顺手清理了当前《首发测试 Minimax M4》草稿正文中的破折号与分号。
+
 ## [2026-12-04] benchmark-analysis | 雷达日报 9 号采集 17 篇增量拆解与筛选登记（8 号有新增、卡尔的AI沃茨 0 新增）
 
 - **第一段采集**：在知识库根目录运行一轮 `ingest.py --root . daily --accounts .agents/skills/gzh-benchmark-radar/references/accounts.example.json --limit 5`（付费接口仅跑一次，未补采或重试），共新增 17 篇、已存在跳过 27 篇、正文采集失败 1 篇（苍何 1）；互动统计请求 17 篇成功 15 篇、失败 2 篇（`HTTP 400`：路人甲TM Step 5 篇、苍何千问办公嵌 TapNow 篇，均未重试）。各号新增：路人甲TM 3、摸鱼小李 1、小林coding 3、卡尔的AI沃茨 0、苍何 2、沉默王二 3、洛洛AI说 1、郭震AI 1、西羊石AI视频 3。批次产物保留在 `output/ai-wechat-methodology/雷达-2026-12-04/`。
