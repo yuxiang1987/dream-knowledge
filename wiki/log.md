@@ -1,5 +1,11 @@
 # 操作日志
 
+## [2026-12-05] skill | md-wechat-layout 新增排版副本默认自动高亮关键句规则
+
+- 根据用户要求，在 `dream-skills` 仓库更新 `md-wechat-layout`（`SKILL.md`、`references/blue-journal.md`）：
+  - 当源文未手动标注 `==高亮==` 时，排版工作流在生成临时副本（`.layout.md`）时默认自动为每节挑选 1–3 处关键结论、核心对比判断、关键数据或转折金句加上 `==高亮==`（晴蓝手记浅蓝底 `#e8f7ff`），克制精准、不整段铺满、不改 `raw/` 原稿，跳过各级标题、提示词/代码块、图片与结尾固定简介；用户明确要求不加高亮时跳过。
+- 验证：`dream-skills/md-wechat-layout` 运行 `npm test`（36/36 全部通过）；源码已提交并推送（`7a48573`），同步至 `.agents/skills/md-wechat-layout/`，并立即应用到《首发测试 Minimax M4，国模终于站起来了》排版预览页。
+
 ## [2026-12-05] benchmark-analysis | 雷达日报 9 号采集 7 篇增量拆解与筛选登记（6 号有新增、3 号 0 新增）
 
 - **第一段采集**：在知识库根目录运行一轮 `ingest.py --root . daily --accounts .agents/skills/gzh-benchmark-radar/references/accounts.example.json --limit 5`（付费接口仅跑一次，未补采或重试），共新增 7 篇、已存在跳过 38 篇、正文采集失败 0 篇；互动统计请求 7 篇全部失败（`HTTP 400`，0/7 成功，未重试）。各号新增：路人甲TM 1、摸鱼小李 0、小林coding 0、卡尔的AI沃茨 1、苍何 2、沉默王二 1、洛洛AI说 1、郭震AI 0、西羊石AI视频 1。批次产物保留在 `output/ai-wechat-methodology/雷达-2026-12-05/`。
