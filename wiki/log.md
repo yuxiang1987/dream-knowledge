@@ -1,5 +1,14 @@
 # 操作日志
 
+## [2026-12-05] skill | 四个公众号 Skill 新增发前分发、时效撞车与封面可读性拦截规则
+
+- 基于《实测神秘模型 Hunger G》《首发测试 Minimax M4》与前三篇 WorkBuddy 教程的后台表现复盘，在 `dream-skills` 仓库更新 `gzh-topic-planning`、`wechat-article-writing`、`gzh-webchat-cover`、`gzh-final-check`（含对应回归样例与 `scripts/test_editorial_resources.py` 自动化校验）：
+  - **选题前置拦截（`gzh-topic-planning`）**：新增热点窗口与 24—48 小时红海撞车校验；对「纯新模型多案例能力秀」在推荐前主动预警低分享率/加热难撬动自然流风险，优先给出高频工具或工作流嫁接 + 可复用提示词的替代切口。
+  - **标题时效与锚点校准（`wechat-article-writing`）**：拟题与交付前强校验「首发/刚刚/神秘/匿名」与正文时间线、公开状态的一致性；陌生模型名与撞车高峰题优先绑定高频工具或实用场景锚点，避免只剩空泛情绪句。
+  - **封面信息流双门槛（`gzh-webchat-cover`）**：强制检查「脱离标题 3 秒可识别 AI/主题」（避免无字静态物体图被误认品类）与「微信列表 1:1 居中缩略图不切字」（须经 `crop_preview.py` 复核安全区）。
+  - **发前分发风险体检（`gzh-final-check`）**：定稿结论前新增必查项「发前分发风险预警」，覆盖时效/撞车冲突、纯模型秀加热风险、封面信息流可读性/1:1 切字，以及避开深夜冷启动发布提醒。
+- 验证：`dream-skills` 运行 `scripts/test_*.py`（5/5）、`wechat-article-writing/tests`（9/9）、`gzh-final-check/tests`（9/9）、`gzh-webchat-cover/tests`（2/2，UTF-8 环境）全部通过；源码已提交并推送（`501faff`），9 个更新文件已同步至 `.agents/skills/`，本地同步副本单测与 `python scripts/wiki_lint.py` 均通过。
+
 ## [2026-12-05] skill | md-wechat-layout 新增排版副本默认自动高亮关键句规则
 
 - 根据用户要求，在 `dream-skills` 仓库更新 `md-wechat-layout`（`SKILL.md`、`references/blue-journal.md`）：
