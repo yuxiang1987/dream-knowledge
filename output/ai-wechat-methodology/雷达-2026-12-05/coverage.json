@@ -1,0 +1,150 @@
+[
+  {
+    "account": "路人甲TM",
+    "id": "2247525272:1",
+    "title": "MiniMax M4直达国产新巅峰，实测夯爆了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525272&idx=1&sn=6a0e7b46cbce3a757398fd4574cebb2b",
+    "published": "2026-12-04 12:02",
+    "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-05/MiniMax M4直达国产新巅峰，实测夯爆了-89dc4a0688.md",
+    "raw_sha256": "4db2442d21fe03724afbed17ceac84dea3a9a9cd47a4b3dbd3b1333a36dc9a09",
+    "body_sha256": "89dc4a0688a95fcf9c8837aed0e7b30a5b4fe532ce5b585de8c1b93326d59171",
+    "disposition": "deep",
+    "reason": "作者实测 MiniMax M4 NEXUS 面板与海上帆船对比 GPT 6.2sol（自跑浏览器自检指出船首缺水花）、浸水校舍 Blender+Three.js+Playwright 单测及禁外工代码视频对比 Opus 5.5（仍选 Opus），互动请求 HTTP 400 未重试。",
+    "anchors": [
+      "按MiniMax技术报告，在列出的开放权重模型对比里，M4在30项测试中有27项拿到最高分。",
+      "交付之后，它自己跑了一遍浏览器测试，告诉我哪些视角已经验证，也直接指出船首缺少飞溅的水花。",
+      "并且禁止他们使用任何外部的工具，只能用自身的模型性能。",
+      "整条片子让我选，我会选Opus",
+      "每位用户每秒收到100个token时，整套系统折算到每颗芯片，每秒能生成1,589个token"
+    ],
+    "source_path": "wiki/sources/路人甲TM_MiniMaxM4前端建模与代码视频实测.md",
+    "author_path": "wiki/topics/路人甲TM文章经营全景.md",
+    "case_card": "案例：MiniMax M4 NEXUS 面板与帆船对比 GPT 6.2sol、浸水校舍及无外工代码视频对照 Opus 5.5（路人甲TM，2026-12-04）"
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "id": "2247514377:1",
+    "title": "完整剔除Claude偷写的毒代码！公开1套Gemini 4 Neon和Step 5的新工作流",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514377&idx=1&sn=7a92b4c69d48f3c1fa60fca3b4abc325",
+    "published": "2026-12-04 19:09",
+    "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-05/完整剔除Claude偷写的毒代码！公开1套Gemini 4 Neon和Step 5的新工作流-73e7211160.md",
+    "raw_sha256": "28703537e8a1ae2dd2be5e201ac16c8eb0a98c6f0a337ebc052d187475ca3fd5",
+    "body_sha256": "73e72111604efb04b7d8c3e4fd416605e05fd39e4bbcc9bd2b7ce843a13775e3",
+    "disposition": "deep",
+    "reason": "作者公开双段排毒提示词在自有 GoodCase 实跑 56m45s 修复 12 处暗坑过 5308 项检查，并测 Step 5 3D 交互 PPT、办公 PPT、F1 遥测、V8 发动机、海底/森林与 Room to Quarks（12m42s/82.33 积分），互动请求 HTTP 400 未重试。",
+    "anchors": [
+      "A社显然是看风向不对，找补了一下，把这些偷偷埋的毒代码归咎为overcaution",
+      "所以我最终用的是第三种路子，不翻整台电脑历史省着烧额度，直接拆成两套提示词，让Gemini 4 Neon专门审库出清单，再交给WorkBuddy里的Step 5按单批量改完做复查。",
+      "Step 5连跑了56分45秒，先是在WorkBuddy里直接拉了3个队友分工，一口气改了四十多个文件，把前面揪出来的12处暗坑全填平了。",
+      "这道题在WorkBuddy里跑下来，一共花了12分42秒、只消耗了82.33积分。"
+    ],
+    "source_path": "wiki/sources/卡尔Gemini4Neon审计与Step5多维实测文章拆解.md",
+    "author_path": "wiki/topics/卡尔的AI沃茨文章写法拆解.md",
+    "case_card": "案例：Gemini 4 Neon 只读审库＋WorkBuddy Step 5 GoodCase 12 坑修复与六维多场景实测（卡尔的AI沃茨，2026-12-04）"
+  },
+  {
+    "account": "苍何",
+    "id": "2247501078:1",
+    "title": "AI 出海用开源模型，终于不用自己部署了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501078&idx=1&sn=49eabc873cc62403f86361e18e318bcb",
+    "published": "2026-12-04 15:28",
+    "raw_path": "raw/article/苍何/雷达-2026-12-05/AI 出海用开源模型，终于不用自己部署了-364f578f9f.md",
+    "raw_sha256": "bca225c73a7b5b60ea76322d0d6ce0d546e5e4419762a3b4a11d9af2cb621632",
+    "body_sha256": "364f578f9f8d535837a7a6ea07c43dc2090c985cda9be47166dee5fef964e8af",
+    "disposition": "deep",
+    "reason": "围绕 Akamai Inference 构建出海小团队三阶段托管推理演进与 Tool Calling / 零数据留存工程边界，因全篇无作者具体实测输入与实跑产物，仅建 source 不立实测案例卡，互动请求 HTTP 400 未重试。",
+    "anchors": [
+      "他们团队满打满算五个人，产品刚跑出点自然流量，已经开始看机器报价，准备买几张卡自己搭 vLLM 集群跑 Qwen 和 DeepSeek 了。",
+      "千万别觉得看到“OpenAI 兼容”四个字，改完三行配置就能全量切流量。",
+      "但站在技术负责人的位置，我也得提醒一句：平台侧的零数据留存只兜住了模型供应商那一环。",
+      "Akamai Inference 目前仍处于 Beta 版本，Beta 阶段免费测试，Dedicated 的可用性还比较有限。"
+    ],
+    "source_path": "wiki/sources/苍何Akamai托管推理三阶段架构与出海边界文章拆解.md",
+    "author_path": "wiki/topics/苍何文章写法拆解.md",
+    "case_card": null
+  },
+  {
+    "account": "苍何",
+    "id": "2247501073:1",
+    "title": "AI 视频终于有了自己的 Codex（附几大实用玩法）",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501073&idx=1&sn=c8131f49f339ec59af2f21e7e6e5a1b4",
+    "published": "2026-12-03 10:08",
+    "raw_path": "raw/article/苍何/雷达-2026-12-05/AI 视频终于有了自己的 Codex（附几大实用玩法）-336d45e295.md",
+    "raw_sha256": "a56c42eceabc23e03be025104279c173fa5323b2fdd08d5e82a91c4ef587e6ed",
+    "body_sha256": "336d45e295b6ed059bdffcf22305076ae16293a8673716fc879779d16a267735",
+    "disposition": "deep",
+    "reason": "作者提前体验 LibTV Desktop 完成《余烬》16 镜（Blender 40s 预演＋6 锚点图＋seedance 2.5）与《城市静音键》飞书协同/PR 2021 FCP7 XML 导出，明言用 Mac 未测 Windows 本地 0 积分部署，互动请求 HTTP 400 未重试。",
+    "anchors": [
+      "画布节点一多，浏览器卡成 PPT；素材在硬盘和网页之间来回传；想控个复杂运镜全靠抽盲盒；好不容易出完片，拉同事审片、导进 PR 精修，链路又断一次。",
+      "PS：有个小经验，白模只管空间、体量、站位和运镜，别让它做精细造型和肢体动作。因为视频模型会照着预演学，白模动作越僵，成片越僵。",
+      "这里踩了个小坑：我的 PR 是 2021 版，不认 .fcpxml。换成 FCP7 XML 就能正常打开。",
+      "Windows 要 16G 以上独立显存加 32G 内存，Mac 暂时不支持。我这次用的 Mac，就没测。"
+    ],
+    "source_path": "wiki/sources/苍何LibTV桌面端余烬预演与飞书PR联动实测文章拆解.md",
+    "author_path": "wiki/topics/苍何文章写法拆解.md",
+    "case_card": "案例：LibTV Desktop《余烬》Blender 40s 白模预演 16 镜与《城市静音键》飞书/PR 2021 协同（苍何，2026-12-03）"
+  },
+  {
+    "account": "沉默王二",
+    "id": "2247552522:1",
+    "title": "WorkBuddy+MiniMax M4，干活真的猛。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552522&idx=1&sn=4da45ba0384462e397c2472a68dbce00",
+    "published": "2026-12-04 15:30",
+    "raw_path": "raw/article/chenmowanger/雷达-2026-12-05/WorkBuddy+MiniMax M4，干活真的猛。-976a9ca8fb.md",
+    "raw_sha256": "07c31b8ebb1b0a06038cdc6d105752f53fa7b004f718a481134d0a36b04f54d3",
+    "body_sha256": "976a9ca8fb211abb6c5c9b4c1d3fee513e6dbfbafec16a8b55b17183460601c3",
+    "disposition": "deep",
+    "reason": "作者在 WorkBuddy 切 MiniMax-M4 高档位（0.35x 倍率）实测古董相机（2774 行+26 图自检）、沙漠越野（4687 行）、类银河城单 HTML 与猫咪飞行并拆解 78 页技术报告，缺各自耗时与账单，互动请求 HTTP 400 未重试。",
+    "anchors": [
+      "M4 是一个总参数 2.74T、单次激活 66B、原生支持 1M 上下文的多模态旗舰模型，而且官方技术报告里直接点名在训练阶段适配了 WorkBuddy。",
+      "WorkBuddy 写完代码后，自己启动了本地服务，再一张张截图检查渲染效果，前后看了 26 张图。它发现镜头内部、光圈、铆钉和铭牌还不够精细，又回头接着修。",
+      "为了让模型在不同工具里都能发挥出实力，MiniMax 在训练阶段接入了几十款外部 Harness，按它们真实的工具调用方式来练，名单里就有腾讯的 WorkBuddy。",
+      "WorkBuddy 这次跟进得也很快。打开客户端，切到 MiniMax M4 高档位，倍率只要 0.35x。"
+    ],
+    "source_path": "wiki/sources/沉默王二WorkBuddy与MiniMaxM4四硬核游戏展品实测文章拆解.md",
+    "author_path": "wiki/topics/沉默王二文章写法拆解.md",
+    "case_card": "案例：WorkBuddy + MiniMax M4（0.35x 高档位）古董相机 26 图自检、沙漠越野、类银河城单 HTML 与猫咪飞行（沉默王二，2026-12-04）"
+  },
+  {
+    "account": "洛洛AI说",
+    "id": "2247489850:1",
+    "title": "实测MiniMax M4，创意短片、游戏、科普全拿下",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzY0MDM2MTExNQ%3D%3D&mid=2247489850&idx=1&sn=8a1de3e7051625202a71baf0c716b70c",
+    "published": "2026-12-04 21:58",
+    "raw_path": "raw/article/洛洛AI说/雷达-2026-12-05/实测MiniMax M4，创意短片、游戏、科普全拿下-2d7be50cfd.md",
+    "raw_sha256": "72ce0bb15661637531896b77a9fc6c172acd242a7c2d9379a62023a2fc1d0830",
+    "body_sha256": "2d7be50cfd6ecd4a0449a1a9570e08c3dd1b7284d7ffe226865545232758d89d",
+    "disposition": "deep",
+    "reason": "作者在 MiniMax Code 跑 M4 六场景（紫禁雪夜 30m、沙丘逃生、45s 山海短片微调、PPT 穿越、九踩斗拱 15m、水滴铰链），仅 2 例报耗时且缺提示词与费用账单，互动请求 HTTP 400 未重试。",
+    "anchors": [
+      "大模型越做越大，可我们普通人最关心的，还是用起来成本和速度是否可控，以及 MiniMax M4 能否让单兵创作者也拥有复杂视觉与互动落地能力，真正低门槛做出大制作。",
+      "只花了半小时，就把原本高门槛的 3D 互动，变成了文创和自媒体人低成本就能用上的日常工具。",
+      "最开始出来的人物细节不够，我直接用大白话跟它提了一句，不用我描述得很清晰，MiniMax M4 就自己查出了几处需要优化的地方，改得具体又到位。",
+      "全程只花了 15 分钟就做完了，蓝图和宣纸两种画风随便切，太和殿九踩斗拱和“平摆浮搁”柱脚都画得很细。"
+    ],
+    "source_path": "wiki/sources/洛洛MiniMaxM4六场景3D互动与科普短片实测文章拆解.md",
+    "author_path": "wiki/topics/洛洛AI说文章写法拆解.md",
+    "case_card": "案例：MiniMax Code M4 紫禁雪夜角楼、沙丘逃生、45s 山海短片、PPT 穿越与斗拱/水滴铰链实验台（洛洛AI说，2026-12-04）"
+  },
+  {
+    "account": "西羊石AI视频",
+    "id": "2247546765:1",
+    "title": "看完《丑狐》和《持械入宋》，我把4个AI拉进剧组群，做出了一版《画壁》提案",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5MTk3OA%3D%3D&mid=2247546765&idx=1&sn=f420b547b3056bd4767d95aa3fe85b3f",
+    "published": "2026-12-04 19:25",
+    "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-05/看完《丑狐》和《持械入宋》，我把4个AI拉进剧组群，做出了一版《画壁》提案-8ed0f25071.md",
+    "raw_sha256": "9cdaf5972a5433f1428509737824f59c557b0e7652c6c0e6094196ca9906134e",
+    "body_sha256": "8ed0f2507116553bdb93cedf96e66b25240fe14834d13f4c490107b9047dbab4",
+    "disposition": "deep",
+    "reason": "作者团队建 Teamily 群拉 4 内置 AI 完成《画壁》60s 前期提案（@ 弹窗踩坑、查原著、A/B 4 格选 B、4 古寺构图、12 格手机审阅页），保留脸部差异与两处图 alt 误标，附年终四折截止 1 月 7 日，互动请求 HTTP 400 未重试。",
+    "anchors": [
+      "我们接 AI 短片项目，最早也靠微信群。一个镜头改三四轮，群里存了一堆旧截图。我做导演，一半时间在转述意见和找最新版。",
+      "提前踩过一个小坑。在群里点名 Agent，要输入 @ 后从弹出名单里点选，直接手打名字，它是收不到的。",
+      "A 版第一镜给姑娘特写，B 版第一镜摆出整面壁画，第三镜才推到她。",
+      "刚好他们有年终四折活动，截止到 1 月 7 日，入口仅限网页版～"
+    ],
+    "source_path": "wiki/sources/西羊石Teamily四AI剧组群画壁提案实测文章拆解.md",
+    "author_path": "wiki/topics/西羊石AI视频文章写法拆解.md",
+    "case_card": "案例：Teamily AI 四内置 Agent 剧组群《聊斋·画壁》A/B 分镜、12 格提案与手机审阅页（西羊石AI视频，2026-12-04）"
+  }
+]

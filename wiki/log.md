@@ -1,5 +1,14 @@
 # 操作日志
 
+## [2026-12-05] benchmark-analysis | 雷达日报 9 号采集 7 篇增量拆解与筛选登记（6 号有新增、3 号 0 新增）
+
+- **第一段采集**：在知识库根目录运行一轮 `ingest.py --root . daily --accounts .agents/skills/gzh-benchmark-radar/references/accounts.example.json --limit 5`（付费接口仅跑一次，未补采或重试），共新增 7 篇、已存在跳过 38 篇、正文采集失败 0 篇；互动统计请求 7 篇全部失败（`HTTP 400`，0/7 成功，未重试）。各号新增：路人甲TM 1、摸鱼小李 0、小林coding 0、卡尔的AI沃茨 1、苍何 2、沉默王二 1、洛洛AI说 1、郭震AI 0、西羊石AI视频 1。批次产物保留在 `output/ai-wechat-methodology/雷达-2026-12-05/`。
+- **第二段拆解与入库**：按 `gzh-benchmark-deconstruct` 默认增量路径过题材并核重：
+  - 深拆新建 7 个 `wiki/sources/` 页（路人甲TM 1、卡尔的AI沃茨 1、苍何 2、沉默王二 1、洛洛AI说 1、西羊石AI视频 1），通读全部可提取正文文字及图 `alt` 描述（并如实保留西羊石《画壁》篇中两处图 `alt` 误标《持械入宋》差异）；全部图片原图、内嵌演示视频与音频均未核看/核听，未运行文中工具、提示词或代码仓库。
+  - 题材排除仅登记 0 篇、同作品再发复用 0 篇。
+- **案例与索引**：[[topics/AI写作案例库]]新增 6 张原作者案例设计参考卡（补入脚本自动规则漏列的苍何 LibTV Desktop 与西羊石AI视频 Teamily《画壁》共 2 篇；剔除自动规则误入的苍何 Akamai Inference 架构方案篇，因其无作者具体实操输入与实跑产物故不立卡），测试角度与步骤严格留空待人填写；增量更新 6 个作者页、[[wiki/index|索引]]（632 页知识页、662 篇 raw Markdown 含既有未提交材料）、`coverage.json`、`report.json`、`test_coverage.py` 与雷达简报。
+- **口径说明**：本轮 7 篇互动统计请求全部返回 `HTTP 400`（未重试），无有效阅读/转发数据与单号阅读基线；人工整理 `MiniMax M4`（路人甲TM / 沉默王二 / 洛洛AI说 3 号同题）与 `LibTV Desktop`（苍何＋前日路人甲TM/西羊石跨日同系）线索仅作选题参考。不把高阅读写成爆款因果，不声称已实测本账号读者效果，不写正文、不发布；未修改任何既有 `raw/` 原文，凭据未写入任何文件。
+
 ## [2026-12-05] skill | 基于洛洛AI说调研优化 wechat-article-writing 与 gzh-final-check
 
 - 结合知识库已收录 40 篇 [[topics/洛洛AI说文章写法拆解|洛洛AI说]] 样本与 30 篇基线统计调研结果，在 `dream-skills` 仓库更新 `wechat-article-writing`（`SKILL.md`、`references/case-and-hook-selection.md`、`references/title-design.md`、`tests/editorial-cases.md`）与 `gzh-final-check`（`SKILL.md`、`tests/review-cases.md`）：

@@ -1,0 +1,132 @@
+{
+  "batch": "output/ai-wechat-methodology/雷达-2026-12-05",
+  "stats_dir": "output/ai-wechat-methodology/雷达-2026-12-05/stats-2026-12-05",
+  "baseline": [],
+  "anomalies": [],
+  "event_clusters": [],
+  "raw_without_source": [
+    "raw/article/lurenjiaTM/实测OiiOii最新Skill，这套电商组合堪称双十一王炸！.md",
+    "raw/article/lurenjiaTM/真正的双11来了！天猫预售居然免定金！.md",
+    "raw/article/西羊石AI视频/雷达-2026-11-16/卧槽，王者荣耀联名 LibTV 搞大事！这波 AI 视频大赛含金量拉满了-fd633b8192.md",
+    "raw/article/小林coding/雷达-2026-11-01/Anthropic直接掀桌：Code Review不再留给人-0844cd6d54.md",
+    "raw/article/小林coding/雷达-2026-11-01/淘汰Java岗，中国又一新兴岗位崛起！这将是程序员未来10年最好的方向。-0c8f44d39a.md",
+    "raw/article/小林coding/雷达-2026-11-02/震撼，DeepSeek开源超级 Agent 架构！-73e4b9bcff.md",
+    "raw/article/小林coding/雷达-2026-11-11/Anthropic直接劝退：慎用子 Agent！-e97495c88b.md",
+    "raw/article/小林coding/雷达-2026-11-13/100,000,000 Token 免费薅！爽玩 DeepSeek V4.1 Flash、GLM-5.3 ！-a2e6be742b.md",
+    "raw/article/小林coding/雷达-2026-11-14/Anthropic开源神级项目，专治黑心AI中转站！-1449bc4845.md",
+    "raw/article/小林coding/雷达-2026-11-14/工资到账119587.68元，爱你字节！-d75da9f44e.md",
+    "raw/article/小林coding/雷达-2026-11-23/重磅！Anthropic首次公开Claude记忆架构！-7900785d14.md",
+    "raw/article/小林coding/雷达-2026-11-30/潜入小红书内部，发现今年大厂校招的风向彻底变了-edc87bf449.md",
+    "raw/article/小林coding/雷达-2026-12-02/我去！用了50年的互联网加密，要被AI终结了？-d27c859c32.md",
+    "raw/article/小林coding/雷达-2026-12-04/重磅！Anthropic公开 7x24 小时 Personal Agent 架构！-7118f03c97.md",
+    "raw/article/卡尔的AI沃茨/雷达-2026-11-13/一口气看懂黄仁勋辞职的所有瓜！比奥特曼两年前被免职还刺激-3291abd62b.md",
+    "raw/article/lurenjiaTM/雷达-2026-11-21/一起抓马！LibTV抓马剧场扶持计划上线，爆款最高30万元等你来拿-d8559ae414.md"
+  ],
+  "case_candidates": [
+    {
+      "article": "WorkBuddy+MiniMax M4，干活真的猛。",
+      "models": [
+        "WorkBuddy",
+        "MiniMax"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 2,
+        "step_hits": 0
+      },
+      "raw_path": "raw/article/chenmowanger/雷达-2026-12-05/WorkBuddy+MiniMax M4，干活真的猛。-976a9ca8fb.md",
+      "source_page": "wiki/sources/沉默王二WorkBuddy与MiniMaxM4四硬核游戏展品实测文章拆解.md"
+    },
+    {
+      "article": "MiniMax M4直达国产新巅峰，实测夯爆了",
+      "models": [
+        "MiniMax",
+        "Claude",
+        "Opus",
+        "GPT"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 4,
+        "step_hits": 0
+      },
+      "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-05/MiniMax M4直达国产新巅峰，实测夯爆了-89dc4a0688.md",
+      "source_page": "wiki/sources/路人甲TM_MiniMaxM4前端建模与代码视频实测.md"
+    },
+    {
+      "article": "完整剔除Claude偷写的毒代码！公开1套Gemini 4 Neon和Step 5的新工作流",
+      "models": [
+        "WorkBuddy",
+        "Gemini",
+        "Claude",
+        "Opus"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 5,
+        "step_hits": 2
+      },
+      "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-05/完整剔除Claude偷写的毒代码！公开1套Gemini 4 Neon和Step 5的新工作流-73e7211160.md",
+      "source_page": "wiki/sources/卡尔Gemini4Neon审计与Step5多维实测文章拆解.md"
+    },
+    {
+      "article": "实测MiniMax M4，创意短片、游戏、科普全拿下",
+      "models": [
+        "MiniMax"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 3,
+        "step_hits": 0
+      },
+      "raw_path": "raw/article/洛洛AI说/雷达-2026-12-05/实测MiniMax M4，创意短片、游戏、科普全拿下-2d7be50cfd.md",
+      "source_page": "wiki/sources/洛洛MiniMaxM4六场景3D互动与科普短片实测文章拆解.md"
+    },
+    {
+      "article": "AI 出海用开源模型，终于不用自己部署了",
+      "models": [
+        "DeepSeek",
+        "Qwen"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 3,
+        "step_hits": 0
+      },
+      "raw_path": "raw/article/苍何/雷达-2026-12-05/AI 出海用开源模型，终于不用自己部署了-364f578f9f.md",
+      "source_page": "wiki/sources/苍何Akamai托管推理三阶段架构与出海边界文章拆解.md"
+    }
+  ],
+  "analysis_scope": {
+    "covered": 7,
+    "deep": 7,
+    "registration_only": 0,
+    "excluded_without_source": 0,
+    "reused": 0,
+    "case_cards": 6,
+    "batch_unreviewed": 0,
+    "coverage": "coverage.json",
+    "note": "本轮新增 7 篇全部完成覆盖并深拆新建 source 页（0 篇排除、0 篇同作品复用），其中 6 篇含具体实操案例并补入原作者案例设计参考卡（补入脚本自动规则漏列的苍何 LibTV Desktop 与西羊石AI视频 Teamily《画壁》共 2 篇；剔除自动规则误入的苍何《AI 出海用开源模型，终于不用自己部署了》——该篇为 Akamai Inference 三阶段架构方案与 Beta 规格梳理，无作者具体实操输入、产物与实跑结果，故不立实测案例卡）。全批互动统计请求 7/7 返回 HTTP 400（未重试），无有效阅读基线与异常样本。"
+  },
+  "median_by_account": {}
+}

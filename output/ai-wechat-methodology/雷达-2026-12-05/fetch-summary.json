@@ -1,0 +1,150 @@
+{
+  "acquired_at": "2026-12-05T10:00:34+08:00",
+  "accounts": [
+    {
+      "account": "路人甲TM",
+      "username": "gh_d516081071ec",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/lurenjiaTM/雷达-2026-12-05",
+      "added_articles": [
+        {
+          "id": "2247525272:1",
+          "title": "MiniMax M4直达国产新巅峰，实测夯爆了",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525272&idx=1&sn=6a0e7b46cbce3a757398fd4574cebb2b",
+          "published": "2026-12-04 12:02",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-05/MiniMax M4直达国产新巅峰，实测夯爆了-89dc4a0688.md"
+        }
+      ]
+    },
+    {
+      "account": "摸鱼小李",
+      "username": "gh_3923025946c5",
+      "fetched": 5,
+      "added": 0,
+      "skipped_existing": 5,
+      "failed": 0,
+      "directory": "raw/article/摸鱼小李/雷达-2026-12-05",
+      "added_articles": []
+    },
+    {
+      "account": "小林coding",
+      "username": "gh_fc46cf2353fc",
+      "fetched": 5,
+      "added": 0,
+      "skipped_existing": 5,
+      "failed": 0,
+      "directory": "raw/article/小林coding/雷达-2026-12-05",
+      "added_articles": []
+    },
+    {
+      "account": "卡尔的AI沃茨",
+      "username": "gh_1421d5e48ca9",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/卡尔的AI沃茨/雷达-2026-12-05",
+      "added_articles": [
+        {
+          "id": "2247514377:1",
+          "title": "完整剔除Claude偷写的毒代码！公开1套Gemini 4 Neon和Step 5的新工作流",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514377&idx=1&sn=7a92b4c69d48f3c1fa60fca3b4abc325",
+          "published": "2026-12-04 19:09",
+          "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-05/完整剔除Claude偷写的毒代码！公开1套Gemini 4 Neon和Step 5的新工作流-73e7211160.md"
+        }
+      ]
+    },
+    {
+      "account": "苍何",
+      "username": "gh_fdb597c42fa4",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/苍何/雷达-2026-12-05",
+      "added_articles": [
+        {
+          "id": "2247501078:1",
+          "title": "AI 出海用开源模型，终于不用自己部署了",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501078&idx=1&sn=49eabc873cc62403f86361e18e318bcb",
+          "published": "2026-12-04 15:28",
+          "raw_path": "raw/article/苍何/雷达-2026-12-05/AI 出海用开源模型，终于不用自己部署了-364f578f9f.md"
+        },
+        {
+          "id": "2247501073:1",
+          "title": "AI 视频终于有了自己的 Codex（附几大实用玩法）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501073&idx=1&sn=c8131f49f339ec59af2f21e7e6e5a1b4",
+          "published": "2026-12-03 10:08",
+          "raw_path": "raw/article/苍何/雷达-2026-12-05/AI 视频终于有了自己的 Codex（附几大实用玩法）-336d45e295.md"
+        }
+      ]
+    },
+    {
+      "account": "沉默王二",
+      "username": "gh_f0ee5948865f",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/chenmowanger/雷达-2026-12-05",
+      "added_articles": [
+        {
+          "id": "2247552522:1",
+          "title": "WorkBuddy+MiniMax M4，干活真的猛。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552522&idx=1&sn=4da45ba0384462e397c2472a68dbce00",
+          "published": "2026-12-04 15:30",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-12-05/WorkBuddy+MiniMax M4，干活真的猛。-976a9ca8fb.md"
+        }
+      ]
+    },
+    {
+      "account": "洛洛AI说",
+      "username": "gh_426cd27710df",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/洛洛AI说/雷达-2026-12-05",
+      "added_articles": [
+        {
+          "id": "2247489850:1",
+          "title": "实测MiniMax M4，创意短片、游戏、科普全拿下",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzY0MDM2MTExNQ%3D%3D&mid=2247489850&idx=1&sn=8a1de3e7051625202a71baf0c716b70c",
+          "published": "2026-12-04 21:58",
+          "raw_path": "raw/article/洛洛AI说/雷达-2026-12-05/实测MiniMax M4，创意短片、游戏、科普全拿下-2d7be50cfd.md"
+        }
+      ]
+    },
+    {
+      "account": "郭震AI",
+      "username": "gh_ce69fa698e90",
+      "fetched": 5,
+      "added": 0,
+      "skipped_existing": 5,
+      "failed": 0,
+      "directory": "raw/article/郭震AI/雷达-2026-12-05",
+      "added_articles": []
+    },
+    {
+      "account": "西羊石AI视频",
+      "username": "gh_f5c1e588b297",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/西羊石AI视频/雷达-2026-12-05",
+      "added_articles": [
+        {
+          "id": "2247546765:1",
+          "title": "看完《丑狐》和《持械入宋》，我把4个AI拉进剧组群，做出了一版《画壁》提案",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5MTk3OA%3D%3D&mid=2247546765&idx=1&sn=f420b547b3056bd4767d95aa3fe85b3f",
+          "published": "2026-12-04 19:25",
+          "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-05/看完《丑狐》和《持械入宋》，我把4个AI拉进剧组群，做出了一版《画壁》提案-8ed0f25071.md"
+        }
+      ]
+    }
+  ]
+}
