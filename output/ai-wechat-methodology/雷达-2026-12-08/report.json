@@ -1,0 +1,352 @@
+{
+  "batch": "output/ai-wechat-methodology/雷达-2026-12-08",
+  "stats_dir": "output/ai-wechat-methodology/雷达-2026-12-08/stats-2026-12-08",
+  "baseline": [
+    {
+      "account": "路人甲TM",
+      "n": 3,
+      "median": 4010,
+      "min": 3246,
+      "max": 9031,
+      "median_like": 41,
+      "median_share": 221,
+      "median_comment": 8
+    },
+    {
+      "account": "小林coding",
+      "n": 3,
+      "median": 7919,
+      "min": 5049,
+      "max": 15810,
+      "median_like": 10,
+      "median_share": 205,
+      "median_comment": 8
+    },
+    {
+      "account": "卡尔的AI沃茨",
+      "n": 2,
+      "median": 11504,
+      "min": 11243,
+      "max": 11766,
+      "median_like": 168,
+      "median_share": 1373,
+      "median_comment": 38
+    },
+    {
+      "account": "苍何",
+      "n": 2,
+      "median": 9228,
+      "min": 2461,
+      "max": 15996,
+      "median_like": 46,
+      "median_share": 327,
+      "median_comment": 22
+    },
+    {
+      "account": "沉默王二",
+      "n": 1,
+      "median": 10939,
+      "min": 10939,
+      "max": 10939,
+      "median_like": 47,
+      "median_share": 675,
+      "median_comment": 42
+    },
+    {
+      "account": "洛洛AI说",
+      "n": 1,
+      "median": 1068,
+      "min": 1068,
+      "max": 1068,
+      "median_like": 52,
+      "median_share": 127,
+      "median_comment": 19
+    },
+    {
+      "account": "郭震AI",
+      "n": 1,
+      "median": 5934,
+      "min": 5934,
+      "max": 5934,
+      "median_like": 45,
+      "median_share": 527,
+      "median_comment": 41
+    },
+    {
+      "account": "西羊石AI视频",
+      "n": 1,
+      "median": 1891,
+      "min": 1891,
+      "max": 1891,
+      "median_like": 12,
+      "median_share": 30,
+      "median_comment": 5
+    }
+  ],
+  "anomalies": [
+    {
+      "account": "路人甲TM",
+      "title": "横测4大语音模型，最像人的是这个",
+      "read_num": 9031,
+      "ratio": 2.25,
+      "share_count": 221,
+      "comment_count": 14
+    },
+    {
+      "account": "小林coding",
+      "title": "谷歌悄悄开源了神级Skill，这下可以爽用Gemini了",
+      "read_num": 15810,
+      "ratio": 2.0,
+      "share_count": 1158,
+      "comment_count": 34
+    }
+  ],
+  "event_clusters": [],
+  "raw_without_source": [
+    "raw/article/lurenjiaTM/实测OiiOii最新Skill，这套电商组合堪称双十一王炸！.md",
+    "raw/article/lurenjiaTM/真正的双11来了！天猫预售居然免定金！.md",
+    "raw/article/西羊石AI视频/雷达-2026-11-16/卧槽，王者荣耀联名 LibTV 搞大事！这波 AI 视频大赛含金量拉满了-fd633b8192.md",
+    "raw/article/小林coding/雷达-2026-11-01/Anthropic直接掀桌：Code Review不再留给人-0844cd6d54.md",
+    "raw/article/小林coding/雷达-2026-11-01/淘汰Java岗，中国又一新兴岗位崛起！这将是程序员未来10年最好的方向。-0c8f44d39a.md",
+    "raw/article/小林coding/雷达-2026-11-02/震撼，DeepSeek开源超级 Agent 架构！-73e4b9bcff.md",
+    "raw/article/小林coding/雷达-2026-11-11/Anthropic直接劝退：慎用子 Agent！-e97495c88b.md",
+    "raw/article/小林coding/雷达-2026-11-13/100,000,000 Token 免费薅！爽玩 DeepSeek V4.1 Flash、GLM-5.3 ！-a2e6be742b.md",
+    "raw/article/小林coding/雷达-2026-11-14/Anthropic开源神级项目，专治黑心AI中转站！-1449bc4845.md",
+    "raw/article/小林coding/雷达-2026-11-14/工资到账119587.68元，爱你字节！-d75da9f44e.md",
+    "raw/article/小林coding/雷达-2026-11-23/重磅！Anthropic首次公开Claude记忆架构！-7900785d14.md",
+    "raw/article/小林coding/雷达-2026-11-30/潜入小红书内部，发现今年大厂校招的风向彻底变了-edc87bf449.md",
+    "raw/article/小林coding/雷达-2026-12-02/我去！用了50年的互联网加密，要被AI终结了？-d27c859c32.md",
+    "raw/article/小林coding/雷达-2026-12-04/重磅！Anthropic公开 7x24 小时 Personal Agent 架构！-7118f03c97.md",
+    "raw/article/卡尔的AI沃茨/雷达-2026-11-13/一口气看懂黄仁勋辞职的所有瓜！比奥特曼两年前被免职还刺激-3291abd62b.md",
+    "raw/article/lurenjiaTM/雷达-2026-11-21/一起抓马！LibTV抓马剧场扶持计划上线，爆款最高30万元等你来拿-d8559ae414.md"
+  ],
+  "case_candidates": [
+    {
+      "article": "企业AI落地最大的卡点，WorkBuddy企业版彻底解决了",
+      "models": [
+        "WorkBuddy"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 2,
+        "step_hits": 1
+      },
+      "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-08/企业AI落地最大的卡点，WorkBuddy企业版彻底解决了-507864f699.md",
+      "source_page": "wiki/sources/路人甲TM_WorkBuddy企业版四层落地地基解读.md"
+    },
+    {
+      "article": "横测4大语音模型，最像人的是这个",
+      "models": [
+        "MiniMax",
+        "豆包"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 3,
+        "step_hits": 2
+      },
+      "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-08/横测4大语音模型，最像人的是这个-d1f3026cb4.md",
+      "source_page": "wiki/sources/路人甲TM_四大语音模型盲听与情绪识别横测.md"
+    },
+    {
+      "article": "能和头部 SOTA 掰手腕，价格却只要 1/3？LibTV这次HappyWan首发太狠了",
+      "models": [
+        "Seedance",
+        "LibTV"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 4,
+        "step_hits": 1
+      },
+      "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-08/能和头部 SOTA 掰手腕，价格却只要 1_3？LibTV这次HappyWan首发太狠了-bb2b31bdbc.md",
+      "source_page": "wiki/sources/路人甲TM_HappyWan45秒长镜头与70参考实测.md"
+    },
+    {
+      "article": "我也毫无保留公开一下，我是如何定向获取一手AI热点的",
+      "models": [
+        "Gemini"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 5,
+        "step_hits": 2
+      },
+      "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-08/我也毫无保留公开一下，我是如何定向获取一手AI热点的-1b8d7d65b0.md",
+      "source_page": "wiki/sources/卡尔GrokBot与XHunt一手AI热点工作流文章拆解.md"
+    },
+    {
+      "article": "谷歌悄悄开源了神级Skill，这下可以爽用Gemini了",
+      "models": [
+        "Gemini",
+        "Codex",
+        "Opus",
+        "GPT"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 3,
+        "step_hits": 2
+      },
+      "raw_path": "raw/article/小林coding/雷达-2026-12-08/谷歌悄悄开源了神级Skill，这下可以爽用Gemini了-5b045e29e2.md",
+      "source_page": "wiki/sources/小林Google开源demolab双Skill实测文章拆解.md"
+    },
+    {
+      "article": "阿里支棱起来了！HappyWan视频模型上线，盲测榜第一！（附LibTV实测）",
+      "models": [
+        "Seedance",
+        "MiniMax",
+        "LibTV",
+        "Opus"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 4,
+        "step_hits": 2
+      },
+      "raw_path": "raw/article/小林coding/雷达-2026-12-08/阿里支棱起来了！HappyWan视频模型上线，盲测榜第一！（附LibTV实测）-02b0862800.md",
+      "source_page": "wiki/sources/小林HappyWan盲测登顶与LibTV四场景实测文章拆解.md"
+    },
+    {
+      "article": "用 Google Antigravity 从 0 搭建宠物AI视频工作流，谁下一个猫子柒？",
+      "models": [
+        "Claude",
+        "Gemini",
+        "Opus"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 2,
+        "step_hits": 4
+      },
+      "raw_path": "raw/article/洛洛AI说/雷达-2026-12-08/用 Google Antigravity 从 0 搭建宠物AI视频工作流，谁下一个猫子柒？-67aa1bc9ad.md",
+      "source_page": "wiki/sources/洛洛Antigravity五步搭建宠物AI视频工作流文章拆解.md"
+    },
+    {
+      "article": "AA 开源 SOTA ，MiniMax M4 终于来了（附实测）",
+      "models": [
+        "MiniMax",
+        "Claude",
+        "Gemini",
+        "Opus"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 3,
+        "step_hits": 2
+      },
+      "raw_path": "raw/article/苍何/雷达-2026-12-08/AA 开源 SOTA ，MiniMax M4 终于来了（附实测）-725f60a9f5.md",
+      "source_page": "wiki/sources/苍何MiniMaxM4开源SOTA与CodeToVideo实测文章拆解.md"
+    },
+    {
+      "article": "阿里又活过来了，这次是SOTA视频模型（附LibTV实测）",
+      "models": [
+        "Seedance",
+        "LibTV",
+        "Qwen"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 4,
+        "step_hits": 0
+      },
+      "raw_path": "raw/article/苍何/雷达-2026-12-08/阿里又活过来了，这次是SOTA视频模型（附LibTV实测）-e4e7f2ee98.md",
+      "source_page": "wiki/sources/苍何HappyWan十场景原生音画与物理实测文章拆解.md"
+    },
+    {
+      "article": "等不及《复仇者联盟5》上映了！我用LibTV+HappyWan，一口气手搓45秒超英大片（附提示词）",
+      "models": [
+        "Seedance",
+        "LibTV"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 2,
+        "step_hits": 2
+      },
+      "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-08/等不及《复仇者联盟5》上映了！我用LibTV+HappyWan，一口气手搓45秒超英大片（附提示词）-520dabd98e.md",
+      "source_page": "wiki/sources/西羊石LibTV与HappyWan45秒超英大片多场景实测文章拆解.md"
+    },
+    {
+      "article": "终于有知识库打通了WorkBuddy，能查询电脑里的上万文件，更快更准了！",
+      "models": [
+        "WorkBuddy",
+        "DeepSeek",
+        "Qwen",
+        "豆包"
+      ],
+      "angle": "",
+      "steps": "",
+      "inputs": "",
+      "checks": "",
+      "status": "待填写",
+      "signals": {
+        "case_hits": 2,
+        "step_hits": 0
+      },
+      "raw_path": "raw/article/郭震AI/雷达-2026-12-08/终于有知识库打通了WorkBuddy，能查询电脑里的上万文件，更快更准了！-fd7ec4a67c.md",
+      "source_page": "wiki/sources/郭震DeepLocals5.0内核升级与WorkBuddy接入实测文章拆解.md"
+    }
+  ],
+  "median_by_account": {
+    "路人甲TM": 4010,
+    "小林coding": 7919,
+    "卡尔的AI沃茨": 11504,
+    "苍何": 9228,
+    "沉默王二": 10939,
+    "洛洛AI说": 1068,
+    "郭震AI": 5934,
+    "西羊石AI视频": 1891
+  },
+  "analysis_scope": {
+    "covered": 14,
+    "deep": 13,
+    "registration_only": 1,
+    "excluded_without_source": 0,
+    "reused": 1,
+    "case_cards": 12,
+    "batch_unreviewed": 0,
+    "coverage": "coverage.json",
+    "note": "本轮新增 14 篇全部完成覆盖（13 篇深拆新建 source 页、1 篇复用登记并按薪资承诺广告体裁排除不另建页/不立案例卡：小林coding《年薪不到30w全额退款丨Agent大模型人才培育计划》复用《小林Agent就业保薪课程推广文章拆解.md》）；12 篇含具体实操案例并补入原作者案例设计参考卡（补入脚本自动规则漏列的卡尔 LibTV 桌面端与沉默王二 Orca 共 2 篇；剔除自动规则误入的路人甲TM《企业AI落地最大的卡点，WorkBuddy企业版彻底解决了》——该篇为 ToB 四层治理架构与公开客户案例解读，无作者本人实操输入与实跑产物，故不立实测案例卡）。全批互动统计 14/14 均成功获取，路人甲TM 语音横测（9031，2.25×）与小林coding Google demolab 双 Skill（15810，2.0×）为本轮>=2.0×本号中位数异常样本。"
+  }
+}

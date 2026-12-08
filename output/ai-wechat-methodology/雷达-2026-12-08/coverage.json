@@ -1,0 +1,284 @@
+[
+  {
+    "account": "路人甲TM",
+    "id": "2247525374:1",
+    "title": "能和头部 SOTA 掰手腕，价格却只要 1/3？LibTV这次HappyWan首发太狠了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525374&idx=1&sn=5210986325741a7c1a833cb48fe37c0a",
+    "published": "2026-12-08 08:00",
+    "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-08/能和头部 SOTA 掰手腕，价格却只要 1_3？LibTV这次HappyWan首发太狠了-bb2b31bdbc.md",
+    "raw_sha256": "ab9f2cb1076ddb2dd4c43528f69e28fb04f15aece7b00d84389d78664052cb85",
+    "body_sha256": "c5bef1f89d7993c7fb2168df21bb7c2450de65b17eb63558d7faf7ce765a47f8",
+    "disposition": "deep",
+    "reason": "作者实测 HappyWan 汴梁 45s 一镜到底、“哭着笑”特写、46 张参考图电动车广告、38 轮中英文嘴型及《性转马尔福》四川话改编，阅读 4010（1.0×本号中位）。",
+    "anchors": [
+      "说实话，我认为实测成片水准已经摸到 SOTA 门槛了，完全能和行业公认的 Seedance 2.5 掰掰腕子。",
+      "一共46张，我第一次在一段视频节点上放这么多的参考图，其实用不了这么多，但我主要想看看它这个能力",
+      "还是有一点点的AI声音，我后面又试了一下特别长的复杂句子，口型后半段会有点跟不上。",
+      "这里也说清楚，0.6 元 / 秒是官方模型刊例价，9 分钱的特惠价是 LibTV 平台的年会员限时福利，针对的是 720P 规格的生成，活动时效和具体规则大家可以去官网看最新说明。"
+    ],
+    "source_path": "wiki/sources/路人甲TM_HappyWan45秒长镜头与70参考实测.md",
+    "author_path": "wiki/topics/路人甲TM文章经营全景.md",
+    "case_card": "案例：HappyWan 汴梁 45s 一镜、“哭着笑”情绪戏、46 图电动车 TVC 与《性转马尔福》四川话改编（路人甲TM，2026-12-08）"
+  },
+  {
+    "account": "路人甲TM",
+    "id": "2247525312:1",
+    "title": "企业AI落地最大的卡点，WorkBuddy企业版彻底解决了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525312&idx=1&sn=17ee6b2072eaec3c4bcfa34720f42a71",
+    "published": "2026-12-06 11:47",
+    "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-08/企业AI落地最大的卡点，WorkBuddy企业版彻底解决了-507864f699.md",
+    "raw_sha256": "4e213ad0b8bf16a17279014c779db69eb46efbd80fc500b6404f475602670845",
+    "body_sha256": "c3bf8ceeb87d0c8b9d79c83fbc75c8714ec4bd4574803dd81d272c907833443a",
+    "disposition": "deep",
+    "reason": "围绕 WorkBuddy 企业版四层架构、KPMG 调研与百丽等官方/客户案例的 ToB 制度与方法论解读；无作者本人实测输入与跑通产物，故只建 source 不立实测案例卡，阅读 3246（0.81×）。",
+    "anchors": [
+      "这不是哪一家的尴尬。毕马威今年三季度调研了2131位企业管理层：89%说AI带来了可衡量的价值，但能在全公司范围内，持续把AI的价值和成本放在一起算的，只有12%",
+      "WorkBuddy企业版想补的，就是这一层。它是腾讯面向企业推出的AI智能体平台，目前已落地50多个行业，覆盖50%的中国企业500强。",
+      "企业版先把用量合到一处，整个团队共享一份。再用可观测中心把这本账拆开，按部门拆，按模型拆。这个功能目前还在公测阶段。",
+      "新建1000个skill，不如1个给100个人用。"
+    ],
+    "source_path": "wiki/sources/路人甲TM_WorkBuddy企业版四层落地地基解读.md",
+    "author_path": "wiki/topics/路人甲TM文章经营全景.md",
+    "case_card": null
+  },
+  {
+    "account": "路人甲TM",
+    "id": "2247525296:1",
+    "title": "横测4大语音模型，最像人的是这个",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525296&idx=1&sn=6026eead63b525eb33a92cb681df634c",
+    "published": "2026-12-05 10:23",
+    "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-08/横测4大语音模型，最像人的是这个-d1f3026cb4.md",
+    "raw_sha256": "a81d977645c0256a52a064a8cb718cc0e50c8176610e6fa76b83e9d8d62a2f31",
+    "body_sha256": "4b1889c2793e2dc184553e9f43148d02e7aa7bf0aa5cd0d72e0a6624ad55f3cd",
+    "disposition": "deep",
+    "reason": "作者盲测四大语音模型同规则 4 句直出及 9 段带噪影视反讽情绪理解，阅读 9031（2.25×本号中位，属高阅读异常样本，不直接归因爆款）。",
+    "anchors": [
+      "测试规则尽量拉平：按各家官方列表的顺序，直接取第一个标注为温柔、治愈或陪伴向的中文女声，不试听挑选，讯飞用的是官方标注温暖治愈的聆玉言；参数全部默认，情感选项一律不选；四句台词都是现场造，每家每句只生成一次。",
+      "MiniMax的对话模型目前还收不了音频，所以先用语音识别把录音转成文字，再交给MiniMax-M3判断。",
+      "用券以后，超拟人合成650万字符的套餐只要600元，原价1000元。"
+    ],
+    "source_path": "wiki/sources/路人甲TM_四大语音模型盲听与情绪识别横测.md",
+    "author_path": "wiki/topics/路人甲TM文章经营全景.md",
+    "case_card": "案例：四大语音模型四句盲听与 9 段带噪影视反讽情绪理解横测（路人甲TM，2026-12-05）"
+  },
+  {
+    "account": "小林coding",
+    "id": "2247567011:1",
+    "title": "阿里支棱起来了！HappyWan视频模型上线，盲测榜第一！（附LibTV实测）",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567011&idx=1&sn=5c664720ca3228464fd66ef059d044e0",
+    "published": "2026-12-08 00:35",
+    "raw_path": "raw/article/小林coding/雷达-2026-12-08/阿里支棱起来了！HappyWan视频模型上线，盲测榜第一！（附LibTV实测）-02b0862800.md",
+    "raw_sha256": "a9d88d98ee4b97936075b4a45b4e799fc940d064517c807a9b45ba95bd3bdf09",
+    "body_sha256": "6601c190a574447dc8f9987b8870fe569e8d850198a0290fa467e68a84295518",
+    "disposition": "deep",
+    "reason": "作者在 LibTV 实测 HappyWan AUREX 两版腕表 TVC、45s 7 人股东会与三模型同锚点 26s 酒馆信封横测，阅读 5049（0.64×）。",
+    "anchors": [
+      "为了保证起跑线公平，我先让 LibTV Agent 统一生成了 5 张基础锚点图：男主、老友、深夜小酒馆卡座、牛皮纸信封和温茶杯，三家全部共用这 5 张参考素材，统一跑 16:9 横版、26 秒时长。",
+      "Magi 2 光影质感差了点意思，整体偏亮偏数码。表情有点用力过猛，再加上前半段节奏偏慢，把最后老友的反应时间压得有点赶。",
+      "目前HappyWan已经在联合首发平台 LibTV 上线，还赶上 LibTV 这次上线的平台限时特惠，购年会员最高送 60 条 HappyWan 720p 免费生成，折算下来低至 0.09 元/秒，也就是每秒 9 分钱，想亲自上手试一轮的可以直接去官网看看。"
+    ],
+    "source_path": "wiki/sources/小林HappyWan盲测登顶与LibTV四场景实测文章拆解.md",
+    "author_path": "wiki/topics/小林coding文章写法拆解.md",
+    "case_card": "案例：HappyWan AUREX 两版腕表 TVC、45s 7 人股东会与三模型 26s 酒馆信封横测（小林coding，2026-12-08）"
+  },
+  {
+    "account": "小林coding",
+    "id": "2247566921:1",
+    "title": "年薪不到30w全额退款丨Agent大模型人才培育计划",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566921&idx=1&sn=b5e81ed0ee4944c54257ae3468bdc736",
+    "published": "2026-12-07 14:12",
+    "raw_path": "raw/article/小林coding/雷达-2026-12-08/年薪不到30w全额退款丨Agent大模型人才培育计划-aeac04b04c.md",
+    "raw_sha256": "3fc3b0fa2633cab1ae984f0fd9391442c2013da2d7f9bdde8fbf581f0608e5c6",
+    "body_sha256": "f8e29eb93674e4a05f2877b716137914845010dcab5111a48f5c4ae725695c34",
+    "disposition": "reuse_registration_only",
+    "reason": "复用同一《Agent大模型人才培育计划》保薪退费商业转化广告模板（同源：30W/40%-50%退费承诺），且属薪资承诺与招生推销体裁，按规则只复用登记不新建 source 与案例卡，阅读 7919（1.0×）。",
+    "anchors": [
+      "在校应届生就业薪资拿不到30W",
+      "在职人员最低薪资涨幅低于40%-50%，均可以全额退款。",
+      "目前已经有上千位同学通过该计划拿到offer了，平均薪资达到38w+，最新一期学员就业薪资最高能拿到85K！"
+    ],
+    "source_path": "wiki/sources/小林Agent就业保薪课程推广文章拆解.md",
+    "author_path": "wiki/topics/小林coding文章写法拆解.md",
+    "case_card": null
+  },
+  {
+    "account": "小林coding",
+    "id": "2247566911:1",
+    "title": "谷歌悄悄开源了神级Skill，这下可以爽用Gemini了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247566911&idx=1&sn=f16c9697a5a0a53058cefc3109bd85b3",
+    "published": "2026-12-05 15:42",
+    "raw_path": "raw/article/小林coding/雷达-2026-12-08/谷歌悄悄开源了神级Skill，这下可以爽用Gemini了-5b045e29e2.md",
+    "raw_sha256": "4948e4387b3fc5aef8b242cd1a893763f6b1104aaf7cf17a83b26bd73d5ac453",
+    "body_sha256": "fba41818dc4de3ed355d1e92f4e11427349520f9b99c483a7b97c2d61d9ad9ff",
+    "disposition": "deep",
+    "reason": "作者围绕 Google demolab 开源双 Skill 做无/有 Skill 同题前端对照与 21 行深度调研 Skill 源码实跑，阅读 15810（2.0×本号中位，属高阅读异常样本，不直接归因爆款）。",
+    "anchors": [
+      "还是同一套需求，我只是把「不用 Skill」换成了指定调用 gemini-frontend-design，重新生成一版。",
+      "这一趟总共花了差不多 9 分钟，最后不是往聊天框里一扔了事，而是直接沉淀出一份 5300 多字的独立报告，连 3 张 Mermaid 架构图和选型决策树都顺手画好了。",
+      "结果打开源码一看，直接愣住了，连头带尾总共就 21 行，核心工作流压根只有 5 条。"
+    ],
+    "source_path": "wiki/sources/小林Google开源demolab双Skill实测文章拆解.md",
+    "author_path": "wiki/topics/小林coding文章写法拆解.md",
+    "case_card": "案例：Google demolab 开源双 Skill（前端 245 行＋深度调研 21 行）无/有 Skill 同题对照（小林coding，2026-12-05）"
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "id": "2247514459:1",
+    "title": "我也毫无保留公开一下，我是如何定向获取一手AI热点的",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514459&idx=1&sn=07c820f8bf8ae6cddb030a8a64e5a182",
+    "published": "2026-12-07 10:05",
+    "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-08/我也毫无保留公开一下，我是如何定向获取一手AI热点的-1b8d7d65b0.md",
+    "raw_sha256": "4685b05ff2c9078e8d2a1d098a209a421bc4ea47c7a72649ff841c2eec77c795",
+    "body_sha256": "2bb80101cb2467859e81653510c69c00e14e03c8635ae693732fd11cede9127d",
+    "disposition": "deep",
+    "reason": "作者公开 Grok Bot + 46 人 X List + XHunt 破圈筛选工作流，给出 228 条去重得 25 条（14 一手+4 实测）实测占比、Vercel 双 Tab 页与 7-9 credits 成本，阅读 11766（1.02×）。",
+    "anchors": [
+      "46人的X List一共扫出228条去重原帖，精选出了25条，其中官方或作者一手源占了14条，独立实测和反驳占了4条，二手整理只有7条。",
+      "之所以要接XHunt，是因为它原生就带着 sector=\"ai\" 的接口，里面有两个榜单特别戳痛点。",
+      "再算一笔账，我这套流程每天跑一次AI增速榜、热门榜加上陌生作者背调，实测只花7到9 credits。"
+    ],
+    "source_path": "wiki/sources/卡尔GrokBot与XHunt一手AI热点工作流文章拆解.md",
+    "author_path": "wiki/topics/卡尔的AI沃茨文章写法拆解.md",
+    "case_card": "案例：Grok Bot + X List + XHunt 破圈重构一手 AI 热点工作流与 Vercel 双 Tab 页（卡尔的AI沃茨，2026-12-07）"
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "id": "2247514430:1",
+    "title": "实测LibTV桌面端，AI做视频都能自己用电脑了！",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514430&idx=1&sn=8a7a57d8218e5646afeb7e550fae8ccd",
+    "published": "2026-12-06 13:53",
+    "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-08/实测LibTV桌面端，AI做视频都能自己用电脑了！-9e5837a764.md",
+    "raw_sha256": "6bcb0096eddd7e600381ab719e556ded4d397f2977e082fbecd9d118b2b609c5",
+    "body_sha256": "8f86de063bf1ea6b18ecec014f5fde3baa1072a69037e42914df7d4777f31f00",
+    "disposition": "deep",
+    "reason": "作者实测 LibTV 桌面端 2 小时产出《SHIFT SIX》咖啡片，走通 CUA 逛 ShotDeck、Blender 10s 白模破遮挡与飞书 V2 审片闭环，补入案例库（自动规则漏列），阅读 11243（0.98×）。",
+    "anchors": [
+      "先看一眼我这次跑出来的成片，桌面端的制作体验非常丝滑，基本上没有任何卡点花了两个小时跑出来的整个完成度非常高的咖啡广告小片。",
+      "然后我干脆新建了一个空项目，在左侧资产库切到本地资产，直接挂载上这个本地文件夹，框选全部9个文件点一下添加到画布，角色三视图、场景图、白色厢式货车和SHIFT SIX咖啡罐唰一下全进来了。",
+      "最后轮到薅羊毛时间，一直到这个月16号安装桌面端新老用户都有600积分可以薅！"
+    ],
+    "source_path": "wiki/sources/卡尔LibTV桌面端CUA与Blender飞书审片实测文章拆解.md",
+    "author_path": "wiki/topics/卡尔的AI沃茨文章写法拆解.md",
+    "case_card": "案例：LibTV 桌面端 2 小时《SHIFT SIX》咖啡片（CUA 逛 ShotDeck、Blender 10s 白模破遮挡与飞书 V2 审片）（卡尔的AI沃茨，2026-12-06）"
+  },
+  {
+    "account": "苍何",
+    "id": "2247501160:1",
+    "title": "阿里又活过来了，这次是SOTA视频模型（附LibTV实测）",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501160&idx=1&sn=977987e185ca7e9c372622d8058c09da",
+    "published": "2026-12-08 00:22",
+    "raw_path": "raw/article/苍何/雷达-2026-12-08/阿里又活过来了，这次是SOTA视频模型（附LibTV实测）-e4e7f2ee98.md",
+    "raw_sha256": "6acca85582bb3078f94d4b1a8e7aff4aff0d93d29b6731975d5444d220f55dfb",
+    "body_sha256": "20e3a17264b42668a379886d9321f4b9efdb0925393295ab2e937f64768c26ca",
+    "disposition": "deep",
+    "reason": "作者在 LibTV 实测 HappyWan 十个具体场景（重点测关门暴雨音衰减、闪避混音、180° 轴线与固定镜头微表情），阅读 2461（0.27×）。",
+    "anchors": [
+      "实测下来，HappyWan 整体水平接近 SOTA，和 Seedance 2.5 能掰掰腕子，且价格很低，极具性价比，在电影表演，长镜头一镜到底上优势很明显。",
+      "在没有背景音乐遮掩的条件下，将克制的微光愈合、搀扶昏倒的肢体交互，以及多角色中文口型与细碎环境拟音自然咬合在一起，充分体现出模型在长程时空建模与原生音画联合生成上的成熟度。",
+      "相对来说，HappyWan 有很强的性价比，现在 HappyWan 的官方刊例价是 0.60 元/秒（与 Wan 3 持平）。"
+    ],
+    "source_path": "wiki/sources/苍何HappyWan十场景原生音画与物理实测文章拆解.md",
+    "author_path": "wiki/topics/苍何文章写法拆解.md",
+    "case_card": "案例：HappyWan 十场景原生声场（关门暴雨衰减/闪避混音）与 180° 轴线/固定镜头测试（苍何，2026-12-08）"
+  },
+  {
+    "account": "苍何",
+    "id": "2247501113:1",
+    "title": "AA 开源 SOTA ，MiniMax M4 终于来了（附实测）",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501113&idx=1&sn=8e06c4c872b19ba180b1679bea28d95c",
+    "published": "2026-12-05 20:09",
+    "raw_path": "raw/article/苍何/雷达-2026-12-08/AA 开源 SOTA ，MiniMax M4 终于来了（附实测）-725f60a9f5.md",
+    "raw_sha256": "72968ac48765182e3304c1a1d6e2805688a361e70d605029819c4290e5deb406",
+    "body_sha256": "b25f8f7b83512360350531e9e58ed473127657bf4bcea452dfe5160d5daaaede",
+    "disposition": "deep",
+    "reason": "作者实测 MiniMax M4 官网 Code to Video、户型图转 3D、雪线逃生游戏（实露连续后空翻卡顿 BUG）及老 3D 网站续写（<300M Token），阅读 15996（1.73×）。",
+    "anchors": [
+      "在最新的权威第三方榜单 Artificial Analysis（AA）里 MiniMax-M4 直接拿下 47 分，登顶开源 SOTA。",
+      "不过后面我发现还是有 BUG，后空翻翻了一下就卡顿了，不能连续翻。",
+      "这波真是花了经济舱的钱，享受到了头等舱的待遇，上面这些 demo 总消耗也才不到 300M Token，感觉钱包又鼓起来了哈哈哈哈👍"
+    ],
+    "source_path": "wiki/sources/苍何MiniMaxM4开源SOTA与CodeToVideo实测文章拆解.md",
+    "author_path": "wiki/topics/苍何文章写法拆解.md",
+    "case_card": "案例：MiniMax M4 自家产品 Code to Video、户型图转 3D、雪线逃生 BUG 与老 3D 网站续写（苍何，2026-12-05）"
+  },
+  {
+    "account": "沉默王二",
+    "id": "2247552550:1",
+    "title": "又一个 Agent 工作台火了：统一管理 Antigravity、Codex，DeepSeek Harness 也能接入。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552550&idx=1&sn=6a09f3d944c6cfb31d5efe53e624698b",
+    "published": "2026-12-07 15:04",
+    "raw_path": "raw/article/chenmowanger/雷达-2026-12-08/又一个 Agent 工作台火了：统一管理 Antigravity、Codex，DeepSeek Harness 也能接入。-70ac766f92.md",
+    "raw_sha256": "2346ce79688911be123e40e570124772494bbb864477025494b7dee5d7862c85",
+    "body_sha256": "f178765425b87391fb4222986776fdf34d031c5b4636492c2aa5723f399aea1f",
+    "disposition": "deep",
+    "reason": "作者实测 Orca 建 4 个专职 Bot + 群组跨 Antigravity/Codex/Pi 协作生成 1 分钟口播视频并定位源码目录，补入案例库（自动规则漏列），阅读 10939（1.0×）。",
+    "anchors": [
+      "先创建四个 bot，基本上也是我制作视频的一个工作流，分别是总体规划的一个 bot、生图的一个 bot、写稿子的一个 bot、生成视频的一个 bot。",
+      "Orca 能自动识别并一键启动的 Agent 超过 30 种。除了我前面用到的 Antigravity、Codex 和 Pi，还有 Claude Code、DeepSeek Harness、OpenCode、Qoder CLI、Gemini CLI、Qwen Code、Kimi、MiniMax、MiMo Code 等。",
+      "Orca 在后端加了一层统一的会话适配层，代码主要在 src/main/acp/ 和 src/main/native-chat/ 两个目录里。"
+    ],
+    "source_path": "wiki/sources/沉默王二Orca多Bot群组与源码架构拆解.md",
+    "author_path": "wiki/topics/沉默王二文章写法拆解.md",
+    "case_card": "案例：Orca 建 4+1 跨工具 Bot 群组（Antigravity + Codex + Pi）一句提示词做 1 分钟口播视频（沉默王二，2026-12-07）"
+  },
+  {
+    "account": "洛洛AI说",
+    "id": "2247489923:1",
+    "title": "用 Google Antigravity 从 0 搭建宠物AI视频工作流，谁下一个猫子柒？",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzY0MDM2MTExNQ%3D%3D&mid=2247489923&idx=1&sn=66141372d6eae0a8d1df88287f5a2289",
+    "published": "2026-12-07 13:32",
+    "raw_path": "raw/article/洛洛AI说/雷达-2026-12-08/用 Google Antigravity 从 0 搭建宠物AI视频工作流，谁下一个猫子柒？-67aa1bc9ad.md",
+    "raw_sha256": "a85d40c6af3faa8eaa67844a6b4cb8e754c6cc26cc94773a888badeb4b4c47ba",
+    "body_sha256": "06fd82dfbdfc4e99cc68080913fb1555c57b98511da50e60f040e46af7fb48f0",
+    "disposition": "deep",
+    "reason": "作者用 Google Antigravity（Gemini 4 Neon High）五步搭建并复用【西高地的打工日记】4 集宠物 AI 视频工作流，阅读 1068（1.0×）。",
+    "anchors": [
+      "整体效果感觉还不错，制作一集的时间成本也从几个小时压缩到了十几分钟，效率提升非常明显。",
+      "这里需要注意：Antigravity 本身不具备视频生成能力，需要接入 Gemini API CLI、ComfyUI 等插件才能闭环工作流程。",
+      "整个测试过程，从前期摸索、折腾插件配置到第一集视频生成结束，搭建时间花了大概四五个小时。但流程跑顺之后，一集的制作时间压缩到了十几分钟。"
+    ],
+    "source_path": "wiki/sources/洛洛Antigravity五步搭建宠物AI视频工作流文章拆解.md",
+    "author_path": "wiki/topics/洛洛AI说文章写法拆解.md",
+    "case_card": "案例：Google Antigravity（Gemini 4 Neon High）五步搭建并复用【西高地的打工日记】4 集工作流（洛洛AI说，2026-12-07）"
+  },
+  {
+    "account": "郭震AI",
+    "id": "2247526903:1",
+    "title": "终于有知识库打通了WorkBuddy，能查询电脑里的上万文件，更快更准了！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526903&idx=1&sn=86679e3553e6212b1ed65af1aff10285",
+    "published": "2026-12-07 11:47",
+    "raw_path": "raw/article/郭震AI/雷达-2026-12-08/终于有知识库打通了WorkBuddy，能查询电脑里的上万文件，更快更准了！-fd7ec4a67c.md",
+    "raw_sha256": "c0a802ccf525a2730aff347c218a2ca2a84721f35ef72e480fb7bf746b26cd03",
+    "body_sha256": "d696a4e3589d484007a47c94c91931c27cfc488bd826133686f3f558eb22e270",
+    "disposition": "deep",
+    "reason": "作者围绕自研产品 DeepLocals V5.0.0 用 2459 文件/957 篇论文实跑对比 8 月旧版耗时（37s→18s）、展示 10W+ 文档实测图与 WorkBuddy/豆包等接入，阅读 5934（1.0×）。",
+    "anchors": [
+      "这就是过去640多天，我们团队研发DeepLocals的动力所在：",
+      "还是上面那个问题，旧版本思考了 37 秒，5.0 用了 18 秒：",
+      "同时，DeepLocals已经全面接入到WorkBuddy，豆包工作，Hermes AGENT，DeepSeek Harness中："
+    ],
+    "source_path": "wiki/sources/郭震DeepLocals5.0内核升级与WorkBuddy接入实测文章拆解.md",
+    "author_path": "wiki/topics/郭震AI文章写法拆解.md",
+    "case_card": "案例：DeepLocals V5.0.0 2459 文件（957 篇编号论文）语义检索、8 月旧版同题对比、动画 Skill 与 WorkBuddy 接入（郭震AI，2026-12-07）"
+  },
+  {
+    "account": "西羊石AI视频",
+    "id": "2247546881:1",
+    "title": "等不及《复仇者联盟5》上映了！我用LibTV+HappyWan，一口气手搓45秒超英大片（附提示词）",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5MTk3OA%3D%3D&mid=2247546881&idx=1&sn=98bdd8a30ecd4e3e473a052606d65fd7",
+    "published": "2026-12-08 00:21",
+    "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-08/等不及《复仇者联盟5》上映了！我用LibTV+HappyWan，一口气手搓45秒超英大片（附提示词）-520dabd98e.md",
+    "raw_sha256": "1f310dac3f22052febdee08ebb42eee33c9fbaf9317c4d58f3c9d5b85f6fe084",
+    "body_sha256": "8be07fa22d1c6b22c3ed77b8ed3cac312f0bfdb065934ae46cdfab4071b0ce3c",
+    "disposition": "deep",
+    "reason": "作者在 LibTV 实测 HappyWan 45s 超英雨夜对战（双引号中文台词）、深度动捕迁移亚索/卡特与 4 组延展，阅读 1891（1.0×）。",
+    "anchors": [
+      "一是别直接把影视原片硬塞进视频参考，容易报错，先用「深度动作捕捉」抽动作再挂参考图最稳。",
+      "二是传了角色参考图，提示词里就别再重复描写外貌特征，直接交给参考图锁死，提示词专心写动作和运镜，一致性高得多。",
+      "实测下来我还摸出一条关键经验。想让模型稳稳开口说对白，提示词里一定要把双方原话用双引号写死。"
+    ],
+    "source_path": "wiki/sources/西羊石LibTV与HappyWan45秒超英大片多场景实测文章拆解.md",
+    "author_path": "wiki/topics/西羊石AI视频文章写法拆解.md",
+    "case_card": "案例：LibTV + HappyWan 45s 超英雨夜对战（双引号中文台词）、深度动捕迁移亚索/卡特、文戏、腕表与英西双语（西羊石AI视频，2026-12-08）"
+  }
+]

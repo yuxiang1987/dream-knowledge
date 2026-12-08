@@ -1,5 +1,11 @@
 # 操作日志
 
+## [2026-12-08] benchmark-analysis | 雷达日报 9 号采集 14 篇增量拆解与筛选登记
+
+- 操作：运行 `python .agents/skills/gzh-benchmark-radar/scripts/ingest.py --root . daily --accounts .agents/skills/gzh-benchmark-radar/references/accounts.example.json --limit 5`（付费接口单次执行，无重试），扫 9 号共新增 14 篇（路人甲TM 3、摸鱼小李 0、小林coding 3、卡尔的AI沃茨 2、苍何 2、沉默王二 1、洛洛AI说 1、郭震AI 1、西羊石AI视频 1），已存在跳过 31 篇，正文与互动统计 14/14 全部成功（0 失败）。
+- 入库与筛选：14 篇全部完成覆盖——其中 13 篇按 `gzh-benchmark-deconstruct` 深拆新建 `wiki/sources/` 页（通读全部可提取正文、核验两处以上可定位原文锚点、补商业披露与待测方向），1 篇（小林coding《年薪不到30w全额退款丨Agent大模型人才培育计划》）为同一《Agent大模型人才培育计划》30W/40%-50%退费商业转化广告再发，复用 `[[sources/小林Agent就业保薪课程推广文章拆解]]` 并在源页与作者页追加 `2026-12-08` 重发与薪资推销体裁排除登记（不另建页、不立案例卡）；[[topics/AI写作案例库]] 新增 12 张原作者案例设计参考卡（测试角度与步骤留空待人填，补入脚本漏列的卡尔 LibTV 桌面端与沉默王二 Orca 2 篇，剔除无个人实测案例的路人甲TM WorkBuddy 企业版 1 篇）。
+- 数据与索引：生成 `output/ai-wechat-methodology/雷达-2026-12-08/coverage.json`、`test_coverage.py`，更新 `report.json`（移除已覆盖的 14 篇，留存 16 篇历史未建来源页条目）与 `雷达简报-2026-12-08.md`（标为 `稳定`）；同步更新 8 个有新增账号作者页、`[[index]]` 与本日志，运行 `wiki_lint.py` 与 `test_coverage.py` 验证通过。
+
 ## [2026-12-05] skill | 四个公众号 Skill 新增发前分发、时效撞车与封面可读性拦截规则
 
 - 基于《实测神秘模型 Hunger G》《首发测试 Minimax M4》与前三篇 WorkBuddy 教程的后台表现复盘，在 `dream-skills` 仓库更新 `gzh-topic-planning`、`wechat-article-writing`、`gzh-webchat-cover`、`gzh-final-check`（含对应回归样例与 `scripts/test_editorial_resources.py` 自动化校验）：

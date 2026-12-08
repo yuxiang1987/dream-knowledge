@@ -1,0 +1,82 @@
+[
+  {
+    "account": "路人甲TM",
+    "n": 3,
+    "median": 4010,
+    "min": 3246,
+    "max": 9031,
+    "median_like": 41,
+    "median_share": 221,
+    "median_comment": 8
+  },
+  {
+    "account": "小林coding",
+    "n": 3,
+    "median": 7919,
+    "min": 5049,
+    "max": 15810,
+    "median_like": 10,
+    "median_share": 205,
+    "median_comment": 8
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "n": 2,
+    "median": 11504,
+    "min": 11243,
+    "max": 11766,
+    "median_like": 168,
+    "median_share": 1373,
+    "median_comment": 38
+  },
+  {
+    "account": "苍何",
+    "n": 2,
+    "median": 9228,
+    "min": 2461,
+    "max": 15996,
+    "median_like": 46,
+    "median_share": 327,
+    "median_comment": 22
+  },
+  {
+    "account": "沉默王二",
+    "n": 1,
+    "median": 10939,
+    "min": 10939,
+    "max": 10939,
+    "median_like": 47,
+    "median_share": 675,
+    "median_comment": 42
+  },
+  {
+    "account": "洛洛AI说",
+    "n": 1,
+    "median": 1068,
+    "min": 1068,
+    "max": 1068,
+    "median_like": 52,
+    "median_share": 127,
+    "median_comment": 19
+  },
+  {
+    "account": "郭震AI",
+    "n": 1,
+    "median": 5934,
+    "min": 5934,
+    "max": 5934,
+    "median_like": 45,
+    "median_share": 527,
+    "median_comment": 41
+  },
+  {
+    "account": "西羊石AI视频",
+    "n": 1,
+    "median": 1891,
+    "min": 1891,
+    "max": 1891,
+    "median_like": 12,
+    "median_share": 30,
+    "median_comment": 5
+  }
+]
