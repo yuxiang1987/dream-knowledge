@@ -1,0 +1,968 @@
+{
+  "scope": "archived headers; no live WeChat validation",
+  "articles": [
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/13K Star开源项目，一键复刻千万网红爆款视频-09ed06fb-485c3783af.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247489980&idx=1&sn=bc2a0e2ccf38bef94017b8d0b84b141d",
+      "source_sha256": "d4d4064c5a0401dc984fb3cd4885bb4ae9d0fd58b4944c160715f7a5831ddb76",
+      "header_sha256": "83a6b0a145fc3871b7cadb4f0ef7840405664f1307703c3d2e93c26679cc7cbf",
+      "header_bytes": 96812,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；一条参考视频，复刻成两个不同版本",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 83,
+        "animate": 55,
+        "rect": 30,
+        "path": 74,
+        "circle": 7,
+        "animatetransform": 50,
+        "ellipse": 1
+      },
+      "durations": {
+        "4s": 101,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 54,
+        "stroke-dashoffset": 1,
+        "translate": 26,
+        "scale": 23,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 48,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/AI小镇太烧钱，这个新开源模型给了解法-4cb4cb90-9dde8ee8c9.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491264&idx=1&sn=7620b2e9a00da96d78e686e2bae96933",
+      "source_sha256": "2dd585fe171fb8c68db40a33a2b0a317ab7b1601f8151beb6cebafe27972ed01",
+      "header_sha256": "44ca63c2603b41018d713337dcf9ffcc63734e1ff1724ddd5ca39dd3bdf4e54d",
+      "header_bytes": 141628,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；大模型在思考云里想好，一张单子先选中意图「购买物品」，再一格格填上回春散、两瓶、南桥；单子飞进等距游戏地块，小 NPC 顶着单子蹦到店门口，店铺上方弹出绿色对勾",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 124,
+        "animate": 67,
+        "animatetransform": 65,
+        "circle": 36,
+        "rect": 55,
+        "ellipse": 6,
+        "path": 73,
+        "polygon": 12
+      },
+      "durations": {
+        "5s": 128,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 62,
+        "scale": 34,
+        "translate": 30,
+        "stroke-dashoffset": 2,
+        "width": 3,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 65,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/AI时代最稀缺的，是有人为你的小事鼓掌-10e7d577-ea7368a848.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247489515&idx=1&sn=99a273a74c6e39f4723cc11610d6b444",
+      "source_sha256": "a5664200812edb2938324b31fb80e2836ee2c9e38b5c85e9928fde9e1d72f4f5",
+      "header_sha256": "2722afcfc3cc8376916ab8aa09092bff7901141a95eb3c8dd7f622b62ce1ca8d",
+      "header_bytes": 81842,
+      "label": "像素小李与居中扫描显影动画：缺的不是想捐的心，是那个刚好在眼前的入口",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 26,
+        "animate": 23,
+        "path": 50,
+        "rect": 7,
+        "animatetransform": 3,
+        "ellipse": 1
+      },
+      "durations": {
+        "4s": 22,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 23,
+        "translate": 2,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 3,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/Intelligent UI 来了，Personal Agent 还缺另一半-5458011d-b0075c1636.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247490883&idx=1&sn=d2011f2a1ec32c18c4e598eb92455a0a",
+      "source_sha256": "5d72703e6c1f58a9964b5a86104db74b6c70087b1cf4262e61426442c5d7bdec",
+      "header_sha256": "bc11074b987269d2949525d208c84e7300dfdb4cd7dcd68beb715d544eb1ca5c",
+      "header_bytes": 108217,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；对话用来造，界面用来用：每说一句，界面就拼进 iPhone，拼好就能玩",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 107,
+        "animate": 84,
+        "rect": 56,
+        "circle": 18,
+        "animatetransform": 62,
+        "path": 57,
+        "ellipse": 3,
+        "polygon": 3
+      },
+      "durations": {
+        "4s": 142,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 82,
+        "translate": 34,
+        "width": 1,
+        "scale": 27,
+        "r": 1,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 84,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/Kimi K3.1 国模一哥回来了！实测追平GPT 6 Astra，价格便宜80%-69808313-e86e579e09.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491310&idx=1&sn=69dc1e0d31e1bc0e05234154b1d6773b",
+      "source_sha256": "d9d1e120e0312b8176db49d897fc0b75694cee35fd8cd774684c5321f97ed5bf",
+      "header_sha256": "b24560294b5ffe270cdf641a3b10b6e152a8cd77d0efaa9357f2f7e5c184d671",
+      "header_bytes": 125195,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；Three.js 视口：取景框弹出，透视地面网格铺开，坐标轴立起；一只立方体先画出线框，再渲染成明暗分明的绿色实体，在透视下匀速旋转",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 85,
+        "animate": 77,
+        "animatetransform": 51,
+        "path": 75,
+        "polygon": 13,
+        "circle": 1,
+        "ellipse": 3,
+        "rect": 27
+      },
+      "durations": {
+        "4s": 124,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 57,
+        "translate": 25,
+        "scale": 25,
+        "points": 10,
+        "stroke-dashoffset": 6,
+        "fill": 4,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 51,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/Lovart 2.0 发布 ｜设计界的Personal Agent，用了回不去了-81adc69c-686a5ef5dd.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491103&idx=1&sn=fe4a80df078b91333e32aab8c1acfb42",
+      "source_sha256": "f83db403fecf6530b5dec30efa2c7da54f7a2f93e3cf29835f8de683583d8ba3",
+      "header_sha256": "f5dffe3f7b34243a9fce66e3b32568f8e86a1c056ba7aa0b6a00ff8ad09b9a63",
+      "header_bytes": 146429,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；委托给 Arti，到点收货：一只像素小兽飞快地变成另一只，最后停在 Arti 的小幽灵上；其余九只弹出来，十只排成一排挨个蹦",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 136,
+        "animate": 60,
+        "animatetransform": 78,
+        "path": 147,
+        "rect": 27,
+        "ellipse": 1
+      },
+      "durations": {
+        "5s": 134,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 60,
+        "translate": 44,
+        "scale": 33,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 68,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/Seed 2.1 pro升级实测，字节基模的后劲来了-e8cd93ed-fade39e074.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247489775&idx=1&sn=39b7ef055f583cb49d2cfb2bcc753c6c",
+      "source_sha256": "451193a1a79b16b2ab678f122f96ea2bb7159330d36285866b6744f541d4d51c",
+      "header_sha256": "b35510ff1648db69aa59118e4dec5152b7f2022dfb4dcda08efb921bbf1a47c5",
+      "header_bytes": 106934,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；升级没有终点：一次进步，无限进化",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 90,
+        "animate": 57,
+        "path": 73,
+        "circle": 13,
+        "animatetransform": 49,
+        "animatemotion": 1,
+        "rect": 27,
+        "ellipse": 1
+      },
+      "durations": {
+        "4s": 103,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 57,
+        "translate": 25,
+        "animatemotion": 1,
+        "scale": 23,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 49,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/右键一下，WorkBuddy 让电脑里文件都有了 AI-df9cd2c2-d586b1f807.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491050&idx=1&sn=1b1836b2b5f6cb817dd72e29148fb8f0",
+      "source_sha256": "eca47ca29f2baefa0e6c3b1aa2e82bbcd326afc63abb9ae525e615174a1d7518",
+      "header_sha256": "747bba2c773a4277a3a0aa1f5101131ca842700ee04696d0019e2f0c50fa8fb2",
+      "header_bytes": 103513,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；右键本地文件，用 WorkBuddy 打开：左边文件、右边对话，一句指令就地改写并保存",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 87,
+        "animate": 75,
+        "animatetransform": 52,
+        "rect": 64,
+        "path": 60,
+        "circle": 10,
+        "line": 2,
+        "ellipse": 1
+      },
+      "durations": {
+        "4s": 123,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 65,
+        "translate": 27,
+        "x": 1,
+        "y": 1,
+        "width": 5,
+        "height": 1,
+        "fill": 2,
+        "scale": 24,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 69,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/听了一天亚马逊 AI 创业路演，我看到一人公司的新玩法-8b89a9f7-e4d3d519cc.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491350&idx=1&sn=c1749402901926eaf199b600bf9be5bc",
+      "source_sha256": "38b91d39144374428645a1c5115396ffc3273c637a0ea7ab3b65ed4ab198c111",
+      "header_sha256": "a458fa4925168b3ddf7208932d79c9390ce2527c7baccca5a76dccacef7956b9",
+      "header_bytes": 101798,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；From Idea to Frontier：灯泡亮起，放出一个墨绿小方块，沿虚线一站站跳过四个节点，落到地球上弹出对勾",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 105,
+        "animate": 57,
+        "path": 78,
+        "animatetransform": 57,
+        "circle": 14,
+        "rect": 30,
+        "ellipse": 3
+      },
+      "durations": {
+        "4s": 110,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 57,
+        "scale": 31,
+        "translate": 25,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 57,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/启元机器人发售——Tim同款！个人机器人价格屠夫-519c7665-15d01266ff.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247489823&idx=1&sn=e0f87f1e4b79f5a6a4958c7ebd66ad87",
+      "source_sha256": "0eb00b57ebe6bd3ba1d832ed580d852841d8bddf93aaca4ab27566237e1fe425",
+      "header_sha256": "b1e2fedc43d6e0eb854ec1c5b0261035c1e2b3fd708585affeeb8fbe3e32bf23",
+      "header_bytes": 125807,
+      "label": "左侧像素小人原位变成启元机器人挥手，随后口号“AI 时代的混子，长期摸鱼”按原动效散成粒子并还原；4秒自动循环",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 109,
+        "animate": 72,
+        "ellipse": 9,
+        "path": 149,
+        "rect": 52,
+        "animatetransform": 72
+      },
+      "durations": {
+        "4s": 144
+      },
+      "animation_types": {
+        "opacity": 72,
+        "rotate": 3,
+        "translate": 46,
+        "scale": 23
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 72,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/开源！40万字讲透开源模型实战指南-20aec21e-434c0ef6e1.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247489627&idx=1&sn=d39cabaca603bbe84bce9792cb9d9f63",
+      "source_sha256": "48b948cf1838afa8db5130fe79dae0712fe88d9c561cfb4de8c5fbbd8d7f75d7",
+      "header_sha256": "4436473c0b4bc4fb7ad28a107be1b2e1ee05b1c80f7f87027d61b1366bc13237",
+      "header_bytes": 74552,
+      "label": "像素小李与左起扫描显影动画：魔搭紫皮书，开源模型最全实践指南",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 22,
+        "animate": 19,
+        "path": 46,
+        "rect": 7,
+        "animatetransform": 3,
+        "ellipse": 1
+      },
+      "durations": {
+        "4s": 18,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 19,
+        "translate": 2,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 3,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/性价比拉爆！4.59元，我用百度千帆Token Plan个人版做了4款游戏-b9a87121-0ebe42169b.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247490028&idx=1&sn=e5446143d699043e8bde3400faab51bc",
+      "source_sha256": "bd70da07391ab424721e49424acf6c0cc66682f7f47a31abf00a35966212b44b",
+      "header_sha256": "8c22244ed6106ac5feeb5b1c6f3269d2e65f54dafcf34b6ad9c225b382e04dcb",
+      "header_bytes": 104306,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；最后一格，藏着今晚的账单：¥4.59",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 123,
+        "animate": 60,
+        "animatetransform": 53,
+        "rect": 55,
+        "path": 73,
+        "circle": 1,
+        "ellipse": 1
+      },
+      "durations": {
+        "4s": 109,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 55,
+        "scale": 26,
+        "x": 1,
+        "y": 1,
+        "width": 1,
+        "height": 1,
+        "translate": 26,
+        "r": 1,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 57,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/我和 STEPX共创的 AI DJ 台，上了 Tomorrowland 现场-9427ee03-a4ac8bfec2.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491136&idx=1&sn=6c155839fe958699d8c653e57df68468",
+      "source_sha256": "044b5136efabb5d644f0bc281ac55d56daf1050e986128dae8526d0c02b8f32f",
+      "header_sha256": "d4e62830b2116aa6370aae682f73bbd5c922940ace154314727e1a124b6bbbdd",
+      "header_bytes": 154342,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；橙色 Amoo 戴着耳机、横挎绿色电吉他跟着节拍弹，音符从耳罩和吉他里源源不断飘出来，铺满整条横幅",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 253,
+        "animate": 81,
+        "animatetransform": 120,
+        "ellipse": 58,
+        "rect": 115,
+        "path": 100,
+        "circle": 10
+      },
+      "durations": {
+        "5s": 197,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 81,
+        "translate": 89,
+        "scale": 28,
+        "rotate": 3
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 119,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/我在陆家嘴咖啡季，给店主搭了 5 个 AI 工具-201ed167-562d14da19.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491235&idx=1&sn=d7c296648b8587d782b8e6073c41938d",
+      "source_sha256": "0086542809c4992cf817db7172d1b1ae5286ba7f3b392b6e149d75495d18a600",
+      "header_sha256": "d2f245a336db5921309bca6b7ab1b29f09a23b17e2524b1a6c91fcf7353b8cab",
+      "header_bytes": 109352,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；一杯立体的白瓷咖啡杯冒着热气，每蹦一下就从杯口飞出一张圆角工具卡：豆单、体检、菜单、海报、复盘五张依次排开，最后各弹出一枚绿色对勾",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 131,
+        "animate": 57,
+        "animatetransform": 73,
+        "path": 79,
+        "ellipse": 8,
+        "circle": 15,
+        "rect": 56,
+        "polyline": 1
+      },
+      "durations": {
+        "5s": 126,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 57,
+        "scale": 34,
+        "translate": 38,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 73,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/把做AI游戏流程录成Skill，你真的可以教豆包干活了！-89994d8a-a4c5875bfd.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247489587&idx=1&sn=0218b2285605c19ab2e3a8894dec2c2f",
+      "source_sha256": "d7e15c1359c030f04bbc5deef292cbd8f53cc98417b0e87435bdb4fc1241c51b",
+      "header_sha256": "03cbded3cdbaa060129439e1a7026e60c94d6c5386d98cb508ce85916a84218e",
+      "header_bytes": 78525,
+      "label": "像素小李与左起扫描显影动画：录制你的操作流程，AI自动学会重复执行",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 25,
+        "animate": 22,
+        "path": 49,
+        "rect": 7,
+        "animatetransform": 3,
+        "ellipse": 1
+      },
+      "durations": {
+        "4s": 21,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 22,
+        "translate": 2,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 3,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/用了全新Qoder回不去了-7abd9f92-892e1577d1.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247489417&idx=1&sn=81f5668480d1c3a1bfe76d53955cc860",
+      "source_sha256": "8f6c67cb1d0b0562101921aace6baa060082748a5aec650fd2e05527b84932ba",
+      "header_sha256": "c16bfd8b9c91079cd628bb1293e6ee7b3fb815fe1541d7e7f9daf2a05cc39b82",
+      "header_bytes": 41552,
+      "label": "像素小李与居中扫描显影动画：Qoder，beyond coding",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 24,
+        "animate": 21,
+        "path": 48,
+        "rect": 7,
+        "animatetransform": 3,
+        "ellipse": 1
+      },
+      "durations": {
+        "4s": 20,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 21,
+        "translate": 2,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 3,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/豆包工作也做设计画布了-967be9ae-ba9e08e3ee.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491022&idx=1&sn=0ccea01fd18b2989578a9864d1b0afb4",
+      "source_sha256": "5947eef7897b2939e568556b1b0f7a4910c82079ad3f1ed0383e5408dd6efd89",
+      "header_sha256": "56f8bc66e41d62c6d14596225ca693804ac8a2a9423c2f52b9cc22ca23fc08ee",
+      "header_bytes": 138802,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；在豆包工作创作画布里：点选改字、分图层，再把拆出的元素拼成贴纸、卡片和徽章",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 124,
+        "animate": 93,
+        "path": 140,
+        "animatetransform": 54,
+        "rect": 27,
+        "ellipse": 1
+      },
+      "durations": {
+        "5s": 143,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 93,
+        "translate": 30,
+        "scale": 23,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 48,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/指定最新30篇-2026-10-26/飞书可能是豆包工作Work Agent之战中的最大胜负手-6fb74df0-a2c7f49987.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247489369&idx=1&sn=c307b5af60bd212d421ac6930a10b46e",
+      "source_sha256": "aec3772e918bfbe77992818e7809912417df0e5204b20ed1689688d65c9b70e9",
+      "header_sha256": "63d4608de8af11da6c5ea440bcd18b8d059663e215d32902aedc3a9096d2a8f1",
+      "header_bytes": 45076,
+      "label": null,
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 7,
+        "animatetransform": 3,
+        "animate": 3,
+        "path": 33,
+        "rect": 5,
+        "ellipse": 1
+      },
+      "durations": {
+        "2.8s": 2,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "translate": 2,
+        "opacity": 3,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 2,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/雷达-2026-10-27/我把家里的琐事，外包给蚂蚁的Personal Agent了-11d47f1e81.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491379&idx=1&sn=5a2fd8ee86f7235aa16e69ad182360e7",
+      "source_sha256": "ccf16ceef6295142a6d603c800254778f7406b107855fa8b77618edffacfa7bf",
+      "header_sha256": "e209137bb2bb21bf14bebb426a97a040078b58f0f28b954d42174c8f80f960a9",
+      "header_bytes": 157677,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；一道光走过你的一天：灵光点亮后放出光点，拖着光迹经过早上、毛毛、出门、夜里，走到哪亮到哪、打勾",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 98,
+        "animate": 112,
+        "path": 163,
+        "animatetransform": 57,
+        "circle": 40,
+        "ellipse": 2,
+        "animatemotion": 1,
+        "rect": 27
+      },
+      "durations": {
+        "5s": 166,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 61,
+        "stroke-dashoffset": 3,
+        "translate": 25,
+        "fill": 42,
+        "r": 6,
+        "scale": 31,
+        "animatemotion": 1,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 57,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/雷达-2026-10-29/WorkBuddy 上线了 LibTV，新一代AI 视频工作台来了！-78f3406897.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491413&idx=1&sn=dfb5eea4598d4f747ca262ecaebc720c",
+      "source_sha256": "d2e65589d8e9c092701c8755b62bf7c5cb4d0d8c9cb90537984f528d06a981ee",
+      "header_sha256": "23b7acc2ab6d4b4c96479047f534e40b592d23295e4465e7cf6a3e49bbc584e4",
+      "header_bytes": 111015,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；对话卡接上场记板：连接线每跑过一颗光点，场记板拍一下，吐出一格胶片（笼中猫望灯、月下水碗、家里的碗），三格逐一打勾",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 129,
+        "animate": 61,
+        "path": 96,
+        "rect": 104,
+        "animatetransform": 66,
+        "circle": 15,
+        "ellipse": 3
+      },
+      "durations": {
+        "5s": 123,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 61,
+        "translate": 31,
+        "scale": 33,
+        "rotate": 2
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 66,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/雷达-2026-11-11/RunningHub 把 Blender 搬进云电脑，治好了我的抽卡焦虑-ff7d44e538.md",
+      "article_url": null,
+      "source_sha256": "bca8dfeaf91cb82c85d19875f9d397ac26a38f19ab749ba532e212d505266d37",
+      "header_sha256": "4f31e113345fcdfe3b758cb783cd936655081b11b8eb4499d87413acb5596f7c",
+      "header_bytes": 130382,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；几个字、几张图 → 白模片场：提示词卡和三张资产图飞进中间，搭起一座立体的白模片场（地台、立柱、台阶），两个持剑的白模小人在台上对打两回合、剑一碰就迸火星，最后整座片场缩进一条横走的胶片，成片",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 148,
+        "animate": 65,
+        "animatetransform": 76,
+        "path": 157,
+        "rect": 144,
+        "circle": 20,
+        "ellipse": 3
+      },
+      "durations": {
+        "5s": 137,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 65,
+        "translate": 36,
+        "scale": 36,
+        "rotate": 4
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 92,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/雷达-2026-11-11/TRAE上线开发者个人Agent，本周免费薅！-f38638db5a.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491433&idx=1&sn=aff129b76848ed4ea6110dc096eecc0b",
+      "source_sha256": "568059cdc34ec87aee1b5c72186238a578e2b68837f9f8fa7a45171ee5aaefeb",
+      "header_sha256": "941e4b325699e4a140cdd4badf6ddb665e3f0815734b757af385f477336b8caa",
+      "header_bytes": 121709,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；方块小机器人捧着笔记本一直在敲，每蹦一下飞出一张任务窗口，五条进度条同时跑，跑满的窗口换成新界面并打勾，最后眼睛变绿、对勾气泡飞到小人身边汇报",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 187,
+        "animate": 71,
+        "animatetransform": 84,
+        "rect": 87,
+        "circle": 42,
+        "path": 78,
+        "ellipse": 2,
+        "polygon": 21
+      },
+      "durations": {
+        "5s": 151,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 71,
+        "translate": 33,
+        "scale": 50,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 84,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/雷达-2026-11-11/WorkBuddy上线自动化浏览器，能自己上网干活啦！-fdd0f2855e.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491537&idx=1&sn=c737a217ff686ac1b4a4c72c70ef6820",
+      "source_sha256": "cd04a60bc820bb5c64542f89a653e790f4822964e2f80f75e41636ac29b317b3",
+      "header_sha256": "45448d55c38d2b4efbbe8c3319e9fdf42f4f6726e1d0143bec3667e7e4df13bf",
+      "header_bytes": 159077,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；八弟拖着绿色轨迹飞进一台复古台式电脑，黑屏变白屏，在屏幕里点点点完成三项任务，键盘跟着按，最后弹出一个大绿勾",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 171,
+        "animate": 79,
+        "animatetransform": 73,
+        "path": 88,
+        "rect": 120,
+        "circle": 13,
+        "ellipse": 1
+      },
+      "durations": {
+        "4s": 148,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 75,
+        "scale": 44,
+        "translate": 27,
+        "stroke-dashoffset": 4,
+        "rotate": 2
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 73,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/雷达-2026-11-11/千问办公2.0实测：能和团队协作的Team Agent来了-02fd2ad75f.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491592&idx=1&sn=47c568e2f6a2133ea7aa357409f9db48",
+      "source_sha256": "bc18f9ad254ee585340bcdb287c297d5f5862edadb099d6eaaf4b7c122c82c92",
+      "header_sha256": "78b475c3261eb272578a5fbdaa6a07a7128b1516a94e0c9efb572a672edad2a2",
+      "header_bytes": 122694,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；八爪千问小Q 一手一个群：两个群、一张表、一份文档散在四处冒红点，章鱼千问小Q 冒出来张望，四只触手各卷住一样、甩起来排成一排托住，挨个打勾，挥手打招呼",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 200,
+        "animate": 63,
+        "animatetransform": 92,
+        "path": 89,
+        "rect": 47,
+        "circle": 28,
+        "ellipse": 6
+      },
+      "durations": {
+        "5s": 151,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 63,
+        "scale": 47,
+        "translate": 35,
+        "rotate": 10
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 106,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/雷达-2026-11-13/Seedream 5.5 的多轮编辑，稳得有点吓人-d622086b3c.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491732&idx=1&sn=dc8fe8a4dfce333be7bc883e93bbb109",
+      "source_sha256": "966236509a397e871d454069d2efe511190e0513d6538466308257013a4d23a1",
+      "header_sha256": "4ec5d896e40f6b6f046071eb9ebed3b69acd74bb5ccd643642a26a7c27c3c784",
+      "header_bytes": 210042,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；一张苹果汁主图的三幕：真字一行行排出来（小字生成）；选框连改三处——加「上新」角标、「鲜榨」换「新春」、副标题换英文（多轮编辑）；七层玻璃板横向炸开成一排再吸回合一（图层分离）",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 360,
+        "animate": 110,
+        "animatetransform": 129,
+        "ellipse": 3,
+        "circle": 33,
+        "path": 97,
+        "rect": 87
+      },
+      "durations": {
+        "8s": 235,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 110,
+        "scale": 82,
+        "translate": 39,
+        "skewY": 7,
+        "rotate": 1
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 190,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/雷达-2026-11-14/实测 Seedance 2.5 Flash 才是做 TVC 的神，3 分钟一条！-80cfbdf4d0.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491808&idx=1&sn=2c44ccfa7b075d5ae6fa0b9e3a8b5864",
+      "source_sha256": "763ba4edabba531eb289c7ebcd7d77985af7a3e2aee0657af69c31906cd82737",
+      "header_sha256": "f3cfef3395cbb83e04bd5f05a5b8cd14349c5b4ed7defb6ab0a217cae8ecdef5",
+      "header_bytes": 207348,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；一台监视器三幕：更快（Flash 3 分钟、Seedance 2.5 10 分钟）→ 更便宜（API 价格 -34%，和 Seedance 2.0 一个价）→ 多跑好几版给甲方挑",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 175,
+        "animate": 73,
+        "animatetransform": 78,
+        "path": 105,
+        "rect": 56,
+        "circle": 14,
+        "ellipse": 1
+      },
+      "durations": {
+        "8s": 147,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 73,
+        "scale": 41,
+        "translate": 32,
+        "rotate": 5
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 102,
+      "external_refs": []
+    },
+    {
+      "source": "raw/article/摸鱼小李/雷达-2026-11-16/豆包工作接入多家模型，便宜到能随便用-75ad3dc199.md",
+      "article_url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247491941&idx=1&sn=53323732bfa42c8224c7befedae15abb",
+      "source_sha256": "2f0162f244569fff5831dc00842701792f5daa800d579fdce215ab5045960968",
+      "header_sha256": "58458ecc1804c2f75980632f8cb362f4b9f3d2d6be957889b71c9208e213f8bf",
+      "header_bytes": 147296,
+      "label": "AI 时代的混子，长期摸鱼；像素文字变成粒子；豆包工作是一台游戏机，三方模型是能换着插的卡带：Kimi、GLM、DeepSeek 三盘卡带挨个跳进卡槽，屏幕从「豆包工作」依次换成 Kimi K3.1 Pro 0.95x、GLM 5.3 Flash 0.08x、DeepSeek V4.1 Flash 0.01x，三颗灯全亮、弹出对勾",
+      "viewbox": "0 0 1246 220",
+      "tags": {
+        "svg": 1,
+        "g": 154,
+        "animate": 74,
+        "animatetransform": 73,
+        "rect": 61,
+        "path": 82,
+        "ellipse": 2,
+        "circle": 10
+      },
+      "durations": {
+        "8s": 143,
+        "2.2s": 3,
+        "3.2s": 1
+      },
+      "animation_types": {
+        "opacity": 74,
+        "translate": 34,
+        "rotate": 4,
+        "scale": 35
+      },
+      "loop_values": [
+        "indefinite"
+      ],
+      "spline_count": 98,
+      "external_refs": []
+    }
+  ]
+}

@@ -22,3 +22,7 @@
 **/.DS_Store
 **/Thumbs.db
 /.local/tikhub.json
+
+# Article video assets are too large for GitHub (100MB limit); keep them local only.
+/raw/**/*.mp4
+/raw/**/*.mov
