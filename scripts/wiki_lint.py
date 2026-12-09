@@ -1,17 +1,20 @@
 #!/usr/bin/env python3
-"""知识库体检脚本（LLM Wiki Lint）。
+"""知识库体检脚本：检查记忆层和技能的体积与链接。
+
+结构：memory/ 是每次对话都读的薄记忆层；archive/ 是冷档案，平时不读，本脚本不检查；
+.agents/skills/ 是工作区安装的技能。
 
 用法：
     python scripts/wiki_lint.py
-    python scripts/wiki_lint.py --root "E:\\code\\webchat"
+    python scripts/wiki_lint.py --root "E:\\work\\note\\dream-knowledge" --today 2026-12-09
 
-退出码：存在错误时返回 1，否则返回 0。
+退出码：存在错误时返回 1，否则返回 0。警告不影响退出码。
 """
 
 from __future__ import annotations
-import json
 
 import argparse
+import datetime as dt
 import re
 import sys
 from pathlib import Path
@@ -22,160 +25,151 @@ for stream in (sys.stdout, sys.stderr):
     except (AttributeError, ValueError):
         pass
 
-FM_RE = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n?", re.S)
-LINK_RE = re.compile(r"\[\[([^\[\]]+?)\]\]")
-CODE_RE = re.compile(r"```.*?```", re.S)
+MEMORY_FILE_LIMIT = 8 * 1024        # 单个记忆文件上限（字节）
+MEMORY_TOTAL_LIMIT = 30 * 1024      # 记忆层合计上限（字节）
+SKILL_BYTES_LIMIT = 12 * 1024       # SKILL.md 字节上限
+SKILL_LINES_LIMIT = 500             # SKILL.md 行数上限（Anthropic 建议）
+DESCRIPTION_LIMIT = 300             # frontmatter description 字数上限
+NEAR_RATIO = 0.8                    # 超过上限 80% 记为「接近上限」
+
+# 已知超限、等待另开任务压缩的技能。只是暂缓，不是永久豁免：每月体检要复查。
+KNOWN_OVER_BUDGET = {
+    "wechat-article-writing": "2026-12-09",
+    "md-wechat-layout": "2026-12-09",
+    "gzh-final-check": "2026-12-09",
+}
+
+UPDATED_RE = re.compile(r"^最后更新：(\d{4}-\d{2}-\d{2})\s*$", re.M)
 LOG_LINE_RE = re.compile(r"^## \[(\d{4}-\d{2}-\d{2})\] (\S+) \| (\S.*)$")
-
-REQUIRED_FIELDS = ("title", "type", "status", "sources", "created", "updated")
-VALID_TYPES = {"source", "concept", "entity", "topic", "comparison"}
-VALID_STATUS = {"草稿", "进行中", "稳定", "待核实", "有冲突", "已过时", "已归档"}
-SPECIAL_FILES = {"index.md", "log.md"}
+MD_LINK_RE = re.compile(r"\]\(([^)\s]+)\)")
+PATH_RE = re.compile(r"`((?:archive|raw|output|memory|scripts|\.agents)/[^`]*)`")
+DESC_RE = re.compile(r"^description:\s*(.*)$", re.M)
 
 
-def parse_frontmatter(text: str):
-    match = FM_RE.match(text)
-    if not match:
-        return None, text
-    data = {}
-    for line in match.group(1).splitlines():
-        stripped = line.strip()
-        if not stripped or stripped.startswith("#") or ":" not in stripped:
+def check_memory(root: Path, today: dt.date, errors: list[str], warnings: list[str]) -> list[tuple[str, int]]:
+    memory = root / "memory"
+    sizes: list[tuple[str, int]] = []
+    if not memory.is_dir():
+        errors.append("找不到 memory/ 目录")
+        return sizes
+    files = sorted(memory.glob("*.md"))
+    if not files:
+        errors.append("memory/ 下没有 markdown 文件")
+        return sizes
+    total = 0
+    for path in files:
+        rel = path.relative_to(root).as_posix()
+        size = path.stat().st_size
+        total += size
+        sizes.append((rel, size))
+        if size > MEMORY_FILE_LIMIT:
+            errors.append(f"{rel}：{size} 字节，超过单文件上限 {MEMORY_FILE_LIMIT}，先压缩再追加")
+        elif size > MEMORY_FILE_LIMIT * NEAR_RATIO:
+            warnings.append(f"{rel}：{size} 字节，接近单文件上限 {MEMORY_FILE_LIMIT}")
+        text = path.read_text(encoding="utf-8", errors="replace")
+        if path.name == "log.md":
+            check_log(rel, text, today, warnings)
+        elif not UPDATED_RE.search("\n".join(text.splitlines()[:6])):
+            errors.append(f"{rel}：前 6 行缺少「最后更新：YYYY-MM-DD」")
+        check_links(root, path, text, errors)
+    if total > MEMORY_TOTAL_LIMIT:
+        errors.append(f"memory/ 合计 {total} 字节，超过上限 {MEMORY_TOTAL_LIMIT}")
+    elif total > MEMORY_TOTAL_LIMIT * NEAR_RATIO:
+        warnings.append(f"memory/ 合计 {total} 字节，接近上限 {MEMORY_TOTAL_LIMIT}")
+    sizes.append(("memory/ 合计", total))
+    return sizes
+
+
+def check_log(rel: str, text: str, today: dt.date, warnings: list[str]) -> None:
+    month = today.strftime("%Y-%m")
+    old = 0
+    for line in text.splitlines():
+        if not line.startswith("## "):
             continue
-        key, _, value = stripped.partition(":")
-        data[key.strip()] = value.strip()
-    return data, text[match.end():]
+        match = LOG_LINE_RE.match(line)
+        if not match:
+            warnings.append(f"{rel}：日志条目格式不规范 - {line[:60]}")
+        elif not match.group(1).startswith(month):
+            old += 1
+    if old:
+        warnings.append(f"{rel}：有 {old} 条不是本月的日志，归档到 archive/log/YYYY-MM.md")
 
 
-def parse_list(value: str):
-    value = (value or "").strip()
-    if not value:
-        return []
-    if value.startswith("[") and value.endswith("]"):
-        try:
-            items = json.loads(value)
-        except json.JSONDecodeError:
-            pass  # Existing wiki pages also use unquoted YAML flow lists.
-        else:
-            if isinstance(items, list) and all(isinstance(item, str) for item in items):
-                return items
-        value = value[1:-1]
-        return [item.strip().strip('"').strip("'") for item in value.split(",") if item.strip()]
-    return [value.strip().strip('"').strip("'")]
+def check_links(root: Path, path: Path, text: str, errors: list[str]) -> None:
+    rel = path.relative_to(root).as_posix()
+    for target in MD_LINK_RE.findall(text):
+        if "://" in target or target.startswith("#"):
+            continue
+        if not (path.parent / target.split("#")[0]).exists():
+            errors.append(f"{rel}：链接目标不存在 - {target}")
+    for target in PATH_RE.findall(text):
+        clean = target.strip()
+        if any(ch in clean for ch in "<>*") or "YYYY" in clean:
+            continue
+        if not (root / clean).exists():
+            errors.append(f"{rel}：路径不存在 - {clean}")
+
+
+def check_skills(root: Path, errors: list[str], warnings: list[str]) -> list[tuple[str, int, int]]:
+    rows: list[tuple[str, int, int]] = []
+    skills = root / ".agents" / "skills"
+    if not skills.is_dir():
+        return rows
+    for entry in sorted(skills.glob("*/SKILL.md")):
+        name = entry.parent.name
+        data = entry.read_bytes()
+        text = data.decode("utf-8-sig", errors="replace")
+        size, lines = len(data), len(text.splitlines())
+        rows.append((name, size, lines))
+        over = []
+        if size > SKILL_BYTES_LIMIT:
+            over.append(f"{size} 字节 > {SKILL_BYTES_LIMIT}")
+        if lines > SKILL_LINES_LIMIT:
+            over.append(f"{lines} 行 > {SKILL_LINES_LIMIT}")
+        if over:
+            if name in KNOWN_OVER_BUDGET:
+                warnings.append(f"{name}/SKILL.md：{'，'.join(over)}（{KNOWN_OVER_BUDGET[name]} 登记待压缩）")
+            else:
+                errors.append(f"{name}/SKILL.md：{'，'.join(over)}，细节移到 references/")
+        elif size > SKILL_BYTES_LIMIT * NEAR_RATIO:
+            warnings.append(f"{name}/SKILL.md：{size} 字节，接近上限 {SKILL_BYTES_LIMIT}")
+        desc = DESC_RE.search(text)
+        if desc and len(desc.group(1).strip()) > DESCRIPTION_LIMIT:
+            errors.append(f"{name}：description {len(desc.group(1).strip())} 字，超过 {DESCRIPTION_LIMIT}")
+        references = entry.parent / "references"
+        direct = {(entry.parent / t.split("#")[0]).resolve() for t in MD_LINK_RE.findall(text)
+                  if "://" not in t and not t.startswith("#")}
+        for ref in sorted(references.glob("*.md")) if references.is_dir() else []:
+            for target in MD_LINK_RE.findall(ref.read_text(encoding="utf-8", errors="replace")):
+                if "://" in target or target.startswith("#"):
+                    continue
+                resolved = (ref.parent / target.split("#")[0]).resolve()
+                if (resolved.suffix == ".md" and resolved.parent == references.resolve()
+                        and resolved not in direct):
+                    errors.append(f"{name}/references/{ref.name}：{target} 只能经另一个 references 文件到达，"
+                                  "SKILL.md 要直接链接它（引用只允许一层）")
+    return rows
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="知识库结构体检")
+    parser = argparse.ArgumentParser(description="记忆层与技能体检")
     parser.add_argument("--root", default=None, help="知识库根目录，默认取脚本的上级目录")
+    parser.add_argument("--today", default=None, help="按指定日期判断日志月份，格式 YYYY-MM-DD")
     args = parser.parse_args()
 
     root = Path(args.root).resolve() if args.root else Path(__file__).resolve().parents[1]
-    wiki_dir = root / "wiki"
-    if not wiki_dir.is_dir():
-        print(f"[错误] 找不到 wiki 目录：{wiki_dir}")
-        return 1
-
-    wiki_files = sorted(wiki_dir.rglob("*.md"))
-    if not wiki_files:
-        print(f"[错误] {wiki_dir} 下没有 markdown 文件")
-        return 1
-
-    by_rel_path = {}
-    by_stem: dict[str, list[str]] = {}
-    for path in wiki_files:
-        rel = path.relative_to(root).as_posix()
-        key = rel[:-3] if rel.endswith(".md") else rel
-        by_rel_path[key] = path
-        by_stem.setdefault(path.stem, []).append(key)
-
-    def resolve(target: str):
-        clean = target.strip().split("|")[0].split("#")[0].strip().strip("/")
-        if not clean:
-            return None
-        base = clean[:-3] if clean.endswith(".md") else clean
-        for candidate in (base, f"wiki/{base}"):
-            if candidate in by_rel_path:
-                return candidate
-        raw_candidate = root / (clean if clean.endswith(".md") else f"{clean}.md")
-        if raw_candidate.is_file():
-            return f"@{clean}"
-        stem = Path(base).name
-        hits = by_stem.get(stem, [])
-        if len(hits) == 1:
-            return hits[0]
-        if len(hits) > 1:
-            return f"?{stem}"
-        return None
-
+    today = dt.date.fromisoformat(args.today) if args.today else dt.date.today()
     errors: list[str] = []
     warnings: list[str] = []
-    inbound: dict[str, set[str]] = {key: set() for key in by_rel_path}
-    titles: dict[str, list[str]] = {}
 
-    for path in wiki_files:
-        rel = path.relative_to(root).as_posix()
-        key = rel[:-3]
-        text = path.read_text(encoding="utf-8", errors="replace")
-        front, body = parse_frontmatter(text)
-
-        if path.name not in SPECIAL_FILES:
-            if front is None:
-                errors.append(f"{rel}：缺少 frontmatter")
-            else:
-                for field in REQUIRED_FIELDS:
-                    if field not in front:
-                        errors.append(f"{rel}：frontmatter 缺少字段 {field}")
-                page_type = front.get("type", "").strip()
-                if page_type and page_type not in VALID_TYPES:
-                    errors.append(f"{rel}：type 取值不合法（{page_type}）")
-                status = front.get("status", "").strip()
-                if status and status not in VALID_STATUS:
-                    errors.append(f"{rel}：status 取值不合法（{status}）")
-                title = front.get("title", "").strip()
-                if title:
-                    titles.setdefault(title, []).append(rel)
-                source_items = parse_list(front.get("sources", ""))
-                if not source_items:
-                    warnings.append(f"{rel}：sources 为空，确认是否确实没有来源")
-                for item in source_items:
-                    if not (root / item).exists():
-                        errors.append(f"{rel}：sources 指向的文件不存在 - {item}")
-
-        for link in LINK_RE.findall(CODE_RE.sub("", body)):
-            target = link.strip()
-            if not target:
-                continue
-            resolved = resolve(target)
-            if resolved is None:
-                errors.append(f"{rel}：链接无法解析 - [[{target}]]")
-            elif resolved.startswith("?"):
-                warnings.append(f"{rel}：链接名称不唯一 - [[{target}]]")
-            elif not resolved.startswith("@"):
-                inbound.setdefault(resolved, set()).add(key)
-
-    for title, rels in sorted(titles.items()):
-        if len(rels) > 1:
-            errors.append(f"标题重复（{title}）：{', '.join(rels)}")
-
-    for key in by_rel_path:
-        if f"{Path(key).name}.md" in SPECIAL_FILES:
-            continue
-        if not inbound.get(key):
-            warnings.append(f"{key}.md：没有任何页面链接到它（孤页）")
-
-    log_path = wiki_dir / "log.md"
-    if log_path.is_file():
-        entries = 0
-        for line in log_path.read_text(encoding="utf-8", errors="replace").splitlines():
-            if line.startswith("## "):
-                entries += 1
-                if not LOG_LINE_RE.match(line):
-                    warnings.append(f"wiki/log.md：日志条目格式不规范 - {line[:60]}")
-        if entries == 0:
-            warnings.append("wiki/log.md：还没有日志条目")
+    sizes = check_memory(root, today, errors, warnings)
+    skills = check_skills(root, errors, warnings)
 
     print(f"知识库体检：{root}")
-    print(f"页面数：{len(by_rel_path)}")
+    for rel, size in sizes:
+        print(f"  {rel}：{size} 字节")
+    for name, size, lines in skills:
+        print(f"  skill {name}：{size} 字节 / {lines} 行")
     print()
     if errors:
         print(f"[错误] {len(errors)} 项")
@@ -187,8 +181,6 @@ def main() -> int:
         for item in warnings:
             print(f"  - {item}")
         print()
-    if not errors and not warnings:
-        print("未发现问题。")
     print("结果：" + ("有错误，需要处理" if errors else "通过，仅有警告" if warnings else "通过"))
     return 1 if errors else 0
 

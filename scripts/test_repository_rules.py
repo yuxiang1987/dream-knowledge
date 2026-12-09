@@ -19,7 +19,7 @@ class RepositoryRulesTest(unittest.TestCase):
             "知识库文件提交到 `https://github.com/yuxiang1987/dream-knowledge.git`",
             "公众号 Skill 优化文件提交到 `https://github.com/yuxiang1987/dream-skills.git`",
             "提交记录必须清楚说明本次改动内容",
-            "`wiki/log.md`",
+            "`memory/log.md`",
             "提交或推送失败时，必须如实告知用户",
         ):
             with self.subTest(requirement=requirement):
@@ -37,6 +37,23 @@ class RepositoryRulesTest(unittest.TestCase):
         ):
             with self.subTest(requirement=requirement):
                 self.assertIn(requirement, rule)
+
+
+    def test_thin_memory_structure_rules(self):
+        root = Path(__file__).resolve().parents[1]
+        text = (root / "AGENTS.md").read_text(encoding="utf-8-sig")
+        for requirement in (
+            "先读 `memory/` 下全部文件",
+            "不读 `archive/wiki/index.md`",
+            "改写而不是追加",
+            "模型不看这条也会这么做吗",
+            "`references/changelog.md`",
+            "scripts/monthly_checkup.md",
+        ):
+            with self.subTest(requirement=requirement):
+                self.assertIn(requirement, text)
+        self.assertTrue((root / "scripts/monthly_checkup.md").is_file())
+        self.assertFalse((root / "wiki").exists(), "旧 wiki/ 应整体移入 archive/wiki/")
 
 
 if __name__ == "__main__":
