@@ -2,6 +2,11 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-10] benchmark-radar | 雷达日报 9 号采 11 篇并完成增量入库
+
+- 跑一轮 `ingest.py daily --limit 5`：路人甲TM 2、摸鱼小李 2、小林coding 2、卡尔的AI沃茨 1、苍何 0、沉默王二 2、洛洛AI说 1、郭震AI 1、西羊石AI视频 0（共 11 篇，互动 10 有效 / 1 空值未重试）；产物在 `output/ai-wechat-methodology/雷达-2026-12-10/`。
+- 按 `gzh-benchmark-deconstruct` 默认增量路径完成 11 篇深拆建 source 页（0 排除、0 复用），向 `archive/wiki/topics/AI写作案例库.md` 补 10 张案例卡（角度与步骤留空），更新 7 个作者页、`archive/wiki/index.md`、`archive/wiki/log.md` 与 `memory/选题池.md`。
+
 ## [2026-12-09] refactor | 知识库改为「薄记忆 + 冷档案」
 
 - 原 `wiki/`、`templates/` 整体移到 `archive/`；23 个一次性脚本移到 `archive/scripts/`（21 个写死 wiki 路径，2 个重构前就已失败的历史产物测试）；新建 `memory/` 五个状态文件；视频素材加入 Git 忽略。

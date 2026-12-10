@@ -1,0 +1,179 @@
+{
+  "acquired_at": "2026-12-10T09:33:17+08:00",
+  "accounts": [
+    {
+      "account": "路人甲TM",
+      "username": "gh_d516081071ec",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/lurenjiaTM/雷达-2026-12-10",
+      "added_articles": [
+        {
+          "id": "2247525503:1",
+          "title": "一杯奶茶钱，拍完一条45秒高清短片？实测阿里HappyWan",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525503&idx=1&sn=4123bd5be49d05a89b36f3cfa6c470e9",
+          "published": "2026-12-09 17:15",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-10/一杯奶茶钱，拍完一条45秒高清短片？实测阿里HappyWan-d930fc3593.md"
+        },
+        {
+          "id": "2247525498:1",
+          "title": "我不是在做梦吧！开源Vidu S3，能让黄仁勋跳舞、薛甄珠卖丝巾，数字人活人感拉满了",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525498&idx=1&sn=47c2c4a5be0fe1f0496715b841ab0c29",
+          "published": "2026-12-09 11:35",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-10/我不是在做梦吧！开源Vidu S3，能让黄仁勋跳舞、薛甄珠卖丝巾，数字人活人感拉满了-207caafd5b.md"
+        }
+      ]
+    },
+    {
+      "account": "摸鱼小李",
+      "username": "gh_3923025946c5",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/摸鱼小李/雷达-2026-12-10",
+      "added_articles": [
+        {
+          "id": "2247492480:1",
+          "title": "字节的即梦，接入了阿里的新模型 HappyWan",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492480&idx=1&sn=c04ffd88c1827958570b0ddd27b4f994",
+          "published": "2026-12-08 21:16",
+          "raw_path": "raw/article/摸鱼小李/雷达-2026-12-10/字节的即梦，接入了阿里的新模型 HappyWan-78ef59b330.md"
+        },
+        {
+          "id": "2247492465:1",
+          "title": "阿里 HappyWan 模型实测，惊喜远不止45秒视频直出",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492465&idx=1&sn=74f0df887f04d7caf7df01e5f0469971",
+          "published": "2026-12-08 10:08",
+          "raw_path": "raw/article/摸鱼小李/雷达-2026-12-10/阿里 HappyWan 模型实测，惊喜远不止45秒视频直出-55fcf5fb5d.md"
+        }
+      ]
+    },
+    {
+      "account": "小林coding",
+      "username": "gh_fc46cf2353fc",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/小林coding/雷达-2026-12-10",
+      "added_articles": [
+        {
+          "id": "2247567125:1",
+          "title": "绝，我发现WorkBuddy + Buddy 应用，才是真正的完全体！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567125&idx=1&sn=7bf5844006d94ac02c44f6528320bbb9",
+          "published": "2026-12-09 22:46",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-10/绝，我发现WorkBuddy + Buddy 应用，才是真正的完全体！-d90654d4aa.md"
+        },
+        {
+          "id": "2247567117:1",
+          "title": "破防了！播放量暴涨却掉粉，我用腾讯这个Agent挖出了扎心真相...",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567117&idx=1&sn=9f5e2766f24c7c28d24367327b9e8715",
+          "published": "2026-12-09 16:42",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-10/破防了！播放量暴涨却掉粉，我用腾讯这个Agent挖出了扎心真相-e5b3d03bc8.md"
+        }
+      ]
+    },
+    {
+      "account": "卡尔的AI沃茨",
+      "username": "gh_1421d5e48ca9",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/卡尔的AI沃茨/雷达-2026-12-10",
+      "added_articles": [
+        {
+          "id": "2247514532:1",
+          "title": "AI视频终于迎来直出45秒的高光时刻，10大场景实测HappyWan",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514532&idx=1&sn=26887c2c3610ca104275ef88de59a850",
+          "published": "2026-12-08 19:32",
+          "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-10/AI视频终于迎来直出45秒的高光时刻，10大场景实测HappyWan-f25904396e.md"
+        }
+      ]
+    },
+    {
+      "account": "苍何",
+      "username": "gh_fdb597c42fa4",
+      "fetched": 5,
+      "added": 0,
+      "skipped_existing": 5,
+      "failed": 0,
+      "directory": "raw/article/苍何/雷达-2026-12-10",
+      "added_articles": []
+    },
+    {
+      "account": "沉默王二",
+      "username": "gh_f0ee5948865f",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/chenmowanger/雷达-2026-12-10",
+      "added_articles": [
+        {
+          "id": "2247552645:1",
+          "title": "刚刚，Gemini 上线 Nano Banana 3，太带劲了。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552645&idx=1&sn=3ee60a800c030ab3d0880183947291c6",
+          "published": "2026-12-09 14:03",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-12-10/刚刚，Gemini 上线 Nano Banana 3，太带劲了。-34e5fbe28b.md"
+        },
+        {
+          "id": "2247552575:1",
+          "title": "官方点名，Gemini 的 4 个神级 Skill。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552575&idx=1&sn=8a21e69e0d1d8b54ec18034c45f4c2bf",
+          "published": "2026-12-08 15:12",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-12-10/官方点名，Gemini 的 4 个神级 Skill。-f0ebe159f5.md"
+        }
+      ]
+    },
+    {
+      "account": "洛洛AI说",
+      "username": "gh_426cd27710df",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/洛洛AI说/雷达-2026-12-10",
+      "added_articles": [
+        {
+          "id": "2247489997:1",
+          "title": "拍电影和广告大片，敢跟 Seedance 2.5 过招？阿里视频模型低至每秒 9 分钱",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzY0MDM2MTExNQ%3D%3D&mid=2247489997&idx=1&sn=24311048fd1668b88cb8969cd2df8364",
+          "published": "2026-12-08 10:11",
+          "raw_path": "raw/article/洛洛AI说/雷达-2026-12-10/拍电影和广告大片，敢跟 Seedance 2.5 过招？阿里视频模型低至每秒 9 分钱-9f3b661c50.md"
+        }
+      ]
+    },
+    {
+      "account": "郭震AI",
+      "username": "gh_ce69fa698e90",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/郭震AI/雷达-2026-12-10",
+      "added_articles": [
+        {
+          "id": "2247526925:1",
+          "title": "阿里发布最新视频模型，我在LibTV 实测了 10 条视频，达到了 Seedance 2.5 水准！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526925&idx=1&sn=27faa434beebd948f30e6516bfd5b15b",
+          "published": "2026-12-08 20:38",
+          "raw_path": "raw/article/郭震AI/雷达-2026-12-10/阿里发布最新视频模型，我在LibTV 实测了 10 条视频，达到了 Seedance 2.5 水准！-77319b3047.md"
+        }
+      ]
+    },
+    {
+      "account": "西羊石AI视频",
+      "username": "gh_f5c1e588b297",
+      "fetched": 5,
+      "added": 0,
+      "skipped_existing": 5,
+      "failed": 0,
+      "directory": "raw/article/西羊石AI视频/雷达-2026-12-10",
+      "added_articles": []
+    }
+  ]
+}

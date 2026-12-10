@@ -1,5 +1,11 @@
 # 操作日志
 
+## [2026-12-10] benchmark-analysis | 雷达日报 9 号采集 11 篇增量拆解与筛选登记（7 号有新增、2 号 0 新增）
+
+- 操作：在知识库根目录运行 `python .agents/skills/gzh-benchmark-radar/scripts/ingest.py --root . daily --accounts .agents/skills/gzh-benchmark-radar/references/accounts.example.json --limit 5`（付费接口单次执行，无重试），扫 9 号共新增 11 篇（路人甲TM 2、摸鱼小李 2、小林coding 2、卡尔的AI沃茨 1、苍何 0、沉默王二 2、洛洛AI说 1、郭震AI 1、西羊石AI视频 0），已存在跳过 34 篇，正文采集 11/11 成功，互动统计 11 篇返回有效数值 10 篇、空值 1 篇（摸鱼小李 `2247492465:1` `read_num: null`，未重试）。
+- 入库与筛选：11 篇全部完成覆盖——按 `gzh-benchmark-deconstruct` 默认增量路径逐篇通读可提取正文后深拆新建 11 个 `archive/wiki/sources/` 页（含主问题、读者、逐项证据身份、标题兑现、结构、案例、两处以上可逐字定位锚点、限制、可迁移动作、待测方向与商业披露；0 篇题材排除、0 篇同作品再发复用）；[[topics/AI写作案例库]] 新增 10 张原作者案例设计参考卡（测试角度与步骤留空待人填；补入自动规则漏列的路人甲TM Vidu S3、摸鱼小李 HappyWan 五案例、小林coding WorkBuddy+Buddy 应用、洛洛AI说 HappyWan 四场景与郭震AI HappyWan 十场景共 5 篇；摸鱼小李《字节的即梦，接入了阿里的新模型 HappyWan》为多模型聚合发布解读无实测设计故不立卡）。
+- 数据与索引：生成 `output/ai-wechat-methodology/雷达-2026-12-10/coverage.json`、`test_coverage.py`，更新 `report.json`（移除本批已覆盖的 11 篇，留存 16 篇既有历史未建来源页条目）与 `雷达简报-2026-12-10.md`（标为 `稳定`）；同步更新 7 个有新增账号作者页、`archive/wiki/index.md`（656 页知识页、688 篇 raw Markdown）、本日志与 `memory/选题池.md`、`memory/log.md`，运行 `wiki_lint.py` 与 `test_coverage.py` 验证通过。
+
 ## [2026-12-08] benchmark-analysis | 雷达日报 9 号采集 14 篇增量拆解与筛选登记
 
 - 操作：运行 `python .agents/skills/gzh-benchmark-radar/scripts/ingest.py --root . daily --accounts .agents/skills/gzh-benchmark-radar/references/accounts.example.json --limit 5`（付费接口单次执行，无重试），扫 9 号共新增 14 篇（路人甲TM 3、摸鱼小李 0、小林coding 3、卡尔的AI沃茨 2、苍何 2、沉默王二 1、洛洛AI说 1、郭震AI 1、西羊石AI视频 1），已存在跳过 31 篇，正文与互动统计 14/14 全部成功（0 失败）。

@@ -1,0 +1,72 @@
+[
+  {
+    "account": "路人甲TM",
+    "n": 2,
+    "median": 7232,
+    "min": 5660,
+    "max": 8805,
+    "median_like": 136,
+    "median_share": 731,
+    "median_comment": 16
+  },
+  {
+    "account": "摸鱼小李",
+    "n": 1,
+    "median": 8674,
+    "min": 8674,
+    "max": 8674,
+    "median_like": 68,
+    "median_share": 198,
+    "median_comment": 23
+  },
+  {
+    "account": "小林coding",
+    "n": 2,
+    "median": 8036,
+    "min": 4255,
+    "max": 11818,
+    "median_like": 23,
+    "median_share": 157,
+    "median_comment": 7
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "n": 1,
+    "median": 11250,
+    "min": 11250,
+    "max": 11250,
+    "median_like": 245,
+    "median_share": 1083,
+    "median_comment": 38
+  },
+  {
+    "account": "沉默王二",
+    "n": 2,
+    "median": 10538,
+    "min": 8260,
+    "max": 12816,
+    "median_like": 72,
+    "median_share": 859,
+    "median_comment": 19
+  },
+  {
+    "account": "洛洛AI说",
+    "n": 1,
+    "median": 3441,
+    "min": 3441,
+    "max": 3441,
+    "median_like": 106,
+    "median_share": 147,
+    "median_comment": 22
+  },
+  {
+    "account": "郭震AI",
+    "n": 1,
+    "median": 1265,
+    "min": 1265,
+    "max": 1265,
+    "median_like": 22,
+    "median_share": 108,
+    "median_comment": 7
+  }
+]

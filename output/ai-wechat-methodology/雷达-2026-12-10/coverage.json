@@ -1,0 +1,240 @@
+[
+  {
+    "account": "路人甲TM",
+    "id": "2247525503:1",
+    "title": "一杯奶茶钱，拍完一条45秒高清短片？实测阿里HappyWan",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525503&idx=1&sn=4123bd5be49d05a89b36f3cfa6c470e9",
+    "published": "2026-12-09 17:15",
+    "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-10/一杯奶茶钱，拍完一条45秒高清短片？实测阿里HappyWan-d930fc3593.md",
+    "raw_sha256": "bfe34a667487eb747c448aa6b0b9abab4fb7c8766040a9caa1a5d16178bce08b",
+    "body_sha256": "d930fc359334eefdd241c1597ae94623890f929d2f8456b929d8f9d6b1bed86b",
+    "disposition": "deep",
+    "reason": "作者实测 HappyWan 45s 5 语种口播（指出年轻女声与四川话缺陷）、青柑茶三模型盲测（稳住罐身字样）、28s 试镜（动作晚于台词）与 15 素材换装，阅读 5660（0.78×）。",
+    "anchors": [
+      "我给模型喂了一张播客场景图当首帧，配一张45岁女性的半身三视图锁定人设，要求她在45秒内自然聊天，连续切换普通话、英语、日语、韩语和四川话，最后介绍模型并引导互动。",
+      "画面里是四十多岁的女性对着近距离播客麦说话，直出人声却是偏年轻的模板女声，和年龄感、空间感贴合度不够。我专门重跑了一条反复强调45岁声线，出来的还是同一个音色。",
+      "最明显的是动作和台词的节奏会脱节，提示词要求边后靠边说话，成片里她却经常先把台词说完，停一拍再慢慢往后靠；遇到偏内敛的心理戏，演绎还是略显外放，离真正有分寸感的演技还有距离。",
+      "哪怕是效果更好的Prime版，480P、720P和1080P也分别只要0.45元、0.9元和1.8元一秒，而且在视频编辑模式里，Prime版的输入价格还要比输出再低40%。"
+    ],
+    "source_path": "archive/wiki/sources/路人甲TM_HappyWan45秒口播商拍与15素材换装实测.md",
+    "author_path": "archive/wiki/topics/路人甲TM文章经营全景.md",
+    "case_card": "案例：HappyWan 45s 5 语种口播、青柑茶 TVC 三模型盲测、28s 三年龄试镜与 15 素材中环换装（路人甲TM，2026-12-09）"
+  },
+  {
+    "account": "路人甲TM",
+    "id": "2247525498:1",
+    "title": "我不是在做梦吧！开源Vidu S3，能让黄仁勋跳舞、薛甄珠卖丝巾，数字人活人感拉满了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525498&idx=1&sn=47c2c4a5be0fe1f0496715b841ab0c29",
+    "published": "2026-12-09 11:35",
+    "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-10/我不是在做梦吧！开源Vidu S3，能让黄仁勋跳舞、薛甄珠卖丝巾，数字人活人感拉满了-207caafd5b.md",
+    "raw_sha256": "3d9d152a8901890e6685cb0847382f504148732a8fcdd99c353e9917e4b3e075",
+    "body_sha256": "207caafd5bd729ccd49e771d9b87bbe1d809a743c6f666fcd11dc5f999d6c97f",
+    "disposition": "deep",
+    "reason": "作者实测开源 Vidu S3 实时数字人（老黄/小雅/薛甄珠模拟直播 2h/口播音色 AI 感）与灭霸 7 项实时编辑并附 GitHub/HF 链接，阅读 8805（1.22×）。",
+    "anchors": [
+      "不光是活人感、实时编辑这些能力，我觉得更关键的一点：这次它是开源放出的。 以前很多实时数字人模型，只能乖乖调用平台接口，能玩什么、怎么改，都要看官方给不给权限。",
+      "而且那天我可是和薛甄珠前前后后聊了两个小时一点都没有脱节的情况。",
+      "当我看到了它给我的视频。对我冲击有点大，除去音色有AI感不说，单说这个质感，我很意外的，相当的意外。",
+      "HeyGen支持半身全身，官方标称1080p，首帧时间中位数不到300毫秒。Tavus在表情、倾听神态、情绪控制做得精细，标称1080p、40帧，渲染时延134毫秒，同样不等于完整交互链路的耗时。"
+    ],
+    "source_path": "archive/wiki/sources/路人甲TM_开源ViduS3实时数字人直播与实时编辑实测.md",
+    "author_path": "archive/wiki/topics/路人甲TM文章经营全景.md",
+    "case_card": "案例：开源 Vidu S3 实时数字人 2 小时带货互动模拟与灭霸 7 项实时编辑（路人甲TM，2026-12-09）"
+  },
+  {
+    "account": "摸鱼小李",
+    "id": "2247492480:1",
+    "title": "字节的即梦，接入了阿里的新模型 HappyWan",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492480&idx=1&sn=c04ffd88c1827958570b0ddd27b4f994",
+    "published": "2026-12-08 21:16",
+    "raw_path": "raw/article/摸鱼小李/雷达-2026-12-10/字节的即梦，接入了阿里的新模型 HappyWan-78ef59b330.md",
+    "raw_sha256": "e7e1b34ee532e489686a331e3297a5cedea19b1085d1b382b5bb024c8971fcf0",
+    "body_sha256": "78ef59b330c2c191b65cbf082c141ad5ff878bea4980c1dfc56172b12f275c23",
+    "disposition": "deep",
+    "reason": "围绕即梦接入 HappyWan/Vidu Q4/PixVerse 的发布解读兼多模型协作观点，含自制 1 条消息宣传片但无测试设计、提示词与消耗明细，故深拆但不立实测案例卡，阅读 8674。",
+    "anchors": [
+      "不过写之前，我决定先在即梦里用 HappyWan，给这条消息做个宣传片，哈哈哈。",
+      "无需跨平台，素材、灵感和工作流始终保持连贯。翻译成创作者听得懂的话，就是三件事：",
+      "把视线再拉远一点，这次开放对行业的意义在于：竞争的重心变了，从“谁的模型最强”，变成了“谁能把好模型都用起来”。",
+      "而这里面最大的受益者，还是是创作者：不用再当素材搬运工，也不用再“游牧式充值”，可以把心思都放在创作上"
+    ],
+    "source_path": "archive/wiki/sources/摸鱼小李_即梦接入HappyWan多模型工作流解读.md",
+    "author_path": "archive/wiki/topics/摸鱼小李文章写法拆解.md",
+    "case_card": null
+  },
+  {
+    "account": "摸鱼小李",
+    "id": "2247492465:1",
+    "title": "阿里 HappyWan 模型实测，惊喜远不止45秒视频直出",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492465&idx=1&sn=74f0df887f04d7caf7df01e5f0469971",
+    "published": "2026-12-08 10:08",
+    "raw_path": "raw/article/摸鱼小李/雷达-2026-12-10/阿里 HappyWan 模型实测，惊喜远不止45秒视频直出-55fcf5fb5d.md",
+    "raw_sha256": "b82e7ad53a78d63c8a720ea293d39f850e2173dac01faae9c225028b7bb271da",
+    "body_sha256": "55fcf5fb5d309b032c1cb62d396395eb66493c92841994bb69ef367b45d99d51",
+    "disposition": "deep",
+    "reason": "作者内测 HappyWan 连跑 5 支长片并公开 4 组 63–86 行完整时间码分镜提示词及 API 价格表，本轮互动统计返回空值（read_num: null，未重试）。",
+    "anchors": [
+      "HappyWan 是阿里新发的视频模型，由 HappyHorse 和 Wan 两条线合并而来。",
+      "不过视频编辑的输入价格要比输出价格低40%",
+      "这是一条完整的45秒商业大片级宣传短片，严格按时间码从00:00演到00:45，每个镜头只占它标注的时长。",
+      "七种语言（普通话、日语、英语、韩语、西班牙语、法语、葡萄牙语）按96BPM（每小节4拍精准2.5秒）、C大调阳光独立流行电影歌曲节拍清晰接力演唱"
+    ],
+    "source_path": "archive/wiki/sources/摸鱼小李_HappyWan45秒长叙事五案例与完整分镜提示词实测.md",
+    "author_path": "archive/wiki/topics/摸鱼小李文章写法拆解.md",
+    "case_card": "案例：HappyWan 45s 极长分镜五案例（顾清禾 TVC、武侠孤城门、双反转文戏与 7 语种 96 BPM 接力唱）（摸鱼小李，2026-12-08）"
+  },
+  {
+    "account": "小林coding",
+    "id": "2247567125:1",
+    "title": "绝，我发现WorkBuddy + Buddy 应用，才是真正的完全体！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567125&idx=1&sn=7bf5844006d94ac02c44f6528320bbb9",
+    "published": "2026-12-09 22:46",
+    "raw_path": "raw/article/小林coding/雷达-2026-12-10/绝，我发现WorkBuddy + Buddy 应用，才是真正的完全体！-d90654d4aa.md",
+    "raw_sha256": "5a33e38bb4aab1ccbe625ba11f4c51d2608caf267b7f8789b4532238ed31de5f",
+    "body_sha256": "d90654d4aaa53a83015985bc3a4c26a727e0dc64fadabaf162dfaa2a28e3b767",
+    "disposition": "deep",
+    "reason": "作者在 WorkBuddy 切换 TapNow、Flova 与 WorkRally 完成萌宠翻唱与 30s 3D 动画并区分端内调度限免与第三方积分，阅读 4255（0.53×）。",
+    "anchors": [
+      "打开 WorkBuddy PC 客户端，在左上角「发现应用」里藏着一排「Buddy 应用」，覆盖了内容创作、法律、金融这些垂直方向。",
+      "所以这第一个视频，我干脆把这两个应用组合在一起用：先拿 TapNow 定角色，再切 Flova 出 21 秒成片，最后切回 TapNow 做封面，三步刚好跑通一条完整工作流。",
+      "这里要提醒一下，Flova 是一个AI视频生成平台，用它来做视频，是需要积分的，所以你得提前在 Flova 里订阅好套餐。",
+      "因为目前 Hy4 flash 在 WorkBuddy 端内限免已经延期至 12 月 31 日，所以这一轮跑下来，WorkBuddy 端内消耗直接是 0。"
+    ],
+    "source_path": "archive/wiki/sources/小林WorkBuddy搭配Buddy应用宠物短视频全流程实测文章拆解.md",
+    "author_path": "archive/wiki/topics/小林coding文章写法拆解.md",
+    "case_card": "案例：WorkBuddy 切换 Buddy 应用（TapNow + Flova + WorkRally）制作萌宠翻唱与 3D 动画全流程（小林coding，2026-12-09）"
+  },
+  {
+    "account": "小林coding",
+    "id": "2247567117:1",
+    "title": "破防了！播放量暴涨却掉粉，我用腾讯这个Agent挖出了扎心真相...",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567117&idx=1&sn=9f5e2766f24c7c28d24367327b9e8715",
+    "published": "2026-12-09 16:42",
+    "raw_path": "raw/article/小林coding/雷达-2026-12-10/破防了！播放量暴涨却掉粉，我用腾讯这个Agent挖出了扎心真相-e5b3d03bc8.md",
+    "raw_sha256": "4041323f2c98a28c1e8e849cbd7c20fff5ceb456ec121f3841b9b779168f6310",
+    "body_sha256": "e5b3d03bc8cb89267bf921e800cc06eb10b707b72792df2eed6adf07a28ff5c2",
+    "disposition": "deep",
+    "reason": "作者实测网页版腾讯灯塔 AI 跑 B 站 3 张导出表，完成看板、大屏 AI 拾取、暴涨/掉粉归因、证据边界核验及自定义互动率技能空白对话复验，阅读 11818（1.47×）。",
+    "anchors": [
+      "上传了三张B 站创作中心导出来的表格，分别是稿件明细、每日数据和流量来源，时间从 10 月 1 日到 12 月 3 日，刚好覆盖黄仁勋那波风波。",
+      "136 万人围观辞职那期，最后只留下了 2098 个粉丝。17 万人看这期教程，却留下了 1999 个粉丝。",
+      "11 月比 10 月多出 259 万播放，而三期热点加起来就有 270.5 万，比总增量还要多。",
+      "现有数据只能证明时间对得上、取关量异常，但证明不了取关的人是不是看了那期视频才走的，真要坐实，得去 B 站后台看这两天流失粉丝的关注时长。",
+      "灯塔 AI 按新定义算出 16 期整体互动率是 9.89%，还顺手补了一句，算上弹幕会是 10.67%。"
+    ],
+    "source_path": "archive/wiki/sources/小林腾讯灯塔AI运营看板与掉粉归因实测文章拆解.md",
+    "author_path": "archive/wiki/topics/小林coding文章写法拆解.md",
+    "case_card": "案例：腾讯灯塔 AI 上传三表做运营看板、大屏 AI 拾取、暴涨掉粉归因与自定义口径技能复验（小林coding，2026-12-09）"
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "id": "2247514532:1",
+    "title": "AI视频终于迎来直出45秒的高光时刻，10大场景实测HappyWan",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514532&idx=1&sn=26887c2c3610ca104275ef88de59a850",
+    "published": "2026-12-08 19:32",
+    "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-10/AI视频终于迎来直出45秒的高光时刻，10大场景实测HappyWan-f25904396e.md",
+    "raw_sha256": "ee2dbf101b0789a15359bacf4d5e845e4669e806f9e2f2db7efdbe31ab690edd",
+    "body_sha256": "f25904396e0a1fc1134bd25a555c4065d1b311cb591101493dcb5b043bb56c5a",
+    "disposition": "deep",
+    "reason": "作者在 LibTV 跑 HappyWan 10 场景并用 happywan-video-prompt 优化 V1→V2 省 1000+ 积分且开源 AI Film Director Skill，阅读 11250。",
+    "anchors": [
+      "重点是从城堡航拍远景、人物正反打吵架，到近身推搡、钱袋脱手、最后剧情反转，这整整45秒，只抽了两次卡。",
+      "当然，咱测评向来有一说一，不光挑好听的讲。这条片子也是有瑕疵的。戴眼镜的接应者第一次在车窗边冒头的时候，两辆车的前后位置关系其实还没交代顺，他出场稍微显得有点突兀。",
+      "前面提过，HappyWan官方最多支持70个全模态参考，数字看着确实唬人。但我这十条片子，开篇45秒古堡电影用了11张图，海洋异世界用了5张，怪诞超市4张，干炒牛河3张，楼上有人还是3张。",
+      "按照Skill的建议，我们把30到45秒从4个镜头拆成了6个，把那句台词单独放到一个稳定的近景里说，推搡和钱袋脱手挪到后面的无台词镜头，动作和对白彻底错开。",
+      "V1版本里，女译者往城门跑的时候，刚才还在桥面平台上的骑士和马匹凭空蒸发了。改完指令的V2普通版里，后方桥面上的人和马稳稳当当全留在画面里，前后场面接得严丝合缝，画质肉眼也没看出明显缩水，还直接少花了1000多积分。"
+    ],
+    "source_path": "archive/wiki/sources/卡尔HappyWan十场景实测与LibTV副导演Skill优化文章拆解.md",
+    "author_path": "archive/wiki/topics/卡尔的AI沃茨文章写法拆解.md",
+    "case_card": "案例：HappyWan 十场景实测与 LibTV 副导演 Skill（happywan-video-prompt）V1→V2 拆镜降档省千分复盘（卡尔的AI沃茨，2026-12-08）"
+  },
+  {
+    "account": "沉默王二",
+    "id": "2247552645:1",
+    "title": "刚刚，Gemini 上线 Nano Banana 3，太带劲了。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552645&idx=1&sn=3ee60a800c030ab3d0880183947291c6",
+    "published": "2026-12-09 14:03",
+    "raw_path": "raw/article/chenmowanger/雷达-2026-12-10/刚刚，Gemini 上线 Nano Banana 3，太带劲了。-34e5fbe28b.md",
+    "raw_sha256": "33622d20169736964894506a7a884fe1b9ef20a44a3083ae324d7eb3ac4f6715",
+    "body_sha256": "34e5fbe28b2db3740ef24b4c918276b21b73e12b0b8c5ba0b5d84f1252ff425a",
+    "disposition": "deep",
+    "reason": "作者在 Antigravity 测 Nano Banana 3 五组任务并跑 Pillow/热力图/像素误差定量校验，同时拆解 Model Card 与 Vision Banana 论文，阅读 8260（0.78×）。",
+    "anchors": [
+      "这次主要升级了三项能力，第一个是对象隔离，点选局部就可以修改；第二个是图层拆分；第三个是原生的透明背景。",
+      "就我自己的使用体感上来说，Neon 的文本能力是在下降的，我不知道大家有没有这种感觉？假如 Opus 5.5 是 99 分，一开始的 Neon 我能给到 90 分，现在我只敢给到 75 分。",
+      "我用 Pillow 检查了一下，图片确实是带透明通道的 RGBA 格式。其中 47.9% 的像素完全透明，外圈的阴影里还有 17.5% 的像素是半透明的过渡。",
+      "连续改了两轮之后，墙上的海报还有 98.18% 的像素保持不变，左边的百叶窗是 100.00%。",
+      "拆完之后再和原图比对，平均每个像素的误差只有 4.86（像素值的范围是 0 到 255），各层的位置也完全对得上。",
+      "图像输出的价格是每百万 Token 30 刀，折算下来，1K 的图片大约 0.0336 刀一张，比上一代 Nano Banana 2 便宜了一半，还多了 8K 档位。"
+    ],
+    "source_path": "archive/wiki/sources/沉默王二NanoBanana3多轮编辑图层拆分与原理实测文章拆解.md",
+    "author_path": "archive/wiki/topics/沉默王二文章写法拆解.md",
+    "case_card": "案例：Nano Banana 3 Antigravity 生图 Sub-agent 五项实测与 Pillow 像素定量校验（沉默王二，2026-12-09）"
+  },
+  {
+    "account": "沉默王二",
+    "id": "2247552575:1",
+    "title": "官方点名，Gemini 的 4 个神级 Skill。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552575&idx=1&sn=8a21e69e0d1d8b54ec18034c45f4c2bf",
+    "published": "2026-12-08 15:12",
+    "raw_path": "raw/article/chenmowanger/雷达-2026-12-10/官方点名，Gemini 的 4 个神级 Skill。-f0ebe159f5.md",
+    "raw_sha256": "0e2d41e79b380d97fd55ce6a023703484608befc98de67a4ca4d0d852c3f034a",
+    "body_sha256": "f0ebe159f592c3d0660402f99e2e15a2b50b48690c02272016774b1b90365632",
+    "disposition": "deep",
+    "reason": "作者隐式同题 A/B 实测 Google 4 个官方 Skill，量化耗时/非缓存 Token 翻倍代价并跑 legacy-scan 扫描与取舍排序，阅读 12816（1.22×）。",
+    "anchors": [
+      "我选了三个风格完全不同的页面，都要求只用 HTML、CSS 和 JavaScript，提示词里也不提 Skill 的名字。",
+      "最后的报告收集了 61 条官方一手链接（没装的是 46 条），还发现了一处文档矛盾，Antigravity 文档给 Gemini 4 Neon 标的是 512K 上下文窗口，API 文档标的却是 1M。没装的那组没有发现这个问题。",
+      "没装 Skill 跑了 8 分多钟，消耗约 20 万非缓存 Token；装了之后跑了将近 14 分钟，消耗了约 28 万。所以简单的事实查询还是不要用，官方也是这么建议的。",
+      "用官方的 legacy-scan 命令一扫，没装的那组还是被扫出 1 处过时写法，它在实现点击弹窗外部关闭时，没有先检测浏览器是否支持原生的 closedBy 属性。",
+      "代价同样是更慢。我这组任务的耗时从 3 分半延长到 8 分钟左右，非缓存 Token 从约 8.5 万涨到约 18 万。",
+      "没装 Skill 的那组搜了 9 次网页，也选对了新包和模型，但还在用旧的对话写法，自己拼接历史消息。装了 Skill 的那组直接查了 27 次官方文档，用上了新一代的 Interactions API，对话上下文交给服务端保存，依赖版本也锁定了。"
+    ],
+    "source_path": "archive/wiki/sources/沉默王二Gemini四大官方Skill同题对照实测文章拆解.md",
+    "author_path": "archive/wiki/topics/沉默王二文章写法拆解.md",
+    "case_card": "案例：Gemini 官方 4 大 Skill 同题 A/B 对照（耗时、Token 代价与 legacy-scan 扫描）（沉默王二，2026-12-08）"
+  },
+  {
+    "account": "洛洛AI说",
+    "id": "2247489997:1",
+    "title": "拍电影和广告大片，敢跟 Seedance 2.5 过招？阿里视频模型低至每秒 9 分钱",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzY0MDM2MTExNQ%3D%3D&mid=2247489997&idx=1&sn=24311048fd1668b88cb8969cd2df8364",
+    "published": "2026-12-08 10:11",
+    "raw_path": "raw/article/洛洛AI说/雷达-2026-12-10/拍电影和广告大片，敢跟 Seedance 2.5 过招？阿里视频模型低至每秒 9 分钱-9f3b661c50.md",
+    "raw_sha256": "7a88b457cb1b064136743ef5551aa0c29f8d61c4bae7071f14d01e8103553e77",
+    "body_sha256": "9f3b661c5028f4480effc69ea851bb453f0dae3e774ffc885db8a94213bf32d2",
+    "disposition": "deep",
+    "reason": "作者在 LibTV 跑 HappyWan 四题材实测（含分镜对话局部改回方向与局部改旁白），阅读 3441。",
+    "anchors": [
+      "HappyWan 在电影表演和一镜到底长镜头上很稳，每秒最低才 9 分钱，45 秒直出配 70 个全模态参考，拍带转折的剧情很丝滑。",
+      "中途小女孩跑反了方向，直接选中对应分镜对话就能局部改回，不用重来抽卡。",
+      "在 LibTV「画布创作」开 Agent 选「剧情TVC广告片」Skill，丢进想法后它自动拆好三幕并补齐物料，再把素材按前段穿搭雪景、中段瓶身字样、后段雪声旁白分层喂给 HappyWan，直接开跑就行！",
+      "按官方刊例价 0.60 元/秒算下来 45 秒也才 27 块。赶上现在 LibTV 限时特惠，购年会员最高送 60 条 720P 免费生成，折合低至 0.09 元/秒，这回好点子真能低成本落地了。"
+    ],
+    "source_path": "archive/wiki/sources/洛洛HappyWan四风格电影短剧与局部重改实测文章拆解.md",
+    "author_path": "archive/wiki/topics/洛洛AI说文章写法拆解.md",
+    "case_card": "案例：HappyWan 四风格电影/动作短剧/3D 动画/商业片与 LibTV 分镜局部重改实测（洛洛AI说，2026-12-08）"
+  },
+  {
+    "account": "郭震AI",
+    "id": "2247526925:1",
+    "title": "阿里发布最新视频模型，我在LibTV 实测了 10 条视频，达到了 Seedance 2.5 水准！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247526925&idx=1&sn=27faa434beebd948f30e6516bfd5b15b",
+    "published": "2026-12-08 20:38",
+    "raw_path": "raw/article/郭震AI/雷达-2026-12-10/阿里发布最新视频模型，我在LibTV 实测了 10 条视频，达到了 Seedance 2.5 水准！-77319b3047.md",
+    "raw_sha256": "09d215d5766989e7329327e5b84e9a8fd0822c19b98145042c9920f4120b2205",
+    "body_sha256": "77319b30479a37569fa99c1248d0c57c3c7ae9378b935cf510b5578737daa19e",
+    "disposition": "deep",
+    "reason": "作者在 LibTV 实测 HappyWan 10 条短片（含 TV Director 10 图、4 图控 12 弟子与山野茶 3 风格 15s），缺提示词与 Seedance 2.5 对照，阅读 1265。",
+    "anchors": [
+      "价格也很能打：LibTV 限时特惠，购年会员最高送 60 条 HappyWan 720P 免费生成，低至 0.09 元/秒，每秒只要 9 分钱！",
+      "我只给 TV Director 一段需求：花店老板娘感冒请假，橘猫系上围裙替她看店。",
+      "同一个茶饮品牌，我让它拍了水墨、赛博、油画三个版本，每版 15 秒。",
+      "我想测同一场戏换四种语言，台词说得地不地道。",
+      "四版台词都说对了，四川话那句“安逸噻”很有味道。"
+    ],
+    "source_path": "archive/wiki/sources/郭震HappyWan十场景与LibTV多风格实测文章拆解.md",
+    "author_path": "archive/wiki/topics/郭震AI文章写法拆解.md",
+    "case_card": "案例：HappyWan 十场景（宽银幕表演/4 图控 12 弟子/三风格茶饮提案/四语言面馆）实测（郭震AI，2026-12-08）"
+  }
+]
