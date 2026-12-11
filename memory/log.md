@@ -2,6 +2,10 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-11] topic | 评估自研工具 TwiceTodo 选题
+
+- 用户告知自研 TwiceTodo，助手试用官网后评估选题，加入 `memory/选题池.md` 常青区，待用户确认角度与开发过程素材。
+
 ## [2026-12-10] benchmark-radar | 雷达日报 9 号采 11 篇并完成增量入库
 
 - 跑一轮 `ingest.py daily --limit 5`：路人甲TM 2、摸鱼小李 2、小林coding 2、卡尔的AI沃茨 1、苍何 0、沉默王二 2、洛洛AI说 1、郭震AI 1、西羊石AI视频 0（共 11 篇，互动 10 有效 / 1 空值未重试）；产物在 `output/ai-wechat-methodology/雷达-2026-12-10/`。
