@@ -2,6 +2,10 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-12] draft | TwiceTodo 开头与大纲草稿
+
+- 合并作者自写开头与开发流程笔记，生成 `output/twicetodo/开头与大纲草稿.md`；作者用 Antigravity + Gemini 4 Neon 开发，流程出处待补。
+
 ## [2026-12-11] research | 分析段老湿「开物」工具箱文为什么火
 
 - 只分析未入库；经用户同意用 TikHub 评论接口取全 63 条精选留言（共 121，4 次计费请求），数据在对话 scratch；在选题池 TwiceTodo 条目补该对标。
