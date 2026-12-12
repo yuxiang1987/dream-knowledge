@@ -1,0 +1,157 @@
+{
+  "acquired_at": "2026-12-12T10:00:22+08:00",
+  "accounts": [
+    {
+      "account": "路人甲TM",
+      "username": "gh_d516081071ec",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/lurenjiaTM/雷达-2026-12-12",
+      "added_articles": [
+        {
+          "id": "2247525544:1",
+          "title": "AI时代的微信来了，团队和AI的新协作范式",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525544&idx=1&sn=62004f82be473b7e3fe26dcb6048f202",
+          "published": "2026-12-11 22:32",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-12/AI时代的微信来了，团队和AI的新协作范式-f3a195d90b.md"
+        }
+      ]
+    },
+    {
+      "account": "摸鱼小李",
+      "username": "gh_3923025946c5",
+      "fetched": 5,
+      "added": 0,
+      "skipped_existing": 5,
+      "failed": 0,
+      "directory": "raw/article/摸鱼小李/雷达-2026-12-12",
+      "added_articles": []
+    },
+    {
+      "account": "小林coding",
+      "username": "gh_fc46cf2353fc",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/小林coding/雷达-2026-12-12",
+      "added_articles": [
+        {
+          "id": "2247567157:1",
+          "title": "终于可以爽玩MiniMax M4、GLM-5.4、DeepSeek最新模型了，挖到一个邪修省钱攻略！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567157&idx=1&sn=0507a2490014f2d01f5045d155f9c270",
+          "published": "2026-12-11 10:42",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-12/终于可以爽玩MiniMax M4、GLM-5.4、DeepSeek最新模型了，挖到一个邪修省钱攻略！-d7ab1e11c3.md"
+        },
+        {
+          "id": "2247567126:1",
+          "title": "再见传统SAST，AI让代码安全再也回不去那个旧世界了。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567126&idx=1&sn=7aae76d4a6357f3eebdbe752c16b6d99",
+          "published": "2026-12-10 15:36",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-12/再见传统SAST，AI让代码安全再也回不去那个旧世界了。-207383529c.md"
+        }
+      ]
+    },
+    {
+      "account": "卡尔的AI沃茨",
+      "username": "gh_1421d5e48ca9",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/卡尔的AI沃茨/雷达-2026-12-12",
+      "added_articles": [
+        {
+          "id": "2247514660:1",
+          "title": "实测 Hyper3D 智能绑骨和低模生成，普通人手搓3D世界的门槛又被砸低了一截",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514660&idx=1&sn=ededbb013549b46a6554ebc00c74242f",
+          "published": "2026-12-11 18:23",
+          "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-12/实测 Hyper3D 智能绑骨和低模生成，普通人手搓3D世界的门槛又被砸低了一截-9bdaa99259.md"
+        },
+        {
+          "id": "2247514606:1",
+          "title": "毫无保留开源我的4个导演skill，只能说写提示语硬抽已经落后N个版本了",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514606&idx=1&sn=10d8deadbf6dd0c9eaf89f638c7c62ce",
+          "published": "2026-12-10 20:09",
+          "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-12/毫无保留开源我的4个导演skill，只能说写提示语硬抽已经落后N个版本了-c0934be94c.md"
+        }
+      ]
+    },
+    {
+      "account": "苍何",
+      "username": "gh_fdb597c42fa4",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/苍何/雷达-2026-12-12",
+      "added_articles": [
+        {
+          "id": "2247501171:1",
+          "title": "把多台电脑组成 Agent 集群，让 Codex、Claude、Antigravity完美协同，太爽了",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501171&idx=1&sn=3741a3453188482b7d126b95c077f066",
+          "published": "2026-12-11 19:24",
+          "raw_path": "raw/article/苍何/雷达-2026-12-12/把多台电脑组成 Agent 集群，让 Codex、Claude、Antigravity完美协同，太爽了-39c93bcd92.md"
+        }
+      ]
+    },
+    {
+      "account": "沉默王二",
+      "username": "gh_f0ee5948865f",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/chenmowanger/雷达-2026-12-12",
+      "added_articles": [
+        {
+          "id": "2247552766:1",
+          "title": "DeepSeek Harness 接入 MiniMax M4+GLM-5.4，干活猛啊！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552766&idx=1&sn=167fd81974b5a5fcb800c4ec2f05eb21",
+          "published": "2026-12-11 14:13",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-12-12/DeepSeek Harness 接入 MiniMax M4+GLM-5.4，干活猛啊！-122e385409.md"
+        }
+      ]
+    },
+    {
+      "account": "洛洛AI说",
+      "username": "gh_426cd27710df",
+      "fetched": 5,
+      "added": 0,
+      "skipped_existing": 5,
+      "failed": 0,
+      "directory": "raw/article/洛洛AI说/雷达-2026-12-12",
+      "added_articles": []
+    },
+    {
+      "account": "郭震AI",
+      "username": "gh_ce69fa698e90",
+      "fetched": 5,
+      "added": 0,
+      "skipped_existing": 5,
+      "failed": 0,
+      "directory": "raw/article/郭震AI/雷达-2026-12-12",
+      "added_articles": []
+    },
+    {
+      "account": "西羊石AI视频",
+      "username": "gh_f5c1e588b297",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/西羊石AI视频/雷达-2026-12-12",
+      "added_articles": [
+        {
+          "id": "2247546963:1",
+          "title": "告别许愿式抽卡！用TapNow+HappyWan，手把手教你拍《哈利·波特》二创短片（含提示词）",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5MTk3OA%3D%3D&mid=2247546963&idx=1&sn=51534418177cc15996e1603976b939f5",
+          "published": "2026-12-10 19:30",
+          "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-12/告别许愿式抽卡！用TapNow+HappyWan，手把手教你拍《哈利·波特》二创短片（含提示词）-05ebad19df.md"
+        }
+      ]
+    }
+  ]
+}

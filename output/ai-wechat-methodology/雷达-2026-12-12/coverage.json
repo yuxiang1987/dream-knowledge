@@ -1,0 +1,173 @@
+[
+  {
+    "account": "路人甲TM",
+    "id": "2247525544:1",
+    "title": "AI时代的微信来了，团队和AI的新协作范式",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525544&idx=1&sn=62004f82be473b7e3fe26dcb6048f202",
+    "published": "2026-12-11 22:32",
+    "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-12/AI时代的微信来了，团队和AI的新协作范式-f3a195d90b.md",
+    "raw_sha256": "2ff7dd2efb965c2de6f60277b321775a4a8ebbb0f4fb43ca8fd64b46bdabb517",
+    "body_sha256": "f3a195d90be5e70c79ff813403ed7b11d0017d4eed25ef6345868311d2c2bdcb",
+    "disposition": "deep",
+    "reason": "作者与 2 名同事在 Teamily AI 群聊协作建 Cat Bead Studio 拼豆站（保留首版翻车与返修及测试 Agent 找正式 URL 检出首屏 10 行遮挡）＋Loop 自动建 SRT 字幕工具站并用 2026 测试边界，互动统计 HTTP 400 未重试。",
+    "anchors": [
+      "Teamily AI是一个把人、多个AI Agent和任务流程放进同一个群聊里协作的AI原生工作平台，Agent不是外挂的对话框，而是群里的一个成员，大家共享同一份项目上下文，你@它就能接着干，还能用Loop把调研→建站→发布→推广串成一条自动跑的流程平台。",
+      "我这里把我的两位同事以及14个不同agent拉进一个叫路人甲111的群聊。我以搭建网站为例，展示一下这个平台带给我的震撼。",
+      "几分钟后，群里多了一张网页卡片。我点内置的橘猫，第一张图就给我看愣了。29×29的板子一共841颗豆，光那片灰蓝就占了385颗。耳尖被裁掉一截，胸口占去好几排，眼睛在哪儿还得靠猜。",
+      "等我在Cat Bead Studio发了首版，把正式网址丢回去，它才真挑出个毛病：一共12种颜色，网页上的清单第一眼只看得见10行，得再往下滚。下载的PNG里12行都在。",
+      "自己也拿两条标准字幕试了试：第一条只写2026，第二条写这是年份。点转换，序号1和2都没了，右边第一行还是2026。"
+    ],
+    "source_path": "archive/wiki/sources/路人甲TM_TeamilyAI群聊协作与Loop自动建站实测.md",
+    "author_path": "archive/wiki/topics/路人甲TM文章经营全景.md",
+    "case_card": "案例：Teamily AI 群聊协作建 Cat Bead Studio（29×29→32 色细节版）＋Loop 自动建 SRT 字幕工具站（路人甲TM，2026-12-11）"
+  },
+  {
+    "account": "小林coding",
+    "id": "2247567157:1",
+    "title": "终于可以爽玩MiniMax M4、GLM-5.4、DeepSeek最新模型了，挖到一个邪修省钱攻略！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567157&idx=1&sn=0507a2490014f2d01f5045d155f9c270",
+    "published": "2026-12-11 10:42",
+    "raw_path": "raw/article/小林coding/雷达-2026-12-12/终于可以爽玩MiniMax M4、GLM-5.4、DeepSeek最新模型了，挖到一个邪修省钱攻略！-d7ab1e11c3.md",
+    "raw_sha256": "7f59d6dbed531e75b42e8b26a95a12b0196fbd35bb88f26506286016de5e5696",
+    "body_sha256": "d7ab1e11c322fc511f71a15b01d4e6d71c1c9a23d5804e26386f52824573461a",
+    "disposition": "deep",
+    "reason": "作者将讯飞星辰 MaaS 接入 DeepSeek Harness，拿同提示词跑 MiniMax M4 与 GLM-5.4 对比此前官方版，并详列 700 得 1000 元 7 折预存卡不叠加规则，互动统计 HTTP 400 未重试。",
+    "anchors": [
+      "刚好我发现，讯飞星辰 MaaS 平台已经把 GLM-5.4、MiniMax M4，还有 DeepSeek-V4.1-Flash 全都正式上线了。",
+      "星辰这边耗时 1 小时跑完，吞吐速度达到 120 tok/s，跟官方的 118 tok/s 基本持平，全程消耗 22M tokens。一个小时的长任务一路跑到底，中间没有出现限流或断流。",
+      "耗时几乎一模一样，花了 58 分钟，平均吞吐速度在 86 tok/s，全程跑了 62 步、消耗 11.3M tokens，缓存命中率达到 91%，近 1 小时的重度任务下来没有出现限流或中断。",
+      "规则很简单，每张最低充 700 元得 1000 元额度，而且购买张数不限，使用期限也不限，囤在账户里慢慢用也不用担心过期。顺手提醒一句，点进大促页可能会弹出新客首单 6 折券，注意预存卡本身是固定 7 折，不与那张新客 6 折券叠加。"
+    ],
+    "source_path": "archive/wiki/sources/小林星辰MaaS接入DeepSeekHarness省钱对照实测文章拆解.md",
+    "author_path": "archive/wiki/topics/小林coding文章写法拆解.md",
+    "case_card": "案例：讯飞星辰 MaaS 接 DeepSeek Harness 同提示词跑 MiniMax M4 与 GLM-5.4 对比官方 API（小林coding，2026-12-11）"
+  },
+  {
+    "account": "小林coding",
+    "id": "2247567126:1",
+    "title": "再见传统SAST，AI让代码安全再也回不去那个旧世界了。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567126&idx=1&sn=7aae76d4a6357f3eebdbe752c16b6d99",
+    "published": "2026-12-10 15:36",
+    "raw_path": "raw/article/小林coding/雷达-2026-12-12/再见传统SAST，AI让代码安全再也回不去那个旧世界了。-207383529c.md",
+    "raw_sha256": "0e96fe033ced9f6c914ec1a51158af72f1881b88a720970c2f0bbcc0846949a4",
+    "body_sha256": "207383529c5755fb33de499752b7434627bed0430abcb0c2211f9c6985413e2d",
+    "disposition": "deep",
+    "reason": "深度解读腾讯 CodeBuddy Security 架构、白黑盒核验、Suricata 案例、CI/CD 耗时与 AICC 可信推理边界（属官方与公开资料深度拆解，非纯资讯简讯，无作者实测故不立实测案例卡），互动统计 HTTP 400 未重试。",
+    "anchors": [
+      "最近我仔细研究了 CodeBuddy Security 的实现原理、真实漏洞案例和腾讯内部的落地数据。",
+      "1 月底，curl 创始人被迫关停运行了六年的漏洞赏金计划，当时收到的报告有效率已经暴跌到 5% 左右，维护团队试过 16 小时连收 7 份报告，查完发现全是假的。",
+      "据腾讯云安全团队综合测试，CodeBuddy Security 漏洞报告的误报率已经压到了 30% 以下。",
+      "腾讯披露的内部多项目平均数据里，单项目仅深度扫描平均耗时 4.6 小时，算上 PoC 验证平均要 15.7 小时，平均确认 25 个漏洞。",
+      "CodeBuddy Security 目前在调用关系特别复杂的微服务场景下，无关的干扰提示可能还是偏多，对云控制台配置及部分大模型相关新型风险的覆盖还在补齐，单轮推理也存在一定随机性。"
+    ],
+    "source_path": "archive/wiki/sources/小林CodeBuddySecurity企业级代码安全智能体解读文章拆解.md",
+    "author_path": "archive/wiki/topics/小林coding文章写法拆解.md",
+    "case_card": null
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "id": "2247514660:1",
+    "title": "实测 Hyper3D 智能绑骨和低模生成，普通人手搓3D世界的门槛又被砸低了一截",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514660&idx=1&sn=ededbb013549b46a6554ebc00c74242f",
+    "published": "2026-12-11 18:23",
+    "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-12/实测 Hyper3D 智能绑骨和低模生成，普通人手搓3D世界的门槛又被砸低了一截-9bdaa99259.md",
+    "raw_sha256": "4c97efafbb087bf68530d884adeeaaabaf7f1aaeacdddc587c0c98ffe74f4847",
+    "body_sha256": "9bdaa99259d138b0269f534df44579082e4c88e6d77a4649b667337a405149cb",
+    "disposition": "deep",
+    "reason": "作者实测 Hyper3D 智能绑骨（61 关节含 3 片衣摆骨链/33 关节猫/六足异形/FBX）与低模减面导出本地软件验数（减 94.5%/93.3%），附三档选型与开源 Skill，互动统计 HTTP 400 未重试。",
+    "anchors": [
+      "网页里转着圈看像艺术品，下载下来往项目里一塞，一个摆件动辄十几万个三角面，页面直接卡成PPT。想让角色迈条腿，它是块实心石头，压根没有骨架。",
+      "生成完我特意把导出的动画文件扒开数了一遍，里面实打实有61个骨骼关节，光手指就占了30个，左右各五根手指每根三节。",
+      "高模实测有164,904个三角面，新低模统一换算之后只有9,042个，一口气砍掉了94.5%的面数。",
+      "按OBJ文件里的原生面数来算，高模从48,564面直接压到了3,234面，砍掉了93.3%。",
+      "最致命的坑在于「视图打架」，正面画了三扇窗、侧面变成两扇，或者不同角度衣服造型变了，AI拼出来绝对是灾难。"
+    ],
+    "source_path": "archive/wiki/sources/卡尔Hyper3D智能绑骨与低模生成实测文章拆解.md",
+    "author_path": "archive/wiki/topics/卡尔的AI沃茨文章写法拆解.md",
+    "case_card": "案例：Hyper3D 智能绑骨（61 关节衣摆骨链/33 关节猫/六足异形/FBX）与低模减面本地验数（卡尔的AI沃茨，2026-12-11）"
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "id": "2247514606:1",
+    "title": "毫无保留开源我的4个导演skill，只能说写提示语硬抽已经落后N个版本了",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514606&idx=1&sn=10d8deadbf6dd0c9eaf89f638c7c62ce",
+    "published": "2026-12-10 20:09",
+    "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-12/毫无保留开源我的4个导演skill，只能说写提示语硬抽已经落后N个版本了-c0934be94c.md",
+    "raw_sha256": "918231b35550f8276c62cd1dbe0684cd6e3ab6dccb6404b3849f93073ce836ab",
+    "body_sha256": "c0934be94c591703694ca01c75f9191f01972e6b088854c9ba6b8294debe77b3",
+    "disposition": "deep",
+    "reason": "作者与 Jayda 在即梦挂 4 个导演 Skill 生成前审分镜纠偏并拍出 10 短片，文字层缺 4 Skill 下载链接与消费账单，互动统计 HTTP 400 未重试。",
+    "anchors": [
+      "所以这次干脆在即梦里做了一个专门帮我编排镜头、审分镜的导演Skill，让它别光顾着夸我，该挑刺就得挑刺，它不光能告诉我当前这场戏用什么运镜更合适，关键是，它不能一味同意我的想法，得敢跟我唱反调，在点生成之前就把我写得不合理的运镜提前揪出来",
+      "我本来设计了一个自以为挺酷的镜头，想在前面那辆自行车上安一个反向摄影机，专门拍后面追上来的人。结果 Agent 直接把我拦住了，说场地自行车用的是封闭式后轮，你把镜头安在那儿，后轮会直接把摄影机视线挡死。。。",
+      "甚至连白布透射光的物理规律都帮我扣了一遍，说胶片放映机透过白布照到背面人脸上，明暗变化其实非常微弱，让我别把光线波动写太重，免得把人脸拍得忽明忽暗，反而破坏演员表演。",
+      "拍完这 10 条片子，我把这次在即梦里打磨出来的导演Skill重新整理了一遍，一共四个，也直接打包分享给大家。"
+    ],
+    "source_path": "archive/wiki/sources/卡尔即梦四个开源导演Skill分镜纠偏实测文章拆解.md",
+    "author_path": "archive/wiki/topics/卡尔的AI沃茨文章写法拆解.md",
+    "case_card": "案例：即梦画布接入 4 个导演 Skill 生成前审分镜纠偏（封闭后轮/透光/椅垫）与 10 条短片实测（卡尔的AI沃茨，2026-12-10）"
+  },
+  {
+    "account": "苍何",
+    "id": "2247501171:1",
+    "title": "把多台电脑组成 Agent 集群，让 Codex、Claude、Antigravity完美协同，太爽了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501171&idx=1&sn=3741a3453188482b7d126b95c077f066",
+    "published": "2026-12-11 19:24",
+    "raw_path": "raw/article/苍何/雷达-2026-12-12/把多台电脑组成 Agent 集群，让 Codex、Claude、Antigravity完美协同，太爽了-39c93bcd92.md",
+    "raw_sha256": "08a89a59d0d5dcd6cf94bacff0827e1bf213bdee5ecff9a03c4ff5f8fd235cd5",
+    "body_sha256": "39c93bcd9227dbdedc46bef1ab243be19391004c22355696e2d010e38b1affe7",
+    "disposition": "deep",
+    "reason": "作者实测 Mira 并发建小游戏聚合平台、3 台 Mac 组网集群与频道人机协同，含自购 $10 与双向返额度邀请码 7PY5ZAB9，互动统计 HTTP 400 未重试。",
+    "anchors": [
+      "我最近尝试切了新的工具，叫 Mira，简直让我大为震惊，我愿称为真正的 ADE，给了一种全新的人机协作体验。",
+      "Mira 把不同的主机电脑都作为一个空间，同一个账号登录后，就能丝滑的切换到所有的空间，而且，这个几乎是 0 延迟，这点 Orca 有时候连接还会卡一会。",
+      "我买了 10 刀的 token，配合着自己本地的订阅在用，挺舒服的，主要我的 Claude 是 por 没法用 fable 5.2，适当奖励自己吸上一两口，舒服。",
+      "你可以用我的邀请码：7PY5ZAB9，我们都能获得额度，然后去多吸一口肥波，哈哈哈。"
+    ],
+    "source_path": "archive/wiki/sources/苍何Mira多电脑Agent集群与频道协同实测文章拆解.md",
+    "author_path": "archive/wiki/topics/苍何文章写法拆解.md",
+    "case_card": "案例：Mira 多电脑（3 台 Mac）组网 Agent 集群并发建小游戏平台与频道人机协同（苍何，2026-12-11）"
+  },
+  {
+    "account": "沉默王二",
+    "id": "2247552766:1",
+    "title": "DeepSeek Harness 接入 MiniMax M4+GLM-5.4，干活猛啊！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552766&idx=1&sn=167fd81974b5a5fcb800c4ec2f05eb21",
+    "published": "2026-12-11 14:13",
+    "raw_path": "raw/article/chenmowanger/雷达-2026-12-12/DeepSeek Harness 接入 MiniMax M4+GLM-5.4，干活猛啊！-122e385409.md",
+    "raw_sha256": "d8e9a82e6ad38a8158b076f62306b668f2978e8132b8225f5e72441bf8f20444",
+    "body_sha256": "122e3854093fba2d477815e32b5b92b1478fcaafcf55a14e865d6e0ba0666b5d",
+    "disposition": "deep",
+    "reason": "作者演示星辰 MaaS 接 DeepSeek Harness 跑 4 实战 Case、同接口 15 次测速、@xfyun/cli 默认预览接入与 7 折预存卡仅卡通用边界，互动统计 HTTP 400 未重试。",
+    "anchors": [
+      "GLM-5.4 做完第一章，我把同一条配音、24 条字幕和 8 个分镜交给 MiniMax M4，只对比他们在视频制作方面的能力。",
+      "我拿同一个接口给三款模型发了 15 次请求，包括 Coding 场景和 Work 场景。DeepSeek-V4.1-Flash-1017 的首包速度是最快的，MiniMax M4 的前缀缓存命中率最高，GLM-5.4 的综合能力是最平衡的。",
+      "装好后，用 xfyun maas connect dsh 就能把配置直接写进 DeepSeek Harness。默认只预览，不加 --apply 参数的话不会改动本机文件，这点我挺喜欢。",
+      "讯飞开放平台的年终大促里有一张7折预存卡，余额永久有效，能直接抵扣星辰 MaaS 的按量后付费账单，这一点可能很多人没注意到。"
+    ],
+    "source_path": "archive/wiki/sources/沉默王二星辰MaaS接入DeepSeekHarness四任务实测文章拆解.md",
+    "author_path": "archive/wiki/topics/沉默王二文章写法拆解.md",
+    "case_card": "案例：讯飞星辰 MaaS 接 DeepSeek Harness 跑 4 实战 Case（像素视频/3D拉力/画小鸭/星龟）＋15 次测速与 CLI（沉默王二，2026-12-11）"
+  },
+  {
+    "account": "西羊石AI视频",
+    "id": "2247546963:1",
+    "title": "告别许愿式抽卡！用TapNow+HappyWan，手把手教你拍《哈利·波特》二创短片（含提示词）",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5MTk3OA%3D%3D&mid=2247546963&idx=1&sn=51534418177cc15996e1603976b939f5",
+    "published": "2026-12-10 19:30",
+    "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-12/告别许愿式抽卡！用TapNow+HappyWan，手把手教你拍《哈利·波特》二创短片（含提示词）-05ebad19df.md",
+    "raw_sha256": "8199783949e972dcfea1f77b7bdfa989bfd2ebb5da1849acb7714777d327e157",
+    "body_sha256": "05ebad19df6b5207bd191065d98b44dcb81b426a0bccf6e6896d027c4ff06a6f",
+    "disposition": "deep",
+    "reason": "作者在 TapNow CreativeOS 2.0 用 HappyWan 跑通 Cinemap 白模+17 素材、空格语音按秒改光效、45s 文戏与 5 口音批量，含置顶评论专属兑换码，互动统计 HTTP 400 未重试。",
+    "anchors": [
+      "接着我把这场戏需要的资产一股脑全塞进了画布里。男女主角定妆图加上 6 名独立食死徒角色图，再配上 5 张地牢场景与站位图、3 张专属魔杖与铁链道具图，连同那条白模预演视频，前前后后一共喂了 17 个参考素材。",
+      "直接选中刚才那条 22 秒的精剪成片，按住空格键开语音，把大概的想改的效果用大白话讲一遍就行，具体的修改提示词会由 Super Agent 自动补齐并执行的。",
+      "它非常精准地从原片里找到了我指定的那几个时间点，把原本刺眼的红光全部换成了克制的高级冷冰蓝微光。最难得的是，人物的脸、黑大衣衣摆和飞溅的破门碎屑都纹丝不动，完全没有重绘糊掉的痕迹。",
+      "对了，现在正好赶上 TapNow 限时大促。我也帮大家争取了一波专属福利，兑换码放在评论区置顶里了，有需要的朋友直接翻到下面自取就行。"
+    ],
+    "source_path": "archive/wiki/sources/西羊石TapNow白模预演与HappyWan局部改色全流程文章拆解.md",
+    "author_path": "archive/wiki/topics/西羊石AI视频文章写法拆解.md",
+    "case_card": "案例：TapNow CreativeOS 2.0 + HappyWan 拍《哈利·波特》二创（Cinemap 白模+17 素材+按秒改冷冰蓝+5 口音批量）（西羊石AI视频，2026-12-10）"
+  }
+]

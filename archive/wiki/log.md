@@ -1,5 +1,11 @@
 # 操作日志
 
+## [2026-12-12] benchmark-analysis | 雷达日报 9 号采集 8 篇增量拆解与筛选登记（6 号有新增、3 号 0 新增）
+
+- 操作：在知识库根目录运行 `python .agents/skills/gzh-benchmark-radar/scripts/ingest.py --root . daily --accounts .agents/skills/gzh-benchmark-radar/references/accounts.example.json --limit 5`（付费接口单次执行，无重试），扫 9 号共新增 8 篇（路人甲TM 1、摸鱼小李 0、小林coding 2、卡尔的AI沃茨 2、苍何 1、沉默王二 1、洛洛AI说 0、郭震AI 0、西羊石AI视频 1），已存在跳过 37 篇，正文采集 8/8 成功，互动统计请求 8 篇全部返回 `HTTP 400`（0/8 成功，未重试）。
+- 入库与筛选：8 篇全部完成覆盖——按 `gzh-benchmark-deconstruct` 默认增量路径逐篇通读全部可提取正文后深拆新建 8 个 `archive/wiki/sources/` 页（含主问题、读者、逐项证据身份、标题兑现、结构、案例、两处以上可逐字定位锚点、限制、可迁移动作、待测方向与商业披露；0 篇题材排除、0 篇同作品再发复用）；[[topics/AI写作案例库]] 新增 7 张原作者案例设计参考卡（测试角度与步骤留空待人填；补入自动规则漏列的卡尔 `4 个导演 Skill` 与苍何 `Mira` 共 2 篇；小林coding《再见传统SAST，AI让代码安全再也回不去那个旧世界了。》为企业代码安全智能体官方架构与数据解读无作者实测故不立卡）。
+- 数据与索引：生成 `output/ai-wechat-methodology/雷达-2026-12-12/coverage.json`、`test_coverage.py`，更新 `report.json`（移除本批已覆盖的 8 篇，留存 16 篇既有历史未建来源页条目）与 `雷达简报-2026-12-12.md`（标为 `稳定`）；同步更新 6 个有新增账号作者页、`archive/wiki/index.md`（664 页知识页、697 篇 raw Markdown）、本日志与 `memory/选题池.md`、`memory/log.md`，运行 `wiki_lint.py` 与 `test_coverage.py` 验证通过。
+
 ## [2026-12-10] benchmark-analysis | 雷达日报 9 号采集 11 篇增量拆解与筛选登记（7 号有新增、2 号 0 新增）
 
 - 操作：在知识库根目录运行 `python .agents/skills/gzh-benchmark-radar/scripts/ingest.py --root . daily --accounts .agents/skills/gzh-benchmark-radar/references/accounts.example.json --limit 5`（付费接口单次执行，无重试），扫 9 号共新增 11 篇（路人甲TM 2、摸鱼小李 2、小林coding 2、卡尔的AI沃茨 1、苍何 0、沉默王二 2、洛洛AI说 1、郭震AI 1、西羊石AI视频 0），已存在跳过 34 篇，正文采集 11/11 成功，互动统计 11 篇返回有效数值 10 篇、空值 1 篇（摸鱼小李 `2247492465:1` `read_num: null`，未重试）。

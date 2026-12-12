@@ -2,6 +2,11 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-12] benchmark-radar | 雷达日报 9 号采 8 篇并完成增量入库
+
+- 跑一轮 `ingest.py daily --limit 5`：路人甲TM 1、摸鱼小李 0、小林coding 2、卡尔的AI沃茨 2、苍何 1、沉默王二 1、洛洛AI说 0、郭震AI 0、西羊石AI视频 1（共 8 篇，互动 8 篇全部 `HTTP 400` 未重试）；产物在 `output/ai-wechat-methodology/雷达-2026-12-12/`。
+- 按 `gzh-benchmark-deconstruct` 默认增量路径完成 8 篇深拆建 source 页（0 排除、0 复用），向 `archive/wiki/topics/AI写作案例库.md` 补 7 张案例卡（角度与步骤留空，剔除无实测的 `CodeBuddy Security` 解读篇），更新 6 个作者页、`archive/wiki/index.md`、`archive/wiki/log.md` 与 `memory/选题池.md`。
+
 ## [2026-12-12] draft | TwiceTodo 开头与大纲草稿
 
 - 合并作者自写开头与开发流程笔记，生成 `output/twicetodo/开头与大纲草稿.md`；作者用 Antigravity + Gemini 4 Neon 开发，流程出处待补。
