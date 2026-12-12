@@ -10,6 +10,7 @@
 ## [2026-12-12] draft | TwiceTodo 开头与大纲草稿
 
 - 合并作者自写开头与开发流程笔记，生成 `output/twicetodo/开头与大纲草稿.md`；作者用 Antigravity + Gemini 4 Neon 开发，流程出处待补。
+- 续写并优化作者草稿，生成 `output/twicetodo/正文初稿.md`（含待补占位，脚本计 2594 字）。
 
 ## [2026-12-11] research | 分析段老湿「开物」工具箱文为什么火
 
