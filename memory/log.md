@@ -2,6 +2,10 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-16] skill | gzh-svg-intro 大幅精简约束
+
+- 按用户要求移除 `gzh-svg-intro` 的色板、微立体、8 种手法、零字幕、周期分档及 30 个标签数/spline 硬阈值，删除 `references/storyboard-dna.md`；仅保留固定品牌前奏（像素梦哥、点阵字口号与粒子消散衔接）、微信禁用标签/SMIL 语法底线，明确「生成前先给 3 个创意方案」以及「提取文章要点设计元素动画，发挥创意做出最高级效果」。已同步 `dream-skills`（`b8fe9ac`）与工作区副本并更新 `scripts/installed_skills.json`。
+
 ## [2026-12-16] benchmark-radar | 雷达日报 9 号采 26 篇并完成增量入库
 
 - 跑一轮 `ingest.py daily --limit 5`：路人甲TM 3、摸鱼小李 3、小林coding 5、卡尔的AI沃茨 3、苍何 3、沉默王二 3、洛洛AI说 1、郭震AI 3、西羊石AI视频 2（共 26 篇，互动 26/26 成功，摸鱼小李 1 篇 `read_num: null` 未重试，小林 `GPT6.3-Astra` 阅读 35431 为 2.81× 异常候选）；产物在 `output/ai-wechat-methodology/雷达-2026-12-16/`。
