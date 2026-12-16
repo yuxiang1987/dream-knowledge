@@ -7,6 +7,10 @@
 - 跑一轮 `ingest.py daily --limit 5`：路人甲TM 3、摸鱼小李 3、小林coding 5、卡尔的AI沃茨 3、苍何 3、沉默王二 3、洛洛AI说 1、郭震AI 3、西羊石AI视频 2（共 26 篇，互动 26/26 成功，摸鱼小李 1 篇 `read_num: null` 未重试，小林 `GPT6.3-Astra` 阅读 35431 为 2.81× 异常候选）；产物在 `output/ai-wechat-methodology/雷达-2026-12-16/`。
 - 按 `gzh-benchmark-deconstruct` 默认增量路径完成 26 篇深拆建 source 页（0 排除、0 复用），向 `archive/wiki/topics/AI写作案例库.md` 补 24 张案例卡（角度与步骤留空，剔除无自测案例的 2 篇 `LibTV Arena` 榜单解读），更新 9 个作者页、`archive/wiki/index.md`、`archive/wiki/log.md` 与 `memory/选题池.md`。
 
+## [2026-12-16] skill | md-wechat-layout 去掉英文下划虚线与行内代码虚线边框
+
+- 按用户要求去掉 `md-wechat-layout` 正文英文淡蓝下划虚线和行内代码虚线边框（只留加粗与浅蓝高亮），36 项单测全部通过并同步 `dream-skills` 与工作区副本；完成 C盘清理 Skill 文章「晴蓝手记 + B片头」排版与 2.35:1 / 1:1 双封面。
+
 ## [2026-12-15] preference | 记录盘符与文件大小不加空格偏好
 
 - 用户明确写作与排版时盘符（如 `C盘`）和文件大小（如 `123G`、`24.85GB`）中间不加空格；已写入 `memory/偏好与禁区.md`。
