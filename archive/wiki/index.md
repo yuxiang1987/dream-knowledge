@@ -1,11 +1,11 @@
 # 知识库索引
 
-> 这是内容目录，由 AI 维护，每次入库后更新。最近更新：2026-12-12（对标雷达日报 9 号新增 8 篇全部完成题材筛选与增量入库：8 篇均完成深拆建 source 页，其中 7 篇含实操案例补入案例设计参考卡，小林coding《再见传统SAST，AI让代码安全再也回不去那个旧世界了。》为企业代码安全智能体架构与官方数据解读不立实测案例卡；0 篇题材排除、0 篇同作品再发复用）
+> 这是内容目录，由 AI 维护，每次入库后更新。最近更新：2026-12-16（对标雷达日报 9 号新增 26 篇全部完成题材筛选与增量入库：26 篇均完成深拆建 source 页，其中 24 篇含实操案例补入案例设计参考卡，摸鱼小李与小林coding 两篇 `LibTV Arena` 榜单解读无作者自跑生成实测不立实测案例卡；0 篇题材排除、0 篇同作品再发复用）
 
 ## 规模
 
-- 知识页：664 页（不含本文件和日志，按当前文件复核）
-- 原始资料：697 篇（当前本地Markdown文件统计，含既有未提交工作区材料；同文再发及不同快照分别保留）
+- 知识页：690 页（不含本文件和日志，按当前文件复核）
+- 原始资料：723 篇（当前本地Markdown文件统计，含既有未提交工作区材料；同文再发及不同快照分别保留）
 
 ## 公众号视觉研究
 
@@ -24,6 +24,38 @@
 - [[topics/GPTImage鲁班创作与攻击动图案例]] — GPT Image 2.6官方更新及APPSO、Datawhale、量子位三篇对标复核；评估皮肤、拆解、CP、12张表情与四技能。推荐角色连续创作主线，表情包未生成；现有GIF为imagegen关键帧＋FFmpeg合成，原生2.6验证未完成。
 
 - [[topics/H3Image更新调研与案例建议]] — H3官方、对标、案例及试跑反馈历史；用户已取消此选题并转向GPT Image 2.6，本页归档，保留不同工具与输入条件的证据边界。
+
+## 雷达2026-12-16新增拆解与筛选登记
+
+- 批次：[雷达简报](../../output/ai-wechat-methodology/雷达-2026-12-16/雷达简报-2026-12-16.md)。当日一轮 `daily --limit 5` 扫 9 号各 5 条：新增 26 篇（路人甲TM 3、摸鱼小李 3、小林coding 5、卡尔的AI沃茨 3、苍何 3、沉默王二 3、洛洛AI说 1、郭震AI 3、西羊石AI视频 2）、已存在跳过 19 篇、正文采集失败 0 篇；互动统计请求 26/26 成功（其中摸鱼小李《视频模型挑花眼了？先看 LibTV Arena 这份榜单》返回 `read_num: null` 未重试；小林coding《GPT6.3-Astra牛逼，爆肝实测一天，我直接眩晕瘫坐....》阅读 `35431` 为 `2.81×` 异常候选样本）。
+- 本批 26 篇全覆盖：深拆新建 26 个 `archive/wiki/sources/` 页、题材排除仅登记 0 篇、同作品再发复用 0 篇：
+  - [[sources/路人甲TM_LibTV首发可灵4.5与PixVerseV7实测]]（路人甲TM｜内测 Kling 4.5 Preview 7 组动画＋PixVerse V7 60s 样片与 Arena 分工｜深拆＋补案例卡）
+  - [[sources/路人甲TM_LibTVArena视频榜单盲测评审与解读]]（路人甲TM｜LibTV Arena 评审 20 题亲拆 2 道盲测真题＋误差区间与 15s 价格账｜深拆＋补案例卡）
+  - [[sources/路人甲TM_视频模型四维横测选型实测]]（路人甲TM｜同提示词 4 组 11 条横测 Seedance 2.5/HappyWan/MAGI-2/Kling 4.0｜深拆＋补案例卡）
+  - [[sources/摸鱼小李_LibTV首发可灵4.5动画七案例实测]]（摸鱼小李｜Kling 4.5 Preview 7 支创意动画短片（硬币群像/文字吃人/偷太阳/1CM）｜深拆＋补案例卡）
+  - [[sources/摸鱼小李_LibTVArena首期榜单与抽卡成本拆解]]（摸鱼小李｜LibTV Arena 8 模型全榜拆解＋30 秒片抽 1–10 次成本矩阵｜深拆，无自测案例不立案例卡）
+  - [[sources/摸鱼小李_B站updream视频局部编辑三功能实测]]（摸鱼小李｜B 站 updream 元素替换/拟光球光影重构/头发局部调色实测｜深拆＋补案例卡）
+  - [[sources/小林可灵4.5与PixVerseV7首发及商业广告实测文章拆解]]（小林coding｜Arena 三分榜＋Kling 4.5 三预览样片＋自跑 PixVerse V7 2K 耳机/香水商业广告｜深拆＋补案例卡）
+  - [[sources/小林IQuestQ1与GLM5.3及DeepSeek六场景对照实测文章拆解]]（小林coding｜同提示词 6 场景对照 IQuest-Q1/GLM-5.3/DeepSeek 1017 抓出 Excel 公式与 MAU 坑｜深拆＋补案例卡）
+  - [[sources/小林LibTVArena视频模型盲测榜单与机制解读文章拆解]]（小林coding｜LibTV Arena 防刷三机制＋参考/文生反转＋性价比散点图拆解｜深拆，无自测生成案例不立案例卡）
+  - [[sources/小林MiniMax接入DeepSeekFlash同配置对照与省钱实测文章拆解]]（小林coding｜MiniMax Code（M Plan）自部署 DeepSeek Flash vs 官方 3 任务对照与 2.2 vs 6.23 元账单｜深拆＋补案例卡）
+  - [[sources/小林GPT6.3Astra持续模式Blender四案例实测文章拆解]]（小林coding｜$200 Pro 持续模式跑 4 大 3D 工程（流球 3/Metal 渲染器/20 时代/过山车）50h+ 掉 <50% 额度｜深拆＋补案例卡，2.81× 异常样本）
+  - [[sources/卡尔OpenAISkydive实时桌面操控与遥控器联动实测文章拆解]]（卡尔的AI沃茨｜小米遥控器＋SayAll 不碰键鼠实测 Skydive 6 场景、4 招省额度与按秒算账｜深拆＋补案例卡）
+  - [[sources/卡尔PixVerseV7一分钟直出九场景实测文章拆解]]（卡尔的AI沃茨｜PixVerse V7 Beta 60s 直出 9 场景（赛车贴花/干净无字幕汽水/换语种/60s 白板科普）｜深拆＋补案例卡）
+  - [[sources/卡尔GPT6.3Astra3DPPTSkill高模与音视频盲审实测文章拆解]]（卡尔的AI沃茨｜烧 6 亿 token 升级 `carl-3d-ppt`（33KB 文字/103 万面机械手/GoodCase 抓剧透/赵州桥 100 倍至 48 万面）｜深拆＋补案例卡）
+  - [[sources/苍何LibTVArena榜单与可灵4.5及PixVerseV7五片实测文章拆解]]（苍何｜LibTV Arena 第三方盲测解读＋自跑 Kling 4.5 三条与 PixVerse V7 两条（含赛车挑刺）｜深拆＋补案例卡）
+  - [[sources/苍何OJO设计PersonalAgent重构开源图库站实测文章拆解]]（苍何｜授权 36k Star 开源图库站给 OJO（Glim 拒编/47 分/51 分自否重写）＋Seedance 2.5 三联画｜深拆＋补案例卡）
+  - [[sources/苍何WeSight联合Atypica20人120次付费意愿实验文章拆解]]（苍何｜WeSight×Atypica 20 AI 用户×6 情境 120 次选择实验（18 人改选/盲测泄漏坦白/合规反例）｜深拆＋补案例卡）
+  - [[sources/沉默王二DeepSeekV4.1Flash1214ComputerUse与许愿编程实测文章拆解]]（沉默王二｜DeepSeek-V4.1-Flash-1214 Computer Use 控 Codex/Chrome/Blender＋Playwright 23 项测录＋RSI 算子｜深拆＋补案例卡）
+  - [[sources/沉默王二Codex6.3Astra持久模式与极简规则六招实测文章拆解]]（沉默王二｜Codex 6.3 Astra 6 招（持久模式/五要素目标/Steer/medium/精简 AGENTS.md 模板/音视频自检）｜深拆＋补案例卡）
+  - [[sources/沉默王二腾讯灯塔AI直播电商盈亏归因实测文章拆解]]（沉默王二｜灯塔 AI 查 4599 行 3 表存 Skill 拆出销冠羽绒服 ROAS 1.25 实亏＋268 访客断货假象＋36 指标交接｜深拆＋补案例卡）
+  - [[sources/洛洛LibTV双首发PixVerseV7六场景实测与Arena选型文章拆解]]（洛洛AI说｜PixVerse V7 香氛（432 积分/分）/5 人舞台/20s 出海/60s 非遗＋按 Arena 测打铁花与 0.5 元 MAGI-2｜深拆＋补案例卡）
+  - [[sources/郭震LibTVArena与可灵4.5及PixVerseV7七条实测文章拆解]]（郭震AI｜LibTV 两画布跑 7 条（480P Kling 4.5 三题/V7 图生两题/《破冰》双测）｜深拆＋补案例卡）
+  - [[sources/郭震DeepLocals6.0整机文件学习与参展预算实测文章拆解]]（郭震AI｜自研 DeepLocals V6.0 7.7 万文件毫秒搜（83ms）/虚构参展 43s 1.6 金币查 5 文档/68 组查重｜深拆＋补案例卡）
+  - [[sources/郭震外卖档案小程序账单故事与猜金额实测文章拆解]]（郭震AI｜外卖档案 43 笔示例账单三道防幻觉考题（实物/2h35m 算术/现写扣次）＋149.4 元猜金额｜深拆＋补案例卡）
+  - [[sources/西羊石TapNow可灵4.5国漫与香蕉3锁脸拆层实测文章拆解]]（西羊石AI视频｜TapNow 可灵 4.5 六片（公开 2 提示词）＋香蕉 3 锁脸与 44 积分手动 3 层拆解＋1888×1072/机审坑｜深拆＋补案例卡）
+  - [[sources/西羊石GPT6.3Astra持续模式配置与白模融合指南文章拆解]]（西羊石AI视频｜GPT-6.3 Astra 高峰毛坯踩坑/High 重剪/两层 AGENTS.md/API 4 参数清理/白模融合与生态位｜深拆＋补案例卡）
+- [[topics/AI写作案例库]]补 24 张原作者案例设计参考卡（测试角度与步骤严格留空待人填写，补入自动规则漏列的 9 篇并剔除无自跑实测的 2 篇榜单解读）。逐篇指纹、处置与锚点见 `coverage.json`。
 
 ## 雷达2026-12-12新增拆解与筛选登记
 

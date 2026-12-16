@@ -1,0 +1,286 @@
+{
+  "acquired_at": "2026-12-16T10:00:36+08:00",
+  "accounts": [
+    {
+      "account": "路人甲TM",
+      "username": "gh_d516081071ec",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/lurenjiaTM/雷达-2026-12-16",
+      "added_articles": [
+        {
+          "id": "2247525761:1",
+          "title": "LibTV首发可灵4.5 × PixVerse V7！动画圈要变天了，AI视频正式杀入「一分钟时代」",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525761&idx=1&sn=dac11355d7daa7c6e981b0565ee80cf5",
+          "published": "2026-12-15 18:35",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-16/LibTV首发可灵4.5 × PixVerse V7！动画圈要变天了，AI视频正式杀入「一分钟时代」-db84a1608c.md"
+        },
+        {
+          "id": "2247525679:1",
+          "title": "LibTV 搞了个中国版AA榜单，视频模型集体大考",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525679&idx=1&sn=9d3a4977ae90167f64cd7846eaeca9f7",
+          "published": "2026-12-14 23:00",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-16/LibTV 搞了个中国版AA榜单，视频模型集体大考-af27180189.md"
+        },
+        {
+          "id": "2247525592:1",
+          "title": "视频模型大混战，实测究竟怎么选",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525592&idx=1&sn=6107a2ce0337d5960737c4c9e1ed136d",
+          "published": "2026-12-14 11:22",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-16/视频模型大混战，实测究竟怎么选-3fe3a8ae73.md"
+        }
+      ]
+    },
+    {
+      "account": "摸鱼小李",
+      "username": "gh_3923025946c5",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/摸鱼小李/雷达-2026-12-16",
+      "added_articles": [
+        {
+          "id": "2247492619:1",
+          "title": "LibTV 首发可灵 4.5，是 AI 动画天花板没有之一",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492619&idx=1&sn=7dabfa9eb13ea858de5632f19797b53c",
+          "published": "2026-12-15 19:32",
+          "raw_path": "raw/article/摸鱼小李/雷达-2026-12-16/LibTV 首发可灵 4.5，是 AI 动画天花板没有之一-9867fdd05f.md"
+        },
+        {
+          "id": "2247492556:1",
+          "title": "视频模型挑花眼了？先看 LibTV Arena 这份榜单",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492556&idx=1&sn=641b5ee717a9e97f922ad76d5e1893b7",
+          "published": "2026-12-14 21:01",
+          "raw_path": "raw/article/摸鱼小李/雷达-2026-12-16/视频模型挑花眼了？先看 LibTV Arena 这份榜单-f5ef88318b.md"
+        },
+        {
+          "id": "2247492543:1",
+          "title": "B站把 AI 视频编辑，做对了",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492543&idx=1&sn=1bf76c91fd0678b6747d3255b150b035",
+          "published": "2026-12-12 12:04",
+          "raw_path": "raw/article/摸鱼小李/雷达-2026-12-16/B站把 AI 视频编辑，做对了-36e5874132.md"
+        }
+      ]
+    },
+    {
+      "account": "小林coding",
+      "username": "gh_fc46cf2353fc",
+      "fetched": 5,
+      "added": 5,
+      "skipped_existing": 0,
+      "failed": 0,
+      "directory": "raw/article/小林coding/雷达-2026-12-16",
+      "added_articles": [
+        {
+          "id": "2247567353:1",
+          "title": "神仙打架！可灵 4.5 和 PixVerse V7 一天之内同时在LibTV首发",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567353&idx=1&sn=5af231566a1a5a0193587dca0dff75d9",
+          "published": "2026-12-15 19:46",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-16/神仙打架！可灵 4.5 和 PixVerse V7 一天之内同时在LibTV首发-e00b94221d.md"
+        },
+        {
+          "id": "2247567321:1",
+          "title": "不吹不黑，六大场景实测 DeepSeek、GLM 等国产模型，各自强在哪？",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567321&idx=1&sn=cff0fecb89505d3ef96a13db3dac0dcb",
+          "published": "2026-12-15 16:52",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-16/不吹不黑，六大场景实测 DeepSeek、GLM 等国产模型，各自强在哪？-21ecc23d4e.md"
+        },
+        {
+          "id": "2247567255:1",
+          "title": "刚刚，视频模型圈终于有了自己的「AA 榜」，把我选视频模型的焦虑治好了！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567255&idx=1&sn=c1ae0325531e6ab95bc9a3fbc4cfd178",
+          "published": "2026-12-14 16:06",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-16/刚刚，视频模型圈终于有了自己的「AA 榜」，把我选视频模型的焦虑治好了！-e15c27b771.md"
+        },
+        {
+          "id": "2247567244:1",
+          "title": "离谱，MiniMax接入DeepSeek，竟然还比DS官方便宜一半！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567244&idx=1&sn=4f4b44699de8ba69ef867d5121e37d0c",
+          "published": "2026-12-14 09:53",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-16/离谱，MiniMax接入DeepSeek，竟然还比DS官方便宜一半！-0f8dc654d1.md"
+        },
+        {
+          "id": "2247567224:1",
+          "title": "GPT6.3-Astra牛逼，爆肝实测一天，我直接眩晕瘫坐....",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567224&idx=1&sn=2d2cf3aae052865db84a1da3173b4408",
+          "published": "2026-12-13 15:38",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-16/GPT6.3-Astra牛逼，爆肝实测一天，我直接眩晕瘫坐-856379d47b.md"
+        }
+      ]
+    },
+    {
+      "account": "卡尔的AI沃茨",
+      "username": "gh_1421d5e48ca9",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/卡尔的AI沃茨/雷达-2026-12-16",
+      "added_articles": [
+        {
+          "id": "2247514891:1",
+          "title": "实测OpenAI Skydive，个人电脑四十年的键鼠时代，昨天开始退场了。",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514891&idx=1&sn=dbf4e78644ca7450b60627ff9d2ce6b0",
+          "published": "2026-12-16 09:30",
+          "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-16/实测OpenAI Skydive，个人电脑四十年的键鼠时代，昨天开始退场了。-16091263d5.md"
+        },
+        {
+          "id": "2247514835:1",
+          "title": "全体起立！AI视频从今天开始单次直出突破1分钟！",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514835&idx=1&sn=8ce01ba4d5895e3006fbc2288f2d4f69",
+          "published": "2026-12-15 18:14",
+          "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-16/全体起立！AI视频从今天开始单次直出突破1分钟！-b11b960e38.md"
+        },
+        {
+          "id": "2247514718:1",
+          "title": "烧掉6亿token，我决定开源1个专为GPT 6.3 Astra而生的3D PPT Skill",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514718&idx=1&sn=d36de7f02682bf94dffdcb50a6a3b704",
+          "published": "2026-12-14 09:16",
+          "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-16/烧掉6亿token，我决定开源1个专为GPT 6.3 Astra而生的3D PPT Skill-140dc452cd.md"
+        }
+      ]
+    },
+    {
+      "account": "苍何",
+      "username": "gh_fdb597c42fa4",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/苍何/雷达-2026-12-16",
+      "added_articles": [
+        {
+          "id": "2247501272:1",
+          "title": "公平公平还是xx 的公平！AI 视频圈也有自己的 LMArena了！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501272&idx=1&sn=49defdc9d2c52b1e16721fb7c1c1631d",
+          "published": "2026-12-15 18:49",
+          "raw_path": "raw/article/苍何/雷达-2026-12-16/公平公平还是xx 的公平！AI 视频圈也有自己的 LMArena了！-1743431cc5.md"
+        },
+        {
+          "id": "2247501226:1",
+          "title": "终于，轮到产品设计拥有自己的 Personal Agent 了",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501226&idx=1&sn=daaabea39ab0769b51285049e78d95d6",
+          "published": "2026-12-14 16:10",
+          "raw_path": "raw/article/苍何/雷达-2026-12-16/终于，轮到产品设计拥有自己的 Personal Agent 了-c85ed0f788.md"
+        },
+        {
+          "id": "2247501217:1",
+          "title": "AI 都快把软件做成白菜价了，谁还愿意付费？",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501217&idx=1&sn=46cd4981a0aa502ff788760fe6dd6ce4",
+          "published": "2026-12-13 21:24",
+          "raw_path": "raw/article/苍何/雷达-2026-12-16/AI 都快把软件做成白菜价了，谁还愿意付费？-ed9cd2729d.md"
+        }
+      ]
+    },
+    {
+      "account": "沉默王二",
+      "username": "gh_f0ee5948865f",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/chenmowanger/雷达-2026-12-16",
+      "added_articles": [
+        {
+          "id": "2247552855:1",
+          "title": "DeepSeek V4.1 Flash 1214 来了，Computer Use 给我用爽了。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552855&idx=1&sn=7dd6f9b87822862dc17bf08fa58805e3",
+          "published": "2026-12-15 14:13",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-12-16/DeepSeek V4.1 Flash 1214 来了，Computer Use 给我用爽了。-c9f584621c.md"
+        },
+        {
+          "id": "2247552816:1",
+          "title": "Codex（6.3 Astra）最新焚诀，快快快快快快。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552816&idx=1&sn=72fea6ceed957996773f8e71de4eb18f",
+          "published": "2026-12-14 14:41",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-12-16/Codex（6.3 Astra）最新焚诀，快快快快快快。-4cf4d6160a.md"
+        },
+        {
+          "id": "2247552769:1",
+          "title": "我让 AI 查了一笔账：月销 100 万的爆款羽绒服，居然在亏钱",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552769&idx=1&sn=c3bf13a62152ab1e39865984f01c5bda",
+          "published": "2026-12-12 14:00",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-12-16/我让 AI 查了一笔账：月销 100 万的爆款羽绒服，居然在亏钱-73575ba14b.md"
+        }
+      ]
+    },
+    {
+      "account": "洛洛AI说",
+      "username": "gh_426cd27710df",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/洛洛AI说/雷达-2026-12-16",
+      "added_articles": [
+        {
+          "id": "2247490147:1",
+          "title": "LibTV出双王炸！60 秒出片，联合首发 PixVerse V7、可灵",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzY0MDM2MTExNQ%3D%3D&mid=2247490147&idx=1&sn=79cd1e33aadbe2869cbc39cf6231d0c1",
+          "published": "2026-12-15 21:11",
+          "raw_path": "raw/article/洛洛AI说/雷达-2026-12-16/LibTV出双王炸！60 秒出片，联合首发 PixVerse V7、可灵-d956c70ef2.md"
+        }
+      ]
+    },
+    {
+      "account": "郭震AI",
+      "username": "gh_ce69fa698e90",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/郭震AI/雷达-2026-12-16",
+      "added_articles": [
+        {
+          "id": "2247527141:1",
+          "title": "文生视频榜单公布！LibTV同步联合首发 Kling 4.5 Preview，附我的实测。",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247527141&idx=1&sn=b75ea74f4a0824d5221a5449a73d6e6d",
+          "published": "2026-12-15 19:46",
+          "raw_path": "raw/article/郭震AI/雷达-2026-12-16/文生视频榜单公布！LibTV同步联合首发 Kling 4.5 Preview，附我的实测。-e1d11398a1.md"
+        },
+        {
+          "id": "2247527073:1",
+          "title": "终于有AI能读懂我整台电脑里的文件，一键学习，马上能问！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247527073&idx=1&sn=36887c71a5d9d4b6dbe422b757cc1a2e",
+          "published": "2026-12-14 14:06",
+          "raw_path": "raw/article/郭震AI/雷达-2026-12-16/终于有AI能读懂我整台电脑里的文件，一键学习，马上能问！-f8a7f4c7f6.md"
+        },
+        {
+          "id": "2247527028:1",
+          "title": "我让 AI 把美团外卖订单变成「生活档案」：能写故事，还能全家猜花了多少！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3NTkyMjA4NA%3D%3D&mid=2247527028&idx=1&sn=7f94260bcc2e073b41797ed4f8d87be4",
+          "published": "2026-12-13 19:08",
+          "raw_path": "raw/article/郭震AI/雷达-2026-12-16/我让 AI 把美团外卖订单变成「生活档案」：能写故事，还能全家猜花了多少！-f7e5dcf35d.md"
+        }
+      ]
+    },
+    {
+      "account": "西羊石AI视频",
+      "username": "gh_f5c1e588b297",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/西羊石AI视频/雷达-2026-12-16",
+      "added_articles": [
+        {
+          "id": "2247547098:1",
+          "title": "追千万播放《镇魂街5》上头了！我用TapNow+可灵4.5+香蕉3，一人手搓国漫大片（附提示词）",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5MTk3OA%3D%3D&mid=2247547098&idx=1&sn=5468f33237e32609555044eb4707fb61",
+          "published": "2026-12-14 23:05",
+          "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-16/追千万播放《镇魂街5》上头了！我用TapNow+可灵4.5+香蕉3，一人手搓国漫大片（附提示词）-3af2d0f566.md"
+        },
+        {
+          "id": "2247547026:1",
+          "title": "OpenAI王炸！GPT-6.3 Astra额度翻3倍，一句话复原圆明园，保姆级上手指南（附提示词）",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5MTk3OA%3D%3D&mid=2247547026&idx=1&sn=ce1b5e3aff8217c4fb4fb3b8126367b2",
+          "published": "2026-12-13 23:29",
+          "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-16/OpenAI王炸！GPT-6.3 Astra额度翻3倍，一句话复原圆明园，保姆级上手指南（附提示词）-ed69f40451.md"
+        }
+      ]
+    }
+  ]
+}
