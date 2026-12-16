@@ -2,6 +2,10 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-16] skill | 安装第三方合规审查技能 wechat-content-review
+
+- 从 `https://github.com/otakuminami/wechat-content-review`（`e2cf362`）安装到 `.agents/skills/wechat-content-review/`（含 `SKILL.md`、`references/wechat-guidelines.md`、`LICENSE`），用于公众号文章发布前合规审查；属外部第三方 Skill，不同步 `dream-skills`。
+
 ## [2026-12-16] skill | gzh-svg-intro 大幅精简约束
 
 - 按用户要求移除 `gzh-svg-intro` 的色板、微立体、8 种手法、零字幕、周期分档及 30 个标签数/spline 硬阈值，删除 `references/storyboard-dna.md`；仅保留固定品牌前奏（像素梦哥、点阵字口号与粒子消散衔接）、微信禁用标签/SMIL 语法底线，明确「生成前先给 3 个创意方案」以及「提取文章要点设计元素动画，发挥创意做出最高级效果」。已同步 `dream-skills`（`b8fe9ac`）与工作区副本并更新 `scripts/installed_skills.json`。
