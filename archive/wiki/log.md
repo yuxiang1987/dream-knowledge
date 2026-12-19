@@ -1,5 +1,11 @@
 # 操作日志
 
+## [2026-12-19] benchmark-analysis | 雷达日报 9 号采集 20 篇增量拆解与筛选登记（8 号有新增、郭震AI 0 新增）
+
+- 操作：在知识库根目录运行 `python .agents/skills/gzh-benchmark-radar/scripts/ingest.py --root . daily --accounts .agents/skills/gzh-benchmark-radar/references/accounts.example.json --limit 5`（付费接口单次执行，无重试），扫 9 号共新增 20 篇（路人甲TM 4、摸鱼小李 1、小林coding 4、卡尔的AI沃茨 3、苍何 3、沉默王二 2、洛洛AI说 1、郭震AI 0、西羊石AI视频 2），已存在跳过 25 篇，正文采集 20/20 成功，互动统计请求成功 11 篇、失败 9 篇（`HTTP 400`，按次计费原则未重试；有效 11 篇中未见 `≥2.0×` 异常样本）。
+- 入库与筛选：20 篇全部完成覆盖——按 `gzh-benchmark-deconstruct` 默认增量路径逐篇通读全部可提取正文后，19 篇深拆新建 `archive/wiki/sources/` 页（含主问题、读者、逐项证据身份、标题兑现、结构、案例、两处以上可逐字定位锚点、限制、可迁移动作、待测方向与商业披露）；1 篇（小林coding《月薪35-50k*16薪，中国又一行业新兴岗位在崛起！这将是程序员未来5年最好的就业方向！》）因属薪资职级与《就业保薪班》招生广告排除体裁且与既往同作品结构、核心卖点、5 名喜报学员与 Q&A 一致，登记复用 `[[sources/小林Agent就业保薪课程推广文章拆解]]`（不另建页、不立案例卡）；[[topics/AI写作案例库]]新增 17 张原作者案例设计参考卡（测试角度与步骤留空待人填；剔除 2 篇无作者自跑测试的解读篇与 1 篇排除复用篇）。
+- 数据与索引：生成 `output/ai-wechat-methodology/雷达-2026-12-19/coverage.json`、`test_coverage.py`，更新 `report.json`（移除本批已覆盖的 20 篇，留存 16 篇既有历史未建来源页条目）与 `雷达简报-2026-12-19.md`（标为 `稳定`）；同步更新 8 个有新增账号作者页、`archive/wiki/index.md`（709 页知识页、743 篇 raw Markdown）、本日志与 `memory/选题池.md`、`memory/log.md`，运行 `wiki_lint.py` 与 `test_coverage.py` 验证通过。
+
 ## [2026-12-16] benchmark-analysis | 雷达日报 9 号采集 26 篇增量拆解与筛选登记（9 号全部有新增）
 
 - 操作：在知识库根目录运行 `python .agents/skills/gzh-benchmark-radar/scripts/ingest.py --root . daily --accounts .agents/skills/gzh-benchmark-radar/references/accounts.example.json --limit 5`（付费接口单次执行，无重试），扫 9 号共新增 26 篇（路人甲TM 3、摸鱼小李 3、小林coding 5、卡尔的AI沃茨 3、苍何 3、沉默王二 3、洛洛AI说 1、郭震AI 3、西羊石AI视频 2），已存在跳过 19 篇，正文采集 26/26 成功，互动统计请求 26/26 成功（摸鱼小李 `2247492556:1` 返回 `read_num: null` 未重试；小林coding《GPT6.3-Astra牛逼，爆肝实测一天，我直接眩晕瘫坐....》阅读 `35431` 为 `2.81×` 异常候选样本）。

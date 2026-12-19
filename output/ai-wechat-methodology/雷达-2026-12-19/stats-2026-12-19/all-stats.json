@@ -1,0 +1,210 @@
+[
+  {
+    "account": "路人甲TM",
+    "id": "2247525980:1",
+    "title": "别只卷画面！LibTV Seedance 2.6，开始卷演技与导演思维",
+    "error": "请求未完成：wechat_mp/v2/fetch_article_stats HTTP 400"
+  },
+  {
+    "account": "路人甲TM",
+    "id": "2247525919:1",
+    "title": "用WorkBuddy，我最离不开的其实是背后的这个ima",
+    "error": "请求未完成：wechat_mp/v2/fetch_article_stats HTTP 400"
+  },
+  {
+    "account": "路人甲TM",
+    "id": "2247525795:1",
+    "title": "GPT-6.3 Astra已经让我们毫无秘密可言",
+    "error": "请求未完成：wechat_mp/v2/fetch_article_stats HTTP 400"
+  },
+  {
+    "account": "路人甲TM",
+    "id": "2247525768:1",
+    "title": "实测商汤6.9 Flash，一个小模型把我干沉默了",
+    "error": "请求未完成：wechat_mp/v2/fetch_article_stats HTTP 400"
+  },
+  {
+    "account": "摸鱼小李",
+    "id": "2247492667:1",
+    "title": "在 LibTV 测完 Seedance 2.6，我更惦记 3.0 了（附导演级提示词）",
+    "error": "请求未完成：wechat_mp/v2/fetch_article_stats HTTP 400"
+  },
+  {
+    "account": "小林coding",
+    "id": "2247567454:1",
+    "title": "Seedance 2.6 首发上线 LibTV！我拉来两大劲敌通宵实测，结果有点意外...",
+    "error": "请求未完成：wechat_mp/v2/fetch_article_stats HTTP 400"
+  },
+  {
+    "account": "小林coding",
+    "id": "2247567418:1",
+    "title": "月薪35-50k*16薪，中国又一行业新兴岗位在崛起！这将是程序员未来5年最好的就业方向！",
+    "error": "请求未完成：wechat_mp/v2/fetch_article_stats HTTP 400"
+  },
+  {
+    "account": "小林coding",
+    "id": "2247567409:1",
+    "title": "DeepSeek V4.1 Flash 1214爆肝实测，速度快得离谱，真不给同行留活路...",
+    "error": "请求未完成：wechat_mp/v2/fetch_article_stats HTTP 400"
+  },
+  {
+    "account": "小林coding",
+    "id": "2247567365:1",
+    "title": "DeepSeek 开源生产级昇腾推理代码，我发现这个事情没那么简单...",
+    "published": null,
+    "read_num": 12277,
+    "like_count": 36,
+    "old_like_count": 100,
+    "share_count": 213,
+    "collect_count": 60,
+    "comment_count": 7,
+    "request_id": "80606ec9-23d6-4c91-b040-131b60563219",
+    "ratio": 1.0
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "id": "2247515034:1",
+    "title": "10大场景横测Seedance 2.6、2.5 和HappyWan， 我要被新模型的导演脑子淘汰了",
+    "published": null,
+    "read_num": 2496,
+    "like_count": 64,
+    "old_like_count": 103,
+    "share_count": 241,
+    "collect_count": 32,
+    "comment_count": 8,
+    "request_id": "527b976d-8f9f-4f2e-a68a-defe900d5fac",
+    "ratio": 0.24
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "id": "2247514963:1",
+    "title": "分享20种GPT-6.3 Astra神级玩法，3D建模已经过时N个版本了",
+    "published": null,
+    "read_num": 14220,
+    "like_count": 209,
+    "old_like_count": 542,
+    "share_count": 1942,
+    "collect_count": 267,
+    "comment_count": 33,
+    "request_id": "fa418e16-01c9-4484-9bb6-3e08adf33598",
+    "ratio": 1.36
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "id": "2247514892:1",
+    "title": "实测OJO 2.0，可算有个敢给我打低分的设计Agent了",
+    "published": null,
+    "read_num": 10429,
+    "like_count": 234,
+    "old_like_count": 470,
+    "share_count": 982,
+    "collect_count": 36,
+    "comment_count": 24,
+    "request_id": "6a9d0ff3-9302-45f2-a6bf-2ff3274fac46",
+    "ratio": 1.0
+  },
+  {
+    "account": "苍何",
+    "id": "2247501481:1",
+    "title": "Seedance 2.6 现在能当导演了（附在 LibTV 一手实测 ）",
+    "published": null,
+    "read_num": 5782,
+    "like_count": 21,
+    "old_like_count": 81,
+    "share_count": 236,
+    "collect_count": 12,
+    "comment_count": 23,
+    "request_id": "efba4144-1977-49d0-b3a2-e3be585ec4ac",
+    "ratio": 0.43
+  },
+  {
+    "account": "苍何",
+    "id": "2247501437:1",
+    "title": "我用 GPT-6.3Astra + Tripo 打造了一座能逛能玩的 3D 美食江湖（附教程）",
+    "published": null,
+    "read_num": 13414,
+    "like_count": 63,
+    "old_like_count": 225,
+    "share_count": 633,
+    "collect_count": 46,
+    "comment_count": 42,
+    "request_id": "8ae79716-76d1-4172-97f0-ae884148ee9f",
+    "ratio": 1.0
+  },
+  {
+    "account": "苍何",
+    "id": "2247501379:1",
+    "title": "终于有国产 Flash 模型能直接生成 3D 和视频了",
+    "published": null,
+    "read_num": 14071,
+    "like_count": 65,
+    "old_like_count": 214,
+    "share_count": 558,
+    "collect_count": 43,
+    "comment_count": 27,
+    "request_id": "b5a3868f-9ef8-46c8-94cc-7f1f129d5866",
+    "ratio": 1.05
+  },
+  {
+    "account": "沉默王二",
+    "id": "2247553058:1",
+    "title": "没让人失望，LibTV持续首发，Seedance 2.6的细腻感也太顶了",
+    "error": "请求未完成：wechat_mp/v2/fetch_article_stats HTTP 400"
+  },
+  {
+    "account": "沉默王二",
+    "id": "2247552946:1",
+    "title": "刚刚，Seedance 2.6 发布，我在火山引擎 Force 大会眩晕瘫坐了...",
+    "published": null,
+    "read_num": 16355,
+    "like_count": 34,
+    "old_like_count": 78,
+    "share_count": 448,
+    "collect_count": 32,
+    "comment_count": 17,
+    "request_id": "ece63aab-ea61-46c0-8f0b-6666f3c8c53d",
+    "ratio": 1.0
+  },
+  {
+    "account": "洛洛AI说",
+    "id": "2247490407:1",
+    "title": "年底新打法！AI 团队拉进项目群，1天赚 5 万",
+    "published": null,
+    "read_num": 10943,
+    "like_count": 127,
+    "old_like_count": 151,
+    "share_count": 338,
+    "collect_count": 59,
+    "comment_count": 32,
+    "request_id": "6bd13311-6a2e-439c-acdf-41ee392bd637",
+    "ratio": 1.0
+  },
+  {
+    "account": "西羊石AI视频",
+    "id": "2247547252:1",
+    "title": "字节这次给视频模型装上了一颗导演的脑子！LibTV首发Seedance 2.6",
+    "published": null,
+    "read_num": 331,
+    "like_count": 8,
+    "old_like_count": 6,
+    "share_count": 24,
+    "collect_count": 10,
+    "comment_count": 1,
+    "request_id": "ddd1ce10-8356-46c0-b58f-354a7a770532",
+    "ratio": 0.16
+  },
+  {
+    "account": "西羊石AI视频",
+    "id": "2247547251:1",
+    "title": "字节Seedance 2.6杀疯了！我在RunningHub一人拍完人生微电影，看完眼眶湿了",
+    "published": null,
+    "read_num": 3733,
+    "like_count": 16,
+    "old_like_count": 28,
+    "share_count": 73,
+    "collect_count": 15,
+    "comment_count": 7,
+    "request_id": "310b3b2b-4583-4f1a-8b10-3ea8337681a5",
+    "ratio": 1.84
+  }
+]

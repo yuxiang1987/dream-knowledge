@@ -2,6 +2,11 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-19] benchmark-radar | 雷达日报 9 号采 20 篇并完成增量入库
+
+- 跑一轮 `ingest.py daily --limit 5`：路人甲TM 4、摸鱼小李 1、小林coding 4、卡尔的AI沃茨 3、苍何 3、沉默王二 2、洛洛AI说 1、郭震AI 0、西羊石AI视频 2（共 20 篇，互动 11/20 成功、9 篇 `HTTP 400` 未重试，有效 11 篇无 `≥2.0×` 异常样本）；产物在 `output/ai-wechat-methodology/雷达-2026-12-19/`。
+- 按 `gzh-benchmark-deconstruct` 默认增量路径完成 19 篇深拆建 source 页、1 篇小林coding 薪资招生广告（`月薪35-50k*16薪`）题材排除并复用 `[[sources/小林Agent就业保薪课程推广文章拆解]]`，向 `archive/wiki/topics/AI写作案例库.md` 补 17 张案例卡（角度与步骤留空，剔除 2 篇解读与 1 篇排除复用），更新 8 个作者页、`archive/wiki/index.md`、`archive/wiki/log.md` 与 `memory/选题池.md`。
+
 ## [2026-12-16] skill | 安装第三方合规审查技能 wechat-content-review
 
 - 从 `https://github.com/otakuminami/wechat-content-review`（`e2cf362`）安装到 `.agents/skills/wechat-content-review/`（含 `SKILL.md`、`references/wechat-guidelines.md`、`LICENSE`），用于公众号文章发布前合规审查；属外部第三方 Skill，不同步 `dream-skills`。

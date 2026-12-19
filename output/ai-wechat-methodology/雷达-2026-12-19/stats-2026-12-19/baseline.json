@@ -1,0 +1,62 @@
+[
+  {
+    "account": "小林coding",
+    "n": 1,
+    "median": 12277,
+    "min": 12277,
+    "max": 12277,
+    "median_like": 36,
+    "median_share": 213,
+    "median_comment": 7
+  },
+  {
+    "account": "卡尔的AI沃茨",
+    "n": 3,
+    "median": 10429,
+    "min": 2496,
+    "max": 14220,
+    "median_like": 209,
+    "median_share": 982,
+    "median_comment": 24
+  },
+  {
+    "account": "苍何",
+    "n": 3,
+    "median": 13414,
+    "min": 5782,
+    "max": 14071,
+    "median_like": 63,
+    "median_share": 558,
+    "median_comment": 27
+  },
+  {
+    "account": "沉默王二",
+    "n": 1,
+    "median": 16355,
+    "min": 16355,
+    "max": 16355,
+    "median_like": 34,
+    "median_share": 448,
+    "median_comment": 17
+  },
+  {
+    "account": "洛洛AI说",
+    "n": 1,
+    "median": 10943,
+    "min": 10943,
+    "max": 10943,
+    "median_like": 127,
+    "median_share": 338,
+    "median_comment": 32
+  },
+  {
+    "account": "西羊石AI视频",
+    "n": 2,
+    "median": 2032,
+    "min": 331,
+    "max": 3733,
+    "median_like": 12,
+    "median_share": 48,
+    "median_comment": 4
+  }
+]

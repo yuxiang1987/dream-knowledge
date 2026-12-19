@@ -1,0 +1,243 @@
+{
+  "acquired_at": "2026-12-19T10:00:33+08:00",
+  "accounts": [
+    {
+      "account": "路人甲TM",
+      "username": "gh_d516081071ec",
+      "fetched": 5,
+      "added": 4,
+      "skipped_existing": 1,
+      "failed": 0,
+      "directory": "raw/article/lurenjiaTM/雷达-2026-12-19",
+      "added_articles": [
+        {
+          "id": "2247525980:1",
+          "title": "别只卷画面！LibTV Seedance 2.6，开始卷演技与导演思维",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525980&idx=1&sn=fbce63b29a1d42c574206d06f63b5c39",
+          "published": "2026-12-18 22:51",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-19/别只卷画面！LibTV Seedance 2.6，开始卷演技与导演思维-2966bc9abf.md"
+        },
+        {
+          "id": "2247525919:1",
+          "title": "用WorkBuddy，我最离不开的其实是背后的这个ima",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525919&idx=1&sn=f444991b2b512ecc9554ab79ab6e2b05",
+          "published": "2026-12-18 20:21",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-19/用WorkBuddy，我最离不开的其实是背后的这个ima-ab06090ae4.md"
+        },
+        {
+          "id": "2247525795:1",
+          "title": "GPT-6.3 Astra已经让我们毫无秘密可言",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525795&idx=1&sn=81303cadecc98f80e674a2248b5095c6",
+          "published": "2026-12-17 11:17",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-19/GPT-6.3 Astra已经让我们毫无秘密可言-718aca42d6.md"
+        },
+        {
+          "id": "2247525768:1",
+          "title": "实测商汤6.9 Flash，一个小模型把我干沉默了",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzMDQyMjcxOA%3D%3D&mid=2247525768&idx=1&sn=fe047e569e3caa3179aa06d10db0b4ce",
+          "published": "2026-12-16 11:08",
+          "raw_path": "raw/article/lurenjiaTM/雷达-2026-12-19/实测商汤6.9 Flash，一个小模型把我干沉默了-a3137a2888.md"
+        }
+      ]
+    },
+    {
+      "account": "摸鱼小李",
+      "username": "gh_3923025946c5",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/摸鱼小李/雷达-2026-12-19",
+      "added_articles": [
+        {
+          "id": "2247492667:1",
+          "title": "在 LibTV 测完 Seedance 2.6，我更惦记 3.0 了（附导演级提示词）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5OTIzMTE1OA%3D%3D&mid=2247492667&idx=1&sn=b5984cf2526a621f6479e904a6369766",
+          "published": "2026-12-18 22:38",
+          "raw_path": "raw/article/摸鱼小李/雷达-2026-12-19/在 LibTV 测完 Seedance 2.6，我更惦记 3.0 了（附导演级提示词）-3021a50515.md"
+        }
+      ]
+    },
+    {
+      "account": "小林coding",
+      "username": "gh_fc46cf2353fc",
+      "fetched": 5,
+      "added": 4,
+      "skipped_existing": 1,
+      "failed": 0,
+      "directory": "raw/article/小林coding/雷达-2026-12-19",
+      "added_articles": [
+        {
+          "id": "2247567454:1",
+          "title": "Seedance 2.6 首发上线 LibTV！我拉来两大劲敌通宵实测，结果有点意外...",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567454&idx=1&sn=b6ab0463f4e5c5e8c873d41b263bd720",
+          "published": "2026-12-18 21:01",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-19/Seedance 2.6 首发上线 LibTV！我拉来两大劲敌通宵实测，结果有点意外-2783903c59.md"
+        },
+        {
+          "id": "2247567418:1",
+          "title": "月薪35-50k*16薪，中国又一行业新兴岗位在崛起！这将是程序员未来5年最好的就业方向！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567418&idx=1&sn=5bc3979ff4a23eb214baa8e1e7550779",
+          "published": "2026-12-18 14:12",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-19/月薪35-50k_16薪，中国又一行业新兴岗位在崛起！这将是程序员未来5年最好的就业方向！-28ecbf3037.md"
+        },
+        {
+          "id": "2247567409:1",
+          "title": "DeepSeek V4.1 Flash 1214爆肝实测，速度快得离谱，真不给同行留活路...",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567409&idx=1&sn=3a5b3d729e6e7c8f073e2018f73f63c8",
+          "published": "2026-12-17 17:23",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-19/DeepSeek V4.1 Flash 1214爆肝实测，速度快得离谱，真不给同行留活路-0daebfb25f.md"
+        },
+        {
+          "id": "2247567365:1",
+          "title": "DeepSeek 开源生产级昇腾推理代码，我发现这个事情没那么简单...",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ%3D%3D&mid=2247567365&idx=1&sn=90169eb74f60def2cbc1e46242e8431c",
+          "published": "2026-12-16 17:22",
+          "raw_path": "raw/article/小林coding/雷达-2026-12-19/DeepSeek 开源生产级昇腾推理代码，我发现这个事情没那么简单-4021238db3.md"
+        }
+      ]
+    },
+    {
+      "account": "卡尔的AI沃茨",
+      "username": "gh_1421d5e48ca9",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/卡尔的AI沃茨/雷达-2026-12-19",
+      "added_articles": [
+        {
+          "id": "2247515034:1",
+          "title": "10大场景横测Seedance 2.6、2.5 和HappyWan， 我要被新模型的导演脑子淘汰了",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247515034&idx=1&sn=a4fe9f003c19e53cbd3e423d923c3523",
+          "published": "2026-12-18 23:15",
+          "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-19/10大场景横测Seedance 2.6、2.5 和HappyWan， 我要被新模型的导演脑子淘汰了-ebda134c8f.md"
+        },
+        {
+          "id": "2247514963:1",
+          "title": "分享20种GPT-6.3 Astra神级玩法，3D建模已经过时N个版本了",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514963&idx=1&sn=cc79abd5c550661c23108f90168f7c85",
+          "published": "2026-12-17 10:35",
+          "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-19/分享20种GPT-6.3 Astra神级玩法，3D建模已经过时N个版本了-ba2ab75210.md"
+        },
+        {
+          "id": "2247514892:1",
+          "title": "实测OJO 2.0，可算有个敢给我打低分的设计Agent了",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw%3D%3D&mid=2247514892&idx=1&sn=9a52e2452faec8d84e21f8ace6ca8a3f",
+          "published": "2026-12-16 21:25",
+          "raw_path": "raw/article/卡尔的AI沃茨/雷达-2026-12-19/实测OJO 2.0，可算有个敢给我打低分的设计Agent了-efd665328d.md"
+        }
+      ]
+    },
+    {
+      "account": "苍何",
+      "username": "gh_fdb597c42fa4",
+      "fetched": 5,
+      "added": 3,
+      "skipped_existing": 2,
+      "failed": 0,
+      "directory": "raw/article/苍何/雷达-2026-12-19",
+      "added_articles": [
+        {
+          "id": "2247501481:1",
+          "title": "Seedance 2.6 现在能当导演了（附在 LibTV 一手实测 ）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501481&idx=1&sn=270eda76c25ae991e92ddb2678d95f2c",
+          "published": "2026-12-18 22:40",
+          "raw_path": "raw/article/苍何/雷达-2026-12-19/Seedance 2.6 现在能当导演了（附在 LibTV 一手实测 ）-563b4750cc.md"
+        },
+        {
+          "id": "2247501437:1",
+          "title": "我用 GPT-6.3Astra + Tripo 打造了一座能逛能玩的 3D 美食江湖（附教程）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501437&idx=1&sn=14ba5855cb39eb22e60c120b9d823983",
+          "published": "2026-12-17 17:58",
+          "raw_path": "raw/article/苍何/雷达-2026-12-19/我用 GPT-6.3Astra + Tripo 打造了一座能逛能玩的 3D 美食江湖（附教程）-68e8495fc3.md"
+        },
+        {
+          "id": "2247501379:1",
+          "title": "终于有国产 Flash 模型能直接生成 3D 和视频了",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA%3D%3D&mid=2247501379&idx=1&sn=fa4685a46bf3d08b19ea75b465043892",
+          "published": "2026-12-16 16:56",
+          "raw_path": "raw/article/苍何/雷达-2026-12-19/终于有国产 Flash 模型能直接生成 3D 和视频了-2c13ae63f0.md"
+        }
+      ]
+    },
+    {
+      "account": "沉默王二",
+      "username": "gh_f0ee5948865f",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/chenmowanger/雷达-2026-12-19",
+      "added_articles": [
+        {
+          "id": "2247553058:1",
+          "title": "没让人失望，LibTV持续首发，Seedance 2.6的细腻感也太顶了",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247553058&idx=1&sn=4f6d7fa50ba21ee4312e34715fa315df",
+          "published": "2026-12-18 21:02",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-12-19/没让人失望，LibTV持续首发，Seedance 2.6的细腻感也太顶了-c27f1c3323.md"
+        },
+        {
+          "id": "2247552946:1",
+          "title": "刚刚，Seedance 2.6 发布，我在火山引擎 Force 大会眩晕瘫坐了...",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIxNzQwNjM3NA%3D%3D&mid=2247552946&idx=1&sn=0e46d10e808367a657915f7214420cc0",
+          "published": "2026-12-16 18:17",
+          "raw_path": "raw/article/chenmowanger/雷达-2026-12-19/刚刚，Seedance 2.6 发布，我在火山引擎 Force 大会眩晕瘫坐了-3f8d2b26f2.md"
+        }
+      ]
+    },
+    {
+      "account": "洛洛AI说",
+      "username": "gh_426cd27710df",
+      "fetched": 5,
+      "added": 1,
+      "skipped_existing": 4,
+      "failed": 0,
+      "directory": "raw/article/洛洛AI说/雷达-2026-12-19",
+      "added_articles": [
+        {
+          "id": "2247490407:1",
+          "title": "年底新打法！AI 团队拉进项目群，1天赚 5 万",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzY0MDM2MTExNQ%3D%3D&mid=2247490407&idx=1&sn=b9da4c52b0ee3bef3cd46ad2b1c7087f",
+          "published": "2026-12-17 10:41",
+          "raw_path": "raw/article/洛洛AI说/雷达-2026-12-19/年底新打法！AI 团队拉进项目群，1天赚 5 万-3400bdf3e4.md"
+        }
+      ]
+    },
+    {
+      "account": "郭震AI",
+      "username": "gh_ce69fa698e90",
+      "fetched": 5,
+      "added": 0,
+      "skipped_existing": 5,
+      "failed": 0,
+      "directory": "raw/article/郭震AI/雷达-2026-12-19",
+      "added_articles": []
+    },
+    {
+      "account": "西羊石AI视频",
+      "username": "gh_f5c1e588b297",
+      "fetched": 5,
+      "added": 2,
+      "skipped_existing": 3,
+      "failed": 0,
+      "directory": "raw/article/西羊石AI视频/雷达-2026-12-19",
+      "added_articles": [
+        {
+          "id": "2247547252:1",
+          "title": "字节这次给视频模型装上了一颗导演的脑子！LibTV首发Seedance 2.6",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5MTk3OA%3D%3D&mid=2247547252&idx=1&sn=a4da96dcf9d877c3153e4c1b17bed824",
+          "published": "2026-12-18 23:50",
+          "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-19/字节这次给视频模型装上了一颗导演的脑子！LibTV首发Seedance 2.6-27b4d636cb.md"
+        },
+        {
+          "id": "2247547251:1",
+          "title": "字节Seedance 2.6杀疯了！我在RunningHub一人拍完人生微电影，看完眼眶湿了",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5MTk3OA%3D%3D&mid=2247547251&idx=1&sn=655112c5b1bf00b28f5bae54a95a454e",
+          "published": "2026-12-18 23:11",
+          "raw_path": "raw/article/西羊石AI视频/雷达-2026-12-19/字节Seedance 2.6杀疯了！我在RunningHub一人拍完人生微电影，看完眼眶湿了-e2afcb2e50.md"
+        }
+      ]
+    }
+  ]
+}
