@@ -2,6 +2,10 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-21] skill | md-wechat-layout 晴蓝手记高亮改晴蓝下划虚线并增加自动加粗规则
+
+- 按用户要求将 `md-wechat-layout` 晴蓝手记 `==高亮==` 从浅蓝底色改为透明底晴蓝下划虚线（`1.5px dashed #46b7ff`），并在临时排版副本规则中增加自动双层强调（关键短词/操作入口补 `**加粗**`、核心结论/金句补 `==下划虚线==`）；36 项单测与仓库规则测试全部通过，已同步提交推送至 `dream-skills`（`eca5691`）并更新 `scripts/installed_skills.json`。
+
 ## [2026-12-19] benchmark-radar | 雷达日报 9 号采 20 篇并完成增量入库
 
 - 跑一轮 `ingest.py daily --limit 5`：路人甲TM 4、摸鱼小李 1、小林coding 4、卡尔的AI沃茨 3、苍何 3、沉默王二 2、洛洛AI说 1、郭震AI 0、西羊石AI视频 2（共 20 篇，互动 11/20 成功、9 篇 `HTTP 400` 未重试，有效 11 篇无 `≥2.0×` 异常样本）；产物在 `output/ai-wechat-methodology/雷达-2026-12-19/`。
