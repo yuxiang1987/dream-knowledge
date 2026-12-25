@@ -2,6 +2,10 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-25] skill | gzh-webchat-cover 重构为梦哥 IP 漫画封面体系
+
+- 按用户要求废弃原路人甲式封面规范及旧样本，重构 `gzh-webchat-cover`：仅固定梦哥头像 IP 主角（`assets/mengge-avatar.png`），背景、穿着、姿势、道具与文字样式均按文章内容自由多变，保留 `2.35:1` / `1:1` 防切字门槛；单测与体检全通过，已同步提交推送 `dream-skills`（`e3cc955`）并更新 `scripts/installed_skills.json`。
+
 ## [2026-12-25] cover | 主动学习 Skill 文章封面
 
 - 按封面 Skill 生成「AI带你主动学习」横版及方图，保存在 `output/active-learning-cover/`，已检查横版和裁剪预览。
