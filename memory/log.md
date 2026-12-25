@@ -2,6 +2,10 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-25] cover | 主动学习 Skill 文章封面
+
+- 按封面 Skill 生成「AI带你主动学习」横版及方图，保存在 `output/active-learning-cover/`，已检查横版和裁剪预览。
+
 ## [2026-12-21] skill | md-wechat-layout 晴蓝手记高亮改晴蓝下划虚线并增加自动加粗规则
 
 - 按用户要求将 `md-wechat-layout` 晴蓝手记 `==高亮==` 从浅蓝底色改为透明底晴蓝下划虚线（`1.5px dashed #46b7ff`），并在临时排版副本规则中增加自动双层强调（关键短词/操作入口补 `**加粗**`、核心结论/金句补 `==下划虚线==`）；36 项单测与仓库规则测试全部通过，已同步提交推送至 `dream-skills`（`eca5691`）并更新 `scripts/installed_skills.json`。
