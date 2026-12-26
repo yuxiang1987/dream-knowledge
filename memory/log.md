@@ -2,6 +2,10 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-26] skill | 优化 wechat-article-writing 与 gzh-final-check 四项内容结构标准
+
+- 按用户要求强化「痛点或热点开头」「明确受众目标」「有依据的作者观点与 1 到 3 句自然金句」「全文与目录层层递进结构」，消除写作参考文件中与金句冲突的旧表述并补齐回归样例与自动化门禁测试；已同步提交推送至 `dream-skills`（`f910495`）并更新 `scripts/installed_skills.json`。
+
 ## [2026-12-25] skill | gzh-webchat-cover 重构为梦哥 IP 漫画封面体系
 
 - 按用户要求废弃原路人甲式封面规范及旧样本，重构 `gzh-webchat-cover`：仅固定梦哥头像 IP 主角（`assets/mengge-avatar.png`），背景、穿着、姿势、道具与文字样式均按文章内容自由多变，保留 `2.35:1` / `1:1` 防切字门槛；单测与体检全通过，已同步提交推送 `dream-skills`（`e3cc955`）并更新 `scripts/installed_skills.json`。
@@ -16,8 +20,7 @@
 
 ## [2026-12-19] benchmark-radar | 雷达日报 9 号采 20 篇并完成增量入库
 
-- 跑一轮 `ingest.py daily --limit 5`：路人甲TM 4、摸鱼小李 1、小林coding 4、卡尔的AI沃茨 3、苍何 3、沉默王二 2、洛洛AI说 1、郭震AI 0、西羊石AI视频 2（共 20 篇，互动 11/20 成功、9 篇 `HTTP 400` 未重试，有效 11 篇无 `≥2.0×` 异常样本）；产物在 `output/ai-wechat-methodology/雷达-2026-12-19/`。
-- 按 `gzh-benchmark-deconstruct` 默认增量路径完成 19 篇深拆建 source 页、1 篇小林coding 薪资招生广告（`月薪35-50k*16薪`）题材排除并复用 `[[sources/小林Agent就业保薪课程推广文章拆解]]`，向 `archive/wiki/topics/AI写作案例库.md` 补 17 张案例卡（角度与步骤留空，剔除 2 篇解读与 1 篇排除复用），更新 8 个作者页、`archive/wiki/index.md`、`archive/wiki/log.md` 与 `memory/选题池.md`。
+- 跑 `ingest.py daily --limit 5` 共采 20 篇（互动 11/20 成功、9 篇 `HTTP 400`，无 `≥2.0×` 异常），产物在 `output/ai-wechat-methodology/雷达-2026-12-19/`；增量深拆 19 篇、排除复用 1 篇，补案例卡 17 张并更新作者页、索引、日志与 `memory/选题池.md`。
 
 ## [2026-12-16] skill | 安装第三方合规审查技能 wechat-content-review
 
@@ -29,8 +32,7 @@
 
 ## [2026-12-16] benchmark-radar | 雷达日报 9 号采 26 篇并完成增量入库
 
-- 跑一轮 `ingest.py daily --limit 5`：路人甲TM 3、摸鱼小李 3、小林coding 5、卡尔的AI沃茨 3、苍何 3、沉默王二 3、洛洛AI说 1、郭震AI 3、西羊石AI视频 2（共 26 篇，互动 26/26 成功，摸鱼小李 1 篇 `read_num: null` 未重试，小林 `GPT6.3-Astra` 阅读 35431 为 2.81× 异常候选）；产物在 `output/ai-wechat-methodology/雷达-2026-12-16/`。
-- 按 `gzh-benchmark-deconstruct` 默认增量路径完成 26 篇深拆建 source 页（0 排除、0 复用），向 `archive/wiki/topics/AI写作案例库.md` 补 24 张案例卡（角度与步骤留空，剔除无自测案例的 2 篇 `LibTV Arena` 榜单解读），更新 9 个作者页、`archive/wiki/index.md`、`archive/wiki/log.md` 与 `memory/选题池.md`。
+- 跑 `ingest.py daily --limit 5` 共采 26 篇（互动 26/26 成功，小林 `GPT6.3-Astra` 35431 为 2.81× 异常），产物在 `output/ai-wechat-methodology/雷达-2026-12-16/`；增量深拆 26 篇、补案例卡 24 张并更新作者页、索引、日志与 `memory/选题池.md`。
 
 ## [2026-12-16] skill | md-wechat-layout 去掉英文下划虚线与行内代码虚线边框
 
@@ -42,8 +44,7 @@
 
 ## [2026-12-12] benchmark-radar | 雷达日报 9 号采 8 篇并完成增量入库
 
-- 跑一轮 `ingest.py daily --limit 5`：路人甲TM 1、摸鱼小李 0、小林coding 2、卡尔的AI沃茨 2、苍何 1、沉默王二 1、洛洛AI说 0、郭震AI 0、西羊石AI视频 1（共 8 篇，互动 8 篇全部 `HTTP 400` 未重试）；产物在 `output/ai-wechat-methodology/雷达-2026-12-12/`。
-- 按 `gzh-benchmark-deconstruct` 默认增量路径完成 8 篇深拆建 source 页（0 排除、0 复用），向 `archive/wiki/topics/AI写作案例库.md` 补 7 张案例卡（角度与步骤留空，剔除无实测的 `CodeBuddy Security` 解读篇），更新 6 个作者页、`archive/wiki/index.md`、`archive/wiki/log.md` 与 `memory/选题池.md`。
+- 跑 `ingest.py daily --limit 5` 共采 8 篇（互动 8 篇 `HTTP 400`），产物在 `output/ai-wechat-methodology/雷达-2026-12-12/`；增量深拆 8 篇、补案例卡 7 张并更新作者页、索引、日志与 `memory/选题池.md`。
 
 ## [2026-12-12] draft | TwiceTodo 开头与大纲草稿
 
@@ -60,8 +61,7 @@
 
 ## [2026-12-10] benchmark-radar | 雷达日报 9 号采 11 篇并完成增量入库
 
-- 跑一轮 `ingest.py daily --limit 5`：路人甲TM 2、摸鱼小李 2、小林coding 2、卡尔的AI沃茨 1、苍何 0、沉默王二 2、洛洛AI说 1、郭震AI 1、西羊石AI视频 0（共 11 篇，互动 10 有效 / 1 空值未重试）；产物在 `output/ai-wechat-methodology/雷达-2026-12-10/`。
-- 按 `gzh-benchmark-deconstruct` 默认增量路径完成 11 篇深拆建 source 页（0 排除、0 复用），向 `archive/wiki/topics/AI写作案例库.md` 补 10 张案例卡（角度与步骤留空），更新 7 个作者页、`archive/wiki/index.md`、`archive/wiki/log.md` 与 `memory/选题池.md`。
+- 跑 `ingest.py daily --limit 5` 共采 11 篇（互动 10 有效 / 1 空值），产物在 `output/ai-wechat-methodology/雷达-2026-12-10/`；增量深拆 11 篇、补案例卡 10 张并更新作者页、索引、日志与 `memory/选题池.md`。
 
 ## [2026-12-09] refactor | 知识库改为「薄记忆 + 冷档案」
 
