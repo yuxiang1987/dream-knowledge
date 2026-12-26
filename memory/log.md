@@ -2,6 +2,10 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-26] skill | 新建晴蓝复古像素窗口配图技能 gzh-pixel-illustrations
+
+- 从 `active-learning` 系列晴蓝像素插图抽取风格 DNA、五种版式与提示词模板，固定在每张图窗口标题栏左侧嵌入梦哥 16-bit 像素圆形头像、右下角带「程序员梦哥」克制署名，并以 `06-大脑最省力法则-晴蓝像素.jpg` 生成含头像示例图（`output/active-learning/imgs/06-大脑最省力法则-晴蓝像素-含头像示例.jpg`）；已同步 `dream-skills`（`b57f6e8`）与 `scripts/installed_skills.json`。
+
 ## [2026-12-26] skill | 优化 wechat-article-writing 与 gzh-final-check 四项内容结构标准
 
 - 按用户要求强化「痛点或热点开头」「明确受众目标」「有依据的作者观点与 1 到 3 句自然金句」「全文与目录层层递进结构」，消除写作参考文件中与金句冲突的旧表述并补齐回归样例与自动化门禁测试；已同步提交推送至 `dream-skills`（`f910495`）并更新 `scripts/installed_skills.json`。
