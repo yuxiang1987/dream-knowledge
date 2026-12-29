@@ -2,6 +2,10 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-29] skill | 优化 gzh-pixel-illustrations 为无外围背景透明底、细边框与无署名
+
+- 结合《期末考试告别题海战术！用 ima 知识库 + WorkBuddy 帮孩子精准查漏补缺（优化版）》3 张插图与 1 个效果演示 GIF 重制需求，更新 `gzh-pixel-illustrations` 去掉淡蓝网格底、星光与右下角署名、收细像素边框，并新增 `.agents/skills/gzh-pixel-illustrations/scripts/transparent_window.py` 透明底抠图脚本及单测；已同步推送 `dream-skills`（`2a421ae`）与 `scripts/installed_skills.json`。
+
 ## [2026-12-26] skill | 新建晴蓝复古像素窗口配图技能 gzh-pixel-illustrations
 
 - 从 `active-learning` 系列晴蓝像素插图抽取风格 DNA、五种版式与提示词模板，固定在每张图窗口标题栏左侧嵌入梦哥 16-bit 像素圆形头像、右下角带「程序员梦哥」克制署名，并以 `06-大脑最省力法则-晴蓝像素.jpg` 生成含头像示例图（`output/active-learning/imgs/06-大脑最省力法则-晴蓝像素-含头像示例.jpg`）；已同步 `dream-skills`（`b57f6e8`）与 `scripts/installed_skills.json`。
