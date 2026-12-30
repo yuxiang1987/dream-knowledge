@@ -1,7 +1,8 @@
 {
   "repository": "https://github.com/yuxiang1987/dream-skills",
-  "commit": "7dbba7b6f55114b8220a8812f5ff940c9164c10a",
+  "commit": "b35fe91d5a560d9821d6d8e8e9366300720b2c5d",
   "skills": [
+    "gzh-webchat-cover",
     "md-wechat-layout",
     "gzh-final-check",
     "wechat-article-writing",
@@ -46,6 +47,13 @@
     "gzh-topic-planning/references/changelog.md": "ffd922c44516208e971afe33321cd2bf3dcc534790d360580c821f6650959345",
     "gzh-topic-planning/references/entry-points.md": "0bf48caa12569c3a6bf9123a671747949d53711a85c89028790ae9c1ddbe47a3",
     "gzh-topic-planning/tests/editorial-cases.md": "c1f4994dd9cf480a02ea72ee09fdc82c989fc4bd9a71e647ac780ecd230bf6df",
+    "gzh-webchat-cover/SKILL.md": "00a1c2bc5a9b4eee761f35e18f62cbf39e22d6a3ac35603ed7be23967ffb7fd4",
+    "gzh-webchat-cover/agents/openai.yaml": "717faa521880423abe53f7b2d9037bb3bbd810e890796cf9730c45daff24514c",
+    "gzh-webchat-cover/references/changelog.md": "ebd18c3c1d26e5f53f924fe773d863aba3a65a3e51cade6d3e0e6604b49b60d1",
+    "gzh-webchat-cover/references/style-dna.md": "a78a3206037139dcceb94b6122cd93218e0029f5cad94b1efadaeb7c2a4206ce",
+    "gzh-webchat-cover/scripts/stamp_cover.py": "3783c694805020a154a8b1979fc260dd95b1f506f72b578988218efa4d26d7af",
+    "gzh-webchat-cover/tests/cover-cases.md": "a6f16734effdcc3f2c124320617e35a33216bcacb8af5288ba67b401edb08698",
+    "gzh-webchat-cover/tests/test_stamp_cover.py": "6a9f553417bab66d8ebdc8c0ce520aae15f14894ac4b289eb18017542eb4c955",
     "md-wechat-layout/SKILL.md": "3e9908a27694ba1642e9865070631c4f962cc6b6cc3b7ebc0dbd07947745b7c8",
     "md-wechat-layout/agents/openai.yaml": "57f447cbf2e07ebe0c6d181a32b36a219b24f196f22f6845e47a608d118ed8f9",
     "md-wechat-layout/assets/blue-journal-demo.md": "53d05a635f920a91b5600e5ca213531b305f0815ddc9c854781e6cd5a57a7bd3",
@@ -1831,6 +1839,7 @@
     "gzh-topic-planning": "e89828a1ddff7a73f70057a6ad6ba997a0f77550",
     "gzh-benchmark-deconstruct": "e89828a1ddff7a73f70057a6ad6ba997a0f77550",
     "gzh-benchmark-radar": "e89828a1ddff7a73f70057a6ad6ba997a0f77550",
-    "gzh-svg-intro": "b8fe9ac8d6da73739c5f89076713e7e392070b60"
+    "gzh-svg-intro": "b8fe9ac8d6da73739c5f89076713e7e392070b60",
+    "gzh-webchat-cover": "b35fe91d5a560d9821d6d8e8e9366300720b2c5d"
   }
 }
