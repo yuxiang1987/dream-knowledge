@@ -2,9 +2,9 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
-## [2026-12-30] skill | 清理旧配图技能并重构 gzh-webchat-cover 为晴蓝圆形印章版
+## [2026-12-30] skill | 清理旧配图技能并重构 gzh-webchat-cover 为纯净题材自适应版
 
-- 删除三套正文配图技能与旧封面技能（`8f53c49`、`7dbba7b`），按「极轻品牌锚点 + 题材自适应画面」重构 `gzh-webchat-cover`（生图直出大字 + 脚本叠加右上角晴蓝「梦哥」圆形印章与 1:1 预览），同步推送 `dream-skills`（`b35fe91`）并更新 `scripts/installed_skills.json`。
+- 删除三套正文配图技能与旧封面技能（`8f53c49`、`7dbba7b`），重构 `gzh-webchat-cover` 为 5 档题材自适应 + 单命题隐喻 + 生图直出大字 + 脚本标准 900×383 与 1:1 预览（按用户反馈移除右上角「梦哥」圆形印章），同步推送 `dream-skills`（`3b7eadb`）并更新 `scripts/installed_skills.json`。
 
 ## [2026-12-29] skill | 优化 gzh-pixel-illustrations 为无外围背景透明底、细边框与无署名
 
