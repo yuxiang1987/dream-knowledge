@@ -4,7 +4,7 @@
 
 ## [2026-12-30] skill | 清理旧配图技能并重构 gzh-webchat-cover 为纯净题材自适应版
 
-- 删除三套正文配图技能与旧封面技能（`8f53c49`、`7dbba7b`），重构 `gzh-webchat-cover` 为 5 档题材自适应 + 单命题隐喻 + 生图直出大字 + 脚本标准 900×383 与 1:1 预览（按用户反馈移除右上角「梦哥」圆形印章），同步推送 `dream-skills`（`3b7eadb`）并更新 `scripts/installed_skills.json`。
+- 删除三套正文配图技能与旧封面技能（`8f53c49`、`7dbba7b`），重构 `gzh-webchat-cover` 为 5 档题材自适应 + 单命题隐喻 + 字体随题材多变生图直出 + 脚本标准 900×383 与 1:1 预览（无右上角印章），已同步推送 `dream-skills` 并更新 `scripts/installed_skills.json`。
 
 ## [2026-12-29] skill | 优化 gzh-pixel-illustrations 为无外围背景透明底、细边框与无署名
 

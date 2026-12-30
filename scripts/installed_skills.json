@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/yuxiang1987/dream-skills",
-  "commit": "3b7eadb5f74f1729451d0e5e2a8c7c4386e3c21c",
+  "commit": "11673b46edc6928607550d3d05573dcd74c6b559",
   "skills": [
     "gzh-webchat-cover",
     "md-wechat-layout",
@@ -47,12 +47,12 @@
     "gzh-topic-planning/references/changelog.md": "ffd922c44516208e971afe33321cd2bf3dcc534790d360580c821f6650959345",
     "gzh-topic-planning/references/entry-points.md": "0bf48caa12569c3a6bf9123a671747949d53711a85c89028790ae9c1ddbe47a3",
     "gzh-topic-planning/tests/editorial-cases.md": "c1f4994dd9cf480a02ea72ee09fdc82c989fc4bd9a71e647ac780ecd230bf6df",
-    "gzh-webchat-cover/SKILL.md": "b0564a427277622ad36c3ade7f261b6bd881be7e72a24eec89fbd9620d231949",
+    "gzh-webchat-cover/SKILL.md": "412cd6b38f086fef95770c24021ae9599a34fe1a4c4b8b63e8beb9b8fdf3228b",
     "gzh-webchat-cover/agents/openai.yaml": "390021f8c03e51ed22ba8dd40039f6912199387285553e2f9367188d7e30acff",
-    "gzh-webchat-cover/references/changelog.md": "2bd4d30ade71e87157a63e7068874373c9e371f69effce6681020b9bbc9fbcfb",
-    "gzh-webchat-cover/references/style-dna.md": "c238b5f57249b39788e6f69f3f61ef60359899f231c125dcd56e946daaec90d9",
+    "gzh-webchat-cover/references/changelog.md": "164183b9d9b49e2b8782a0247dde409cb6cb3f6a4c5b3936aef2b69303397396",
+    "gzh-webchat-cover/references/style-dna.md": "9fb0ad0f6845b90f22e430a8b00f83d5de686452c2783364049f253f5d60acec",
     "gzh-webchat-cover/scripts/prepare_cover.py": "e83748d99827526a6d681071544863841b3bb739275bbb9f68008b76a63a7707",
-    "gzh-webchat-cover/tests/cover-cases.md": "22b10a2cfab1efa4e0e97c1f23ede2cdd0f831889b4cc3d2dc1ec8e206654765",
+    "gzh-webchat-cover/tests/cover-cases.md": "2e5dd2939b8ec4d2a08d3abde6cfd9cb926c2a94dc15b0fc41db696a7daf3033",
     "gzh-webchat-cover/tests/test_prepare_cover.py": "14ba7fbd782fce92c3c23b20530a7c05fa08ad765317a17679eaa40d1fea1166",
     "md-wechat-layout/SKILL.md": "3e9908a27694ba1642e9865070631c4f962cc6b6cc3b7ebc0dbd07947745b7c8",
     "md-wechat-layout/agents/openai.yaml": "57f447cbf2e07ebe0c6d181a32b36a219b24f196f22f6845e47a608d118ed8f9",
@@ -1840,6 +1840,6 @@
     "gzh-benchmark-deconstruct": "e89828a1ddff7a73f70057a6ad6ba997a0f77550",
     "gzh-benchmark-radar": "e89828a1ddff7a73f70057a6ad6ba997a0f77550",
     "gzh-svg-intro": "b8fe9ac8d6da73739c5f89076713e7e392070b60",
-    "gzh-webchat-cover": "3b7eadb5f74f1729451d0e5e2a8c7c4386e3c21c"
+    "gzh-webchat-cover": "11673b46edc6928607550d3d05573dcd74c6b559"
   }
 }
