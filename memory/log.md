@@ -2,6 +2,10 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-30] skill | 安装第三方配图技能 ian-xiaohei-illustrations
+
+- 从 `https://github.com/helloianneo/ian-xiaohei-illustrations`（`0741fd1`）安装到 `.agents/skills/ian-xiaohei-illustrations/`（含 LICENSE、NOTICE.md）；外部第三方 Skill，不同步 `dream-skills`。
+
 ## [2026-12-29] skill | 优化 gzh-pixel-illustrations 为无外围背景透明底、细边框与无署名
 
 - 结合《期末考试告别题海战术！用 ima 知识库 + WorkBuddy 帮孩子精准查漏补缺（优化版）》3 张插图与 1 个效果演示 GIF 重制需求，更新 `gzh-pixel-illustrations` 去掉淡蓝网格底、星光与右下角署名、收细像素边框，并新增 `.agents/skills/gzh-pixel-illustrations/scripts/transparent_window.py` 透明底抠图脚本及单测；已同步推送 `dream-skills`（`2a421ae`）与 `scripts/installed_skills.json`。
