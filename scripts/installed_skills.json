@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/yuxiang1987/dream-skills",
-  "commit": "b57f6e8079ed30e8ab9ee26dfee2e11fd9126d73",
+  "commit": "8f53c49ac2082a7ffae08a17196ca5bdc44fc467",
   "skills": [
     "gzh-webchat-cover",
     "md-wechat-layout",
@@ -9,8 +9,7 @@
     "gzh-topic-planning",
     "gzh-benchmark-deconstruct",
     "gzh-benchmark-radar",
-    "gzh-svg-intro",
-    "gzh-pixel-illustrations"
+    "gzh-svg-intro"
   ],
   "sha256": {
     "gzh-benchmark-deconstruct/SKILL.md": "36401457b25378d39ff76def8e2cdb928712f89d6f2e70632f6a53cdefa92181",
@@ -37,16 +36,6 @@
     "gzh-final-check/scripts/check_article_length.py": "ee01dd8af803d907ca274616334f982b5fc25f2082b006fe617104a8a5456cff",
     "gzh-final-check/tests/review-cases.md": "4c23751ceed1113871a5328570afb08b87a260e387e55ac9721a4ee759c71c72",
     "gzh-final-check/tests/test_article_length.py": "c4fc0a04c03152da9e15e90f893e2ab15849e41f5fa46716caa723ae8be20963",
-    "gzh-pixel-illustrations/SKILL.md": "d7cf96ad0cc247e0d239402c833a14c9eb1ee1dfa7778d3e19270692d3ec2706",
-    "gzh-pixel-illustrations/agents/openai.yaml": "6079234311bacb60cbb00a2d288c652ea4b0ed901865166f5fb6d120a22d6afc",
-    "gzh-pixel-illustrations/assets/mengge-avatar.png": "73fe58bfd04a3396767b4e776862f5c48444cafb1fc21bd90fa617450e6e5556",
-    "gzh-pixel-illustrations/assets/style-reference-sample.jpg": "442218bf75f2a737e4305d114ca3a8546e1a0bfc02ff2ec906868d3900760b4c",
-    "gzh-pixel-illustrations/references/changelog.md": "117cb59cbb62144271c3d6454cf6a9d9e4f34a00025bd3e0e718ddd366c60515",
-    "gzh-pixel-illustrations/references/layout-patterns.md": "1cb14ee49a709e943bd23085c47b2ea834b5e01c9f6e337061e90b3ee5396b62",
-    "gzh-pixel-illustrations/references/prompt-template.md": "45cb8dc0dff02e4d9229966d48c57eabc9fa3bd3c71ed12bdf4164b0afe92909",
-    "gzh-pixel-illustrations/references/style-dna.md": "8228fe01546554c4bbd60e30fb00c61d6b8824566b3da67a63572207391596dd",
-    "gzh-pixel-illustrations/scripts/transparent_window.py": "f94517f9c3b5dc366d4645f9cac51b7d676ed37b6e46b24a8cc9da66bb8e79ea",
-    "gzh-pixel-illustrations/tests/illustration-cases.md": "1642ce68749210064893dbcdfcc9fbbccc865a384a762c3c0684850971572d90",
     "gzh-svg-intro/SKILL.md": "cf5148eb365ebb2fe5f1d5d8f263d0494acff588f73244fafab6b484da510219",
     "gzh-svg-intro/agents/openai.yaml": "236cc9787b983d5accf1b234f49f88e83c96e92396319e144c5dcc357383ee83",
     "gzh-svg-intro/assets/brand-opener.svg.frag": "e79e2399011b57e9a5ca0e3c7fe8981c54337838aa48fc71a27bba6b182b89a1",
@@ -1853,7 +1842,6 @@
     "gzh-benchmark-deconstruct": "e89828a1ddff7a73f70057a6ad6ba997a0f77550",
     "gzh-benchmark-radar": "e89828a1ddff7a73f70057a6ad6ba997a0f77550",
     "gzh-webchat-cover": "e3cc95532098c5f09f382208fa0796fa01160408",
-    "gzh-svg-intro": "b8fe9ac8d6da73739c5f89076713e7e392070b60",
-    "gzh-pixel-illustrations": "2a421ae67526d93ff691530a419ea4833a5f1185"
+    "gzh-svg-intro": "b8fe9ac8d6da73739c5f89076713e7e392070b60"
   }
 }

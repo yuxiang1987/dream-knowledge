@@ -2,13 +2,13 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
-## [2026-12-30] skill | 安装第三方配图技能 ian-xiaohei-illustrations
+## [2026-12-30] skill | 删除三套正文配图技能并同步 dream-skills
 
-- 从 `https://github.com/helloianneo/ian-xiaohei-illustrations`（`0741fd1`）安装到 `.agents/skills/ian-xiaohei-illustrations/`（含 LICENSE、NOTICE.md）；外部第三方 Skill，不同步 `dream-skills`。
+- 安装 `ian-xiaohei-illustrations`（`0741fd1`）并做双路线 IP 对比测试后，按用户确认统一删除工作区三套正文配图技能（`mengge-illustrations`、`ian-xiaohei-illustrations`、`gzh-pixel-illustrations`），同步从 `dream-skills` 移除 `gzh-pixel-illustrations` 及其测试（`8f53c49`）并更新 `scripts/installed_skills.json`。
 
 ## [2026-12-29] skill | 优化 gzh-pixel-illustrations 为无外围背景透明底、细边框与无署名
 
-- 结合《期末考试告别题海战术！用 ima 知识库 + WorkBuddy 帮孩子精准查漏补缺（优化版）》3 张插图与 1 个效果演示 GIF 重制需求，更新 `gzh-pixel-illustrations` 去掉淡蓝网格底、星光与右下角署名、收细像素边框，并新增 `.agents/skills/gzh-pixel-illustrations/scripts/transparent_window.py` 透明底抠图脚本及单测；已同步推送 `dream-skills`（`2a421ae`）与 `scripts/installed_skills.json`。
+- 结合期末考试文章插图重制需求，更新 `gzh-pixel-illustrations` 去掉网格底、星光与署名、收细边框，新增透明底抠图脚本及单测；已同步 `dream-skills`（`2a421ae`）与清单（该 Skill 已于 2026-12-30 删除）。
 
 ## [2026-12-26] skill | 新建晴蓝复古像素窗口配图技能 gzh-pixel-illustrations
 
