@@ -1,8 +1,7 @@
 {
   "repository": "https://github.com/yuxiang1987/dream-skills",
-  "commit": "8f53c49ac2082a7ffae08a17196ca5bdc44fc467",
+  "commit": "7dbba7b6f55114b8220a8812f5ff940c9164c10a",
   "skills": [
-    "gzh-webchat-cover",
     "md-wechat-layout",
     "gzh-final-check",
     "wechat-article-writing",
@@ -47,15 +46,6 @@
     "gzh-topic-planning/references/changelog.md": "ffd922c44516208e971afe33321cd2bf3dcc534790d360580c821f6650959345",
     "gzh-topic-planning/references/entry-points.md": "0bf48caa12569c3a6bf9123a671747949d53711a85c89028790ae9c1ddbe47a3",
     "gzh-topic-planning/tests/editorial-cases.md": "c1f4994dd9cf480a02ea72ee09fdc82c989fc4bd9a71e647ac780ecd230bf6df",
-    "gzh-webchat-cover/SKILL.md": "497e64b194e142d4fcbd9be9a7e14827da905a677bad905b3538e7fb77e01b25",
-    "gzh-webchat-cover/agents/openai.yaml": "493fc3f2fa17150d978109d55ff716ee28dfafd762c44698634c2aa7a95aba7d",
-    "gzh-webchat-cover/assets/mengge-avatar.png": "73fe58bfd04a3396767b4e776862f5c48444cafb1fc21bd90fa617450e6e5556",
-    "gzh-webchat-cover/references/changelog.md": "f5c286a2fd7aea0d3417a69ebdc0d53ada48e7b2f2c24857123fc066ec9de28e",
-    "gzh-webchat-cover/references/style-dna.md": "b87dfaab8bea2f970392dc5a71ca60f0b914e161abfb5e5abd59b5a9030530fb",
-    "gzh-webchat-cover/scripts/compose_cover.py": "07f414dfd7292a60f853eb9ca226099729b7874e5ca886f82a502982d7fbc167",
-    "gzh-webchat-cover/scripts/crop_preview.py": "738f1f7044f9d5056910c6caefe6f2f983f5c37f1f3d7fc91af8ac3e23a5f73a",
-    "gzh-webchat-cover/tests/cover-cases.md": "7c9f2921396ac9bcfcd06be476dfaf0d0dfd372dc9c86fc271d72f58068d02d5",
-    "gzh-webchat-cover/tests/test_compose_cover.py": "1760537ef9398649d45c30908dcdac845b5ba9203805dfe0de15d52e67934e48",
     "md-wechat-layout/SKILL.md": "3e9908a27694ba1642e9865070631c4f962cc6b6cc3b7ebc0dbd07947745b7c8",
     "md-wechat-layout/agents/openai.yaml": "57f447cbf2e07ebe0c6d181a32b36a219b24f196f22f6845e47a608d118ed8f9",
     "md-wechat-layout/assets/blue-journal-demo.md": "53d05a635f920a91b5600e5ca213531b305f0815ddc9c854781e6cd5a57a7bd3",
@@ -1841,7 +1831,6 @@
     "gzh-topic-planning": "e89828a1ddff7a73f70057a6ad6ba997a0f77550",
     "gzh-benchmark-deconstruct": "e89828a1ddff7a73f70057a6ad6ba997a0f77550",
     "gzh-benchmark-radar": "e89828a1ddff7a73f70057a6ad6ba997a0f77550",
-    "gzh-webchat-cover": "e3cc95532098c5f09f382208fa0796fa01160408",
     "gzh-svg-intro": "b8fe9ac8d6da73739c5f89076713e7e392070b60"
   }
 }

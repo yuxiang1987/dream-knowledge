@@ -2,9 +2,9 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
-## [2026-12-30] skill | 删除三套正文配图技能并同步 dream-skills
+## [2026-12-30] skill | 删除三套正文配图技能与旧封面技能并同步 dream-skills
 
-- 安装 `ian-xiaohei-illustrations`（`0741fd1`）并做双路线 IP 对比测试后，按用户确认统一删除工作区三套正文配图技能（`mengge-illustrations`、`ian-xiaohei-illustrations`、`gzh-pixel-illustrations`），同步从 `dream-skills` 移除 `gzh-pixel-illustrations` 及其测试（`8f53c49`）并更新 `scripts/installed_skills.json`。
+- 按用户确认删除工作区三套正文配图技能（`mengge-illustrations`、`ian-xiaohei-illustrations`、`gzh-pixel-illustrations`）与旧封面技能 `gzh-webchat-cover`，同步从 `dream-skills` 移除 `gzh-pixel-illustrations`（`8f53c49`）和 `gzh-webchat-cover`（`7dbba7b`），并更新 `scripts/installed_skills.json`。
 
 ## [2026-12-29] skill | 优化 gzh-pixel-illustrations 为无外围背景透明底、细边框与无署名
 
