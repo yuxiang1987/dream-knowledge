@@ -41,7 +41,6 @@
 - `md-wechat-layout`：Markdown 转微信公众号富文本排版；首次使用前在技能目录运行 `npm ci` 安装依赖。
 - `gzh-topic-planning`：选题编辑，六类来源＋八类切入点，至多3候选推荐1个。
 - `gzh-benchmark-deconstruct`：对标文章拆解，写入 `archive/wiki/`，只在用户点名时使用。
-- `gzh-benchmark-radar`：对标雷达，采集原文、算阅读基线、聚同题事件，更新 `memory/选题池.md`，不自动深拆；每日 9:30 由 Orca 自动化 `对标雷达每日9:30` 调用。
 
 这些目录是工作空间安装副本，技能源码仍由 dream-skills 仓库维护。可通过 `$技能名` 调用。
 

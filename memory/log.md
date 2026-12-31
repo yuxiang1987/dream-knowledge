@@ -2,6 +2,10 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-31] skill | 删除 gzh-benchmark-radar 与 c-drive-cleaner 技能
+
+- 删除 `gzh-benchmark-radar`（同步 `dream-skills` `b2593e4`）及未追踪技能 `c-drive-cleaner`，更新安装清单、单测及 `README.md`、`memory/对标账号.md`。
+
 ## [2026-12-30] skill | 清理旧配图技能并重构 gzh-webchat-cover 为纯净题材自适应版
 
 - 删除三套正文配图技能与旧封面技能（`8f53c49`、`7dbba7b`），重构 `gzh-webchat-cover` 为 5 档题材自适应 + 单命题隐喻 + 字体随题材多变生图直出 + 脚本标准 900×383 与 1:1 预览（无右上角印章），已同步推送 `dream-skills` 并更新 `scripts/installed_skills.json`。
