@@ -2,6 +2,11 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2026-12-31] maintenance | 知识库瘦身 P2+P3：清理 output 调试目录、avi 视频并归档一次性脚本
+
+- 删除根目录 3 个 `.avi` 视频（约 234 MB）及 `output/` 下 5 个历史调试与雷达产物目录（含 ai-wechat-methodology），更新 `.gitignore`。
+- 将 `scripts/` 中 26 个早期像素片头与对标一次性脚本/测试移至 `archive/scripts/`，保留 7 个常驻维护文件。
+
 ## [2026-12-31] skill | 知识库瘦身 P1：压缩三核心技能并删除选题/拆解技能与对应记忆页
 
 - 同步 `dream-skills`（`0b95b43`）：删除 `gzh-topic-planning`、`gzh-benchmark-deconstruct`，将 `wechat-article-writing`、`md-wechat-layout`、`gzh-final-check` 主文件压缩至 12 KB 内并下沉细则至 `references/`。

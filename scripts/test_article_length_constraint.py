@@ -30,17 +30,6 @@ class ArticleLengthConstraintTest(unittest.TestCase):
         self.assertIn('还有必须修改的问题', final)
         self.assertIn('默认只检查不改稿，不因缺字数擅自扩写', final)
 
-    def test_recorded_cli_boundaries_and_nonpassing_padded_body(self):
-        evidence = json.loads((ROOT / 'output/ai-wechat-methodology/2500字约束验证/验证结果.json').read_text(encoding='utf8'))
-        self.assertEqual(len(evidence['results']), 8)
-        for result in evidence['results']:
-            count = result['body_characters']
-            self.assertEqual(result['passed'], count >= 2500)
-            self.assertEqual(result['shortfall'], max(0, 2500-count))
-            self.assertEqual(result['exit_code'], 0 if count >= 2500 else 1)
-            if result['case'] == '正文2499加附加内容':
-                self.assertEqual(count, 2499)
-
 
 if __name__ == '__main__':
     unittest.main()
