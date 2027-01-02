@@ -1,12 +1,11 @@
 {
   "repository": "https://github.com/yuxiang1987/dream-skills",
-  "commit": "0b95b438d7bfa0ca2ec80ef54809e88af8c4aee9",
+  "commit": "8cc19156bd17c53abb2d6a0db8a2824d8e058002",
   "skills": [
     "gzh-webchat-cover",
     "md-wechat-layout",
     "gzh-final-check",
-    "wechat-article-writing",
-    "gzh-svg-intro"
+    "wechat-article-writing"
   ],
   "sha256": {
     "gzh-final-check/agents/openai.yaml": "0ee6d338d8cf4c66f1b257e13853c02e754381e3f4aee8974fde8a3b2c3fbf95",
@@ -16,12 +15,6 @@
     "gzh-final-check/SKILL.md": "d05f735d9341900de5582309ef690492e5089a4115d21c22b0b784bedbc0e645",
     "gzh-final-check/tests/review-cases.md": "4c23751ceed1113871a5328570afb08b87a260e387e55ac9721a4ee759c71c72",
     "gzh-final-check/tests/test_article_length.py": "c4fc0a04c03152da9e15e90f893e2ab15849e41f5fa46716caa723ae8be20963",
-    "gzh-svg-intro/agents/openai.yaml": "236cc9787b983d5accf1b234f49f88e83c96e92396319e144c5dcc357383ee83",
-    "gzh-svg-intro/assets/brand-opener.svg.frag": "e79e2399011b57e9a5ca0e3c7fe8981c54337838aa48fc71a27bba6b182b89a1",
-    "gzh-svg-intro/scripts/build_svg_intro.py": "52a5bbfe4be2e17725259d0a1033fbfc9275e3cac4d90874e3cb62a7fbcdb4c3",
-    "gzh-svg-intro/SKILL.md": "cf5148eb365ebb2fe5f1d5d8f263d0494acff588f73244fafab6b484da510219",
-    "gzh-svg-intro/tests/intro-cases.md": "f594e4b1ddda04d6b464d3048fd11a2a2dfb90d97b6f11c3e1c7ed455e8df40e",
-    "gzh-svg-intro/tests/test_build_svg_intro.py": "40c21abb1a1e16e11f41ef82bec9884c7289d1a43e30d29efcb7212b1be3e863",
     "gzh-webchat-cover/agents/openai.yaml": "390021f8c03e51ed22ba8dd40039f6912199387285553e2f9367188d7e30acff",
     "gzh-webchat-cover/references/changelog.md": "164183b9d9b49e2b8782a0247dde409cb6cb3f6a4c5b3936aef2b69303397396",
     "gzh-webchat-cover/references/style-dna.md": "9fb0ad0f6845b90f22e430a8b00f83d5de686452c2783364049f253f5d60acec",
@@ -44,7 +37,7 @@
     "md-wechat-layout/references/upstream.md": "34f0c7ce0203455346d128003533e482e610815a7c2b764aafb4219a622a63df",
     "md-wechat-layout/scripts/blue-journal.mjs": "1ebdb431f1028b5652b62cf12b922aa4a46768cc931cd55cf18ff27327916732",
     "md-wechat-layout/scripts/render.mjs": "f39102c7aecb1e5c146c09001366d99f184c52fac1fc980d803e387bf0bbd0ff",
-    "md-wechat-layout/SKILL.md": "d7fb53779af7c35ba221b4c69330014ca16aa6fdb9ad9114feebf49a89d6da4c",
+    "md-wechat-layout/SKILL.md": "4206ac90dc63b47d902b37fd66f16d86cafe1d2b50ab620d075bc90ac510c907",
     "md-wechat-layout/tests/author-bio.test.mjs": "4d9fa0bef9b9a79a79080a0848be1bf2fb52f7ea96f3046919f2f1e64a617b8d",
     "md-wechat-layout/tests/blue-journal.test.mjs": "1a0589e1e3d6d5add42a46f6b1717e25764cd8bc87106ceeb27e556bb9e4b31e",
     "md-wechat-layout/tests/brand-intro.test.mjs": "bcbdff8f91b61e53a016e6965e2a1b9cb9d1f2fe6f059a52ebe234952a6e6e3d",
@@ -64,10 +57,9 @@
     "wechat-article-writing/tests/test_article_length.py": "c4fc0a04c03152da9e15e90f893e2ab15849e41f5fa46716caa723ae8be20963"
   },
   "skill_commits": {
-    "md-wechat-layout": "0b95b438d7bfa0ca2ec80ef54809e88af8c4aee9",
+    "md-wechat-layout": "8cc19156bd17c53abb2d6a0db8a2824d8e058002",
     "wechat-article-writing": "0b95b438d7bfa0ca2ec80ef54809e88af8c4aee9",
     "gzh-final-check": "0b95b438d7bfa0ca2ec80ef54809e88af8c4aee9",
-    "gzh-svg-intro": "b8fe9ac8d6da73739c5f89076713e7e392070b60",
     "gzh-webchat-cover": "11673b46edc6928607550d3d05573dcd74c6b559"
   }
 }

@@ -2,6 +2,11 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2027-01-02] skill | 删除创意动画开头技能 gzh-svg-intro 并解耦排版前置流程
+
+- 同步 `dream-skills`（`8cc1915`）：删除 `gzh-svg-intro` 技能目录及 README/测试引用，移除 `md-wechat-layout/SKILL.md` 中强依赖 `gzh-svg-intro` 的三方案分镜前置流程（恢复默认品牌 GIF 排版）。
+- 删除工作区副本 `gzh-svg-intro`，更新 `README.md` 并重新生成 `scripts/installed_skills.json`。
+
 ## [2026-12-31] maintenance | 知识库瘦身 P2+P3：清理 output 调试目录、avi 视频并归档一次性脚本
 
 - 删除根目录 3 个 `.avi` 视频（约 234 MB）及 `output/` 下 5 个历史调试与雷达产物目录（含 ai-wechat-methodology），更新 `.gitignore`。
