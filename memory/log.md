@@ -2,6 +2,11 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2027-01-02] maintenance | 新增冷档案搜索隔离 .rgignore 与本地索引检索脚本 search_kb.py
+
+- 新增 `.rgignore`（并加入 `.gitignore` 追踪）屏蔽 `raw/`、`archive/`、`output/`、`assert/`、`.obsidian/` 的默认全文检索。
+- 新增 `scripts/search_kb.py` 及单测 `scripts/test_search_kb.py`，支持对 `archive/` 与 `raw/` 的增量索引、HTML 清洗与摘要按需检索。
+
 ## [2027-01-02] skill | 晴蓝手记三级标题新增蓝色方块点前缀
 
 - 同步 `dream-skills`（`06cb456`）：在 `md-wechat-layout` 的晴蓝手记主题（`blue-journal.mjs`）三级标题前新增 8px×8px `#46b7ff` 实心蓝色方块点（微信防过滤内联写法），更新参考文档与回归测试。

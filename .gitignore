@@ -1,6 +1,7 @@
 # This repository contains knowledge-base source only.
 /*
 !/.gitignore
+!/.rgignore
 !/AGENTS.md
 !/README.md
 !/raw/

@@ -1,0 +1,7 @@
+# Cold archives and heavy media are excluded from default workspace search.
+# Use `python scripts/search_kb.py <keyword>` to query archive/ and raw/ on demand.
+raw/
+archive/
+output/
+assert/
+.obsidian/
