@@ -2,6 +2,11 @@
 
 只保留当月记录，每条一两行。上个月的记录移到 `archive/log/YYYY-MM.md`；2026-12-09 之前的完整历史在 `archive/wiki/log.md`。
 
+## [2027-01-02] skill | 晴蓝手记三级标题新增蓝色方块点前缀
+
+- 同步 `dream-skills`（`06cb456`）：在 `md-wechat-layout` 的晴蓝手记主题（`blue-journal.mjs`）三级标题前新增 8px×8px `#46b7ff` 实心蓝色方块点（微信防过滤内联写法），更新参考文档与回归测试。
+- 同步工作区副本 `.agents/skills/md-wechat-layout/` 并重新生成 `scripts/installed_skills.json`。
+
 ## [2027-01-02] skill | 删除创意动画开头技能 gzh-svg-intro 并解耦排版前置流程
 
 - 同步 `dream-skills`（`8cc1915`）：删除 `gzh-svg-intro` 技能目录及 README/测试引用，移除 `md-wechat-layout/SKILL.md` 中强依赖 `gzh-svg-intro` 的三方案分镜前置流程（恢复默认品牌 GIF 排版）。
